@@ -2284,7 +2284,122 @@
     "last_equity": 98281.92
    },
    "positions": 2
+  },
+  {
+   "at": "2026-11-30T05:38:33-05:00",
+   "time": "05:38",
+   "session": "pre",
+   "last": false,
+   "budget": {
+    "allowance_today": 17.881,
+    "limit": 17.7313,
+    "ticks_left": 29,
+    "est_tick": 0.0053,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 11,
+    "shown": [
+     "AEHL",
+     "ANT",
+     "IREN",
+     "SNDK",
+     "CRWV",
+     "VALE",
+     "NU",
+     "RIG",
+     "AAL",
+     "SPCX"
+    ],
+    "reviews": [
+     {
+      "symbol": "AEHL",
+      "verdict": "descartar",
+      "reason": "Spike +19.4% en pre-market con $29M/día de liquidez y sin base; sin nivel con riesgo definido."
+     },
+     {
+      "symbol": "ANT",
+      "verdict": "vigilar",
+      "reason": "+5.5% con liquidez alta, pero sin volumen relativo confirmado; solo entraría con ruptura medible en regular."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "descartar",
+      "reason": "+3.3% en pre-market sin volumen relativo; movimiento sin confirmación."
+     },
+     {
+      "symbol": "SNDK",
+      "verdict": "descartar",
+      "reason": "-3.3% sin base clara ni nivel de entrada con stop definido."
+     },
+     {
+      "symbol": "CRWV",
+      "verdict": "vigilar",
+      "reason": "+2.3% con liquidez alta; sin nivel medible, solo revisar en regular."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "Pre-market 05:38: no hay nombres nuevos en la pantalla; AEHL, IREN y SNDK quedan descartadas, y ANT y CRWV siguen en vigilar.\nNo envié órdenes ni cambié stops. NVDA (70, stop 140.5, ffea31c6) y PDD (80, stop 87.0, 62717d6e) siguen con protección activa, y no hay cambios de datos.\nVigilo en regular: primero confirmar órdenes y posiciones; salida de NVDA si una barra de 30m cierra bajo 147 y vuelve a 141 o toca 140.5; PDD no reentra si toca 87.0; RIG solo con cierre de 30m sobre 5.22 con volumen.",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "AEHL",
+        "verdict": "descartar",
+        "reason": "Spike +19.4% en pre-market con $29M/día de liquidez y sin base; sin nivel con riesgo definido."
+       },
+       {
+        "symbol": "ANT",
+        "verdict": "vigilar",
+        "reason": "+5.5% con liquidez alta, pero sin volumen relativo confirmado; solo entraría con ruptura medible en regular."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "descartar",
+        "reason": "+3.3% en pre-market sin volumen relativo; movimiento sin confirmación."
+       },
+       {
+        "symbol": "SNDK",
+        "verdict": "descartar",
+        "reason": "-3.3% sin base clara ni nivel de entrada con stop definido."
+       },
+       {
+        "symbol": "CRWV",
+        "verdict": "vigilar",
+        "reason": "+2.3% con liquidez alta; sin nivel medible, solo revisar en regular."
+       }
+      ]
+     },
+     "result": "Registrado: AEHL, ANT, IREN, SNDK, CRWV. Pantalla evaluada."
+    }
+   ],
+   "orders": [],
+   "notes": [],
+   "research": [],
+   "cost": {
+    "usd": 0.002345,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.002345,
+      "calls": 2,
+      "tokens": 19074
+     }
+    }
+   },
+   "account": {
+    "equity": 98224.52,
+    "cash": 80673.22,
+    "buying_power": 371836.52,
+    "last_equity": 98281.92
+   },
+   "positions": 2
   }
  ],
- "spent_usd": 0.00722
+ "spent_usd": 0.009565
 }
