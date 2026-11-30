@@ -4377,7 +4377,155 @@
     "last_equity": 98281.92
    },
    "positions": 3
+  },
+  {
+   "at": "2026-11-30T12:38:33-05:00",
+   "time": "12:38",
+   "session": "regular",
+   "last": false,
+   "budget": {
+    "allowance_today": 17.7652,
+    "limit": 17.6992,
+    "ticks_left": 15,
+    "est_tick": 0.0047,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 13,
+    "shown": [
+     "SHAZ",
+     "IREN",
+     "WULF",
+     "GOOGL",
+     "CRWV",
+     "SNDK",
+     "ANT",
+     "NOK",
+     "SPCX",
+     "F",
+     "AAL",
+     "NU",
+     "RIG"
+    ],
+    "reviews": [
+     {
+      "symbol": "SHAZ",
+      "verdict": "descartar",
+      "reason": "Sigue sin base: ya evaluada, spike de +30% con volumen relativo bajo y sin catalizador; sin nivel de riesgo definido."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "descartar",
+      "reason": "+9.7% con volumen relativo 1.3x pero sin catalizador; ya descartada hoy por movimiento débil."
+     },
+     {
+      "symbol": "WULF",
+      "verdict": "descartar",
+      "reason": "+12% en el día pero -20% en 21 días y -17% bajo SMA50; ATR 12.5% y volumen de ayer 0.45x. Rebote sin base; el nivel de 12.06 es muy volátil para riesgo definido."
+     },
+     {
+      "symbol": "GOOGL",
+      "verdict": "vigilar",
+      "reason": "+6% con volumen de mega-cap, pero momentum 12-1 #81 y -13% bajo SMA50. ATR 4.3%, así que sí tiene riesgo definido. Solo entraría con cierre de 30m sostenido sobre 291.5 y retroceso que lo sostenga; hoy no lo hago."
+     },
+     {
+      "symbol": "CRWV",
+      "verdict": "descartar",
+      "reason": "Ya evaluada esta sesión: +9% con volumen relativo 0.5x, sin base de tendencia clara."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "Vi que NVDA (~151, stop 140.5 activo), PDD (~87.5, stop 87.0 activo) y SMMT (~20, stop 16.90 activo) siguen sin cumplir ninguna regla de salida. SMMT cerró la barra de 12:30 en 19.99, con ATR de 11%.\nHice: evalué SHAZ, IREN, WULF, CRWV y GOOGL con review_screen. WULF y CRWV descartadas (rebote sin base y volumen bajo); GOOGL en vigilar con disparador de cierre 30m sobre 291.5. No envié órdenes ni cambié stops.\nVigilo: SMMT sale si una barra de 30m cierra bajo 17.5 o toca 16.90; NVDA sale si cierra bajo 147 y vuelve a 141 o toca 140.5; PDD no reentra si toca 87.0. LIND (cierre 30m sobre 41) y GOOGL (sobre 291.5) siguen en vigilar.",
+   "steps": 3,
+   "error": null,
+   "tools": [
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "SMMT"
+     },
+     "result": "SMMT: cierre previo 10.63 | hoy None (—) | 1d +0.4% | 5d +0.6% | 21d -32.6% | 63d -22.6% | vs SMA20 -21.4% | vs SMA50 -29.9% | ATR 11.3% | volumen ayer 0.39x | momentum 12-1 — (#None)\nBarras de 30 min de hoy:\n04:00 O10.88 H11.20 L10.80 C11.20 V0\n04:30 O11.10 H11.28 L11.02 C11.02 V0\n05:00 O11.05 H11.20 L11.05 C11.20 V0\n05:30 O11.10 H11.14 L11.10 C11.14 V0\n06:00 O11.19 H11.19 L11.19 C11.19 V0\n06:30 O11.18 H11.18 L11.18 C11.18 V0\n07:30 O19.25 H20.13 L17.51 C18.39 V0\n08:00 O18.43 H18.77 L17.45 C18.14 V0\n08:30 O18.13 H18.17 L17.50 C17.86 V0\n09:00 O17.86 H17.98 L17.02 C17.09 V0\n09:30 O17.05 H18.40 L"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "WULF"
+     },
+     "result": "WULF: cierre previo 10.77 | hoy 12.06 (+12.0%) | 1d +7.4% | 5d -7.0% | 21d -19.8% | 63d -29.8% | vs SMA20 -6.8% | vs SMA50 -17.3% | ATR 12.5% | volumen ayer 0.45x | momentum 12-1 — (#None)\nBarras de 30 min de hoy:\n04:00 O11.15 H11.19 L11.07 C11.09 V0\n04:30 O11.04 H11.04 L11.03 C11.03 V0\n05:30 O11.05 H11.05 L11.05 C11.05 V0\n06:00 O11.06 H11.06 L11.06 C11.06 V0\n06:30 O11.06 H11.06 L11.05 C11.05 V0\n07:00 O11.03 H11.04 L10.93 C10.95 V0\n07:30 O11.04 H11.04 L10.99 C11.04 V0\n08:00 O10.95 H11.08 L10.90 C10.91 V0\n08:30 O10.90 H10.97 L10.83 C10.83 V0\n09:00 O10.85 H10.89 L10.80 C10.85 V0\n09:30 O10.84 H11"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "GOOGL"
+     },
+     "result": "GOOGL: cierre previo 274.96 | hoy 291.42 (+6.0%) | 1d +0.7% | 5d +0.8% | 21d -15.4% | 63d -20.6% | vs SMA20 -2.7% | vs SMA50 -13.2% | ATR 4.3% | volumen ayer 0.5x | momentum 12-1 +0.7% (#81)\nBarras de 30 min de hoy:\n04:00 O280.45 H281.00 L278.64 C278.86 V0\n04:30 O278.89 H279.12 L278.28 C278.60 V0\n05:00 O278.50 H279.40 L278.03 C279.23 V0\n05:30 O279.20 H280.00 L279.20 C279.89 V0\n06:00 O279.91 H280.13 L279.65 C279.96 V0\n06:30 O279.98 H280.20 L279.01 C279.50 V0\n07:00 O279.49 H279.62 L278.23 C279.62 V0\n07:30 O279.64 H280.36 L279.00 C280.28 V0\n08:00 O280.26 H280.34 L279.05 C279.15 V0\n08:30 O279.05 H"
+    },
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "SHAZ",
+        "verdict": "descartar",
+        "reason": "Sigue sin base: ya evaluada, spike de +30% con volumen relativo bajo y sin catalizador; sin nivel de riesgo definido."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "descartar",
+        "reason": "+9.7% con volumen relativo 1.3x pero sin catalizador; ya descartada hoy por movimiento débil."
+       },
+       {
+        "symbol": "WULF",
+        "verdict": "descartar",
+        "reason": "+12% en el día pero -20% en 21 días y -17% bajo SMA50; ATR 12.5% y volumen de ayer 0.45x. Rebote sin base; el nivel de 12.06 es muy volátil para riesgo definido."
+       },
+       {
+        "symbol": "GOOGL",
+        "verdict": "vigilar",
+        "reason": "+6% con volumen de mega-cap, pero momentum 12-1 #81 y -13% bajo SMA50. ATR 4.3%, así que sí tiene riesgo definido. Solo entraría con cierre de 30m sostenido sobre 291.5 y retroceso que lo sostenga; hoy no lo hago."
+       },
+       {
+        "symbol": "CRWV",
+        "verdict": "descartar",
+        "reason": "Ya evaluada esta sesión: +9% con volumen relativo 0.5x, sin base de tendencia clara."
+       }
+      ]
+     },
+     "result": "Registrado: SHAZ, IREN, WULF, GOOGL, CRWV. Pantalla evaluada."
+    },
+    {
+     "name": "note",
+     "args": {
+      "text": "30-nov 12:38: NVDA 70 @147.89 stop 140.5 (ffea31c6) activo, último ~151; sin salida (regla: 30m <147 y vuelta a 141, o toque 140.5). PDD 80 @86.74 stop 87.0 (62717d6e) activo, último ~87.4-87.7; no reentrar si toca 87. SMMT 300 @19.34 stop 16.90 (eac5a825) activo, 12:30 cerró 19.99; ATR 11%, mantener stop; salida si 30m cierra <17.5 o toca 16.90. LIND vigilar (cierre 30m >41 con volumen, stop <38). GOOGL vigilar (cierre 30m >291.5 sostenido). WULF descartada. Sin órdenes nuevas."
+     },
+     "result": "Anotado."
+    }
+   ],
+   "orders": [],
+   "notes": [
+    "30-nov 12:38: NVDA 70 @147.89 stop 140.5 (ffea31c6) activo, último ~151; sin salida (regla: 30m <147 y vuelta a 141, o toque 140.5). PDD 80 @86.74 stop 87.0 (62717d6e) activo, último ~87.4-87.7; no reentrar si toca 87. SMMT 300 @19.34 stop 16.90 (eac5a825) activo, 12:30 cerró 19.99; ATR 11%, mantener stop; salida si 30m cierra <17.5 o toca 16.90. LIND vigilar (cierre 30m >41 con volumen, stop <38). GOOGL vigilar (cierre 30m >291.5 sostenido). WULF descartada. Sin órdenes nuevas."
+   ],
+   "research": [],
+   "cost": {
+    "usd": 0.00608,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.00608,
+      "calls": 3,
+      "tokens": 47237
+     }
+    }
+   },
+   "account": {
+    "equity": 98461.97,
+    "cash": 74870.17,
+    "buying_power": 365537.72,
+    "last_equity": 98281.92
+   },
+   "positions": 3
   }
  ],
- "spent_usd": 0.065091
+ "spent_usd": 0.071171
 }
