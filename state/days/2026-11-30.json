@@ -5190,7 +5190,216 @@
     "last_equity": 98281.92
    },
    "positions": 4
+  },
+  {
+   "at": "2026-11-30T15:08:18-05:00",
+   "time": "15:08",
+   "session": "regular",
+   "last": false,
+   "budget": {
+    "allowance_today": 17.6943,
+    "limit": 17.6403,
+    "ticks_left": 10,
+    "est_tick": 0.006,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 14,
+    "shown": [
+     "IREN",
+     "ANT",
+     "FCUV",
+     "CIFR",
+     "WULF",
+     "TSLA",
+     "CRWV",
+     "SNDK",
+     "NOK",
+     "SPCX",
+     "RIG",
+     "F",
+     "NU",
+     "AAL"
+    ],
+    "reviews": [
+     {
+      "symbol": "IREN",
+      "verdict": "descartar",
+      "reason": "+9.9% con 1.5x de volumen; sin base ni nivel de riesgo, ya descartada hoy por el mismo patrón."
+     },
+     {
+      "symbol": "ANT",
+      "verdict": "descartar",
+      "reason": "+12% en un solo impulso con 1.0x de volumen; sin base ni nivel con riesgo definido."
+     },
+     {
+      "symbol": "FCUV",
+      "verdict": "descartar",
+      "reason": "+34% con 0.2x de volumen; pico ilíquido, sin nivel operable."
+     },
+     {
+      "symbol": "CIFR",
+      "verdict": "descartar",
+      "reason": "+11.5% con 0.6x de volumen; sin volumen que lo sostenga, ya descartada hoy."
+     },
+     {
+      "symbol": "WULF",
+      "verdict": "descartar",
+      "reason": "+9.7% con 0.7x de volumen; rebote sin base, descartada hoy."
+     },
+     {
+      "symbol": "TSLA",
+      "verdict": "vigilar",
+      "reason": "+3.2% con 1.9x de volumen, en 412.92; sigue sin cierre 30m sobre 415. Disparador: cierre 30m >415 con volumen, stop <405."
+     },
+     {
+      "symbol": "CRWV",
+      "verdict": "descartar",
+      "reason": "+8.1% con 0.6x de volumen; sin volumen sostenido ni nivel de riesgo."
+     },
+     {
+      "symbol": "SNDK",
+      "verdict": "descartar",
+      "reason": "-4.2% con 1.0x de volumen; cae sin soporte claro ni disparador medible."
+     },
+     {
+      "symbol": "NOK",
+      "verdict": "descartar",
+      "reason": "+4.5% con 0.8x de volumen; sin catalizador ni nivel."
+     },
+     {
+      "symbol": "SPCX",
+      "verdict": "descartar",
+      "reason": "+2.1% con 0.6x de volumen; movimiento débil sin nivel."
+     },
+     {
+      "symbol": "RIG",
+      "verdict": "vigilar",
+      "reason": "-0.5% en 5.16 con 1.0x de volumen; disparador cierre 30m >5.22 con volumen."
+     },
+     {
+      "symbol": "F",
+      "verdict": "descartar",
+      "reason": "-0.3% plano con 1.1x de volumen; sin setup."
+     },
+     {
+      "symbol": "NU",
+      "verdict": "descartar",
+      "reason": "+0.7% con 0.5x de volumen; plano, sin nivel."
+     },
+     {
+      "symbol": "AAL",
+      "verdict": "descartar",
+      "reason": "-0.1% plano con 0.7x de volumen; sin setup."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "**Vi:** GOOGL (291.91, stop 285.5 activo), NVDA (150.13, stop 140.5), PDD (87.6, stop 87.0) y SMMT (19.94, stop 16.90) siguen sin cumplir ninguna regla de salida. SPY +0.6%.\n**Hice:** evalué las 14 de la pantalla con review_screen. Todas descartadas, excepto TSLA y RIG en vigilar. Son los mismos nombres de la sesión y no hay ninguno nuevo. No envié órdenes ni cambié stops.\n**Vigilo:** TSLA solo con cierre 30m sobre 415 con volumen (stop bajo 405). RIG solo con cierre 30m sobre 5.22 con volumen. Salidas: SMMT si 30m cierra bajo 17.5 o toca 16.90; NVDA si cierra bajo 147 y vuelve a 141, o toca 140.5; PDD si toca 87.0; GOOGL si 30m cierra bajo 287 o toca 285.5.",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "IREN",
+        "verdict": "descartar",
+        "reason": "+9.9% con 1.5x de volumen; sin base ni nivel de riesgo, ya descartada hoy por el mismo patrón."
+       },
+       {
+        "symbol": "ANT",
+        "verdict": "descartar",
+        "reason": "+12% en un solo impulso con 1.0x de volumen; sin base ni nivel con riesgo definido."
+       },
+       {
+        "symbol": "FCUV",
+        "verdict": "descartar",
+        "reason": "+34% con 0.2x de volumen; pico ilíquido, sin nivel operable."
+       },
+       {
+        "symbol": "CIFR",
+        "verdict": "descartar",
+        "reason": "+11.5% con 0.6x de volumen; sin volumen que lo sostenga, ya descartada hoy."
+       },
+       {
+        "symbol": "WULF",
+        "verdict": "descartar",
+        "reason": "+9.7% con 0.7x de volumen; rebote sin base, descartada hoy."
+       },
+       {
+        "symbol": "TSLA",
+        "verdict": "vigilar",
+        "reason": "+3.2% con 1.9x de volumen, en 412.92; sigue sin cierre 30m sobre 415. Disparador: cierre 30m >415 con volumen, stop <405."
+       },
+       {
+        "symbol": "CRWV",
+        "verdict": "descartar",
+        "reason": "+8.1% con 0.6x de volumen; sin volumen sostenido ni nivel de riesgo."
+       },
+       {
+        "symbol": "SNDK",
+        "verdict": "descartar",
+        "reason": "-4.2% con 1.0x de volumen; cae sin soporte claro ni disparador medible."
+       },
+       {
+        "symbol": "NOK",
+        "verdict": "descartar",
+        "reason": "+4.5% con 0.8x de volumen; sin catalizador ni nivel."
+       },
+       {
+        "symbol": "SPCX",
+        "verdict": "descartar",
+        "reason": "+2.1% con 0.6x de volumen; movimiento débil sin nivel."
+       },
+       {
+        "symbol": "RIG",
+        "verdict": "vigilar",
+        "reason": "-0.5% en 5.16 con 1.0x de volumen; disparador cierre 30m >5.22 con volumen."
+       },
+       {
+        "symbol": "F",
+        "verdict": "descartar",
+        "reason": "-0.3% plano con 1.1x de volumen; sin setup."
+       },
+       {
+        "symbol": "NU",
+        "verdict": "descartar",
+        "reason": "+0.7% con 0.5x de volumen; plano, sin nivel."
+       },
+       {
+        "symbol": "AAL",
+        "verdict": "descartar",
+        "reason": "-0.1% plano con 0.7x de volumen; sin setup."
+       }
+      ]
+     },
+     "result": "Registrado: IREN, ANT, FCUV, CIFR, WULF, TSLA, CRWV, SNDK, NOK, SPCX, RIG, F, NU, AAL. Pantalla evaluada."
+    }
+   ],
+   "orders": [],
+   "notes": [],
+   "research": [],
+   "cost": {
+    "usd": 0.0039,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.0039,
+      "calls": 2,
+      "tokens": 29657
+     }
+    }
+   },
+   "account": {
+    "equity": 98363.47,
+    "cash": 60281.55,
+    "buying_power": 347755.58,
+    "last_equity": 98281.92
+   },
+   "positions": 4
   }
  ],
- "spent_usd": 0.100558
+ "spent_usd": 0.104458
 }
