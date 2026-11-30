@@ -3398,7 +3398,161 @@
     "last_equity": 98281.92
    },
    "positions": 2
+  },
+  {
+   "at": "2026-11-30T09:38:38-05:00",
+   "time": "09:38",
+   "session": "regular",
+   "last": false,
+   "budget": {
+    "allowance_today": 17.8369,
+    "limit": 17.7582,
+    "ticks_left": 21,
+    "est_tick": 0.0039,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 12,
+    "shown": [
+     "AEHL",
+     "LIND",
+     "SMMT",
+     "SHAZ",
+     "ANT",
+     "IREN",
+     "SKHY",
+     "TSLA",
+     "CRWV",
+     "NOK",
+     "SPCX",
+     "SNDK"
+    ],
+    "reviews": [
+     {
+      "symbol": "AEHL",
+      "verdict": "descartar",
+      "reason": "Spike +84% con volumen relativo 1.8x y $29M/día; sin base ni nivel con riesgo definido."
+     },
+     {
+      "symbol": "LIND",
+      "verdict": "vigilar",
+      "reason": "+24% con 4.6x de volumen, sostiene cerca de máximos (40.3-40.5) en 30m; 21d -9%. Solo entraría con cierre de 30m sobre 41 con volumen y stop bajo 38."
+     },
+     {
+      "symbol": "SMMT",
+      "verdict": "vigilar",
+      "reason": "Gap +67% que se desinfló de 20 a 17.78 con 11M de volumen; ATR 11%. Sin base (21d -33%). Solo con cierre de 30m sobre 18.5 sostenido y volumen."
+     },
+     {
+      "symbol": "SHAZ",
+      "verdict": "descartar",
+      "reason": "Volumen relativo 0.3x; el movimiento de +21% no tiene liquidez de confirmación."
+     },
+     {
+      "symbol": "ANT",
+      "verdict": "descartar",
+      "reason": "Volumen relativo 0.1x; movimiento de +8.9% sin participación. Sin nivel de riesgo definido."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "**Vi:** Apertura en regular. NVDA cerró la barra de 09:30 en 148.12, sobre 147, así que la regla de salida no se cumple. PDD mínimo 87.21 y cierre 87.73, sin tocar su stop de 87.0. Órdenes y stops activos.\n**Hice:** evalué las 5 primeras de la pantalla. AEHL, SHAZ y ANT descartadas (spike sin base o volumen bajo). LIND y SMMT en vigilar, con disparadores de 30m: LIND cierre sobre 41 con volumen (stop bajo 38), SMMT cierre sostenido sobre 18.5. No envié órdenes ni cambié stops.\n**Vigilo:** NVDA sale si una barra de 30m cierra bajo 147 y vuelve a 141, o toca 140.5. PDD no reentra si toca 87.0. LIND y SMMT solo con los cierres de 30m indicados.",
+   "steps": 3,
+   "error": null,
+   "tools": [
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "NVDA"
+     },
+     "result": "NVDA: cierre previo 150.49 | hoy 148.12 (-1.6%) | 1d +0.8% | 5d +3.1% | 21d -30.1% | 63d -30.8% | vs SMA20 -11.1% | vs SMA50 -25.6% | ATR 10.2% | volumen ayer 0.53x | momentum 12-1 +21.4% (#46)\nBarras de 30 min de hoy:\n04:00 O151.50 H151.87 L149.14 C149.19 V0\n04:30 O149.16 H149.59 L148.53 C148.64 V0\n05:00 O148.64 H149.39 L148.39 C149.31 V0\n05:30 O149.31 H149.55 L149.01 C149.27 V0\n06:00 O149.27 H150.08 L149.04 C149.54 V0\n06:30 O149.54 H149.60 L148.55 C148.69 V0\n07:00 O148.71 H148.72 L146.61 C147.50 V0\n07:30 O147.50 H148.11 L146.73 C148.07 V0\n08:00 O148.08 H148.10 L146.80 C147.07 V0\n08:30 O147.0"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "PDD"
+     },
+     "result": "PDD: cierre previo 88.43 | hoy 87.73 (-0.8%) | 1d +1.2% | 5d +2.8% | 21d +14.1% | 63d +3.2% | vs SMA20 +8.0% | vs SMA50 +10.2% | ATR 3.6% | volumen ayer 0.85x | momentum 12-1 — (#None)\nBarras de 30 min de hoy:\n04:00 O89.10 H89.10 L88.51 C88.51 V0\n04:30 O88.55 H88.58 L88.55 C88.58 V0\n05:00 O88.74 H88.75 L88.74 C88.75 V0\n05:30 O88.58 H88.64 L88.48 C88.64 V0\n06:00 O88.60 H88.60 L88.50 C88.60 V0\n06:30 O88.45 H88.99 L88.45 C88.99 V0\n07:00 O88.80 H88.80 L88.53 C88.74 V0\n07:30 O88.70 H88.83 L88.70 C88.74 V0\n08:00 O88.74 H88.74 L88.65 C88.68 V0\n08:30 O88.60 H88.60 L88.45 C88.45 V0\n09:00 O88.45 H88.50 "
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "SMMT"
+     },
+     "result": "SMMT: cierre previo 10.63 | hoy 17.78 (+67.3%) | 1d +0.4% | 5d +0.6% | 21d -32.6% | 63d -22.6% | vs SMA20 -21.4% | vs SMA50 -29.9% | ATR 11.3% | volumen ayer 0.39x | momentum 12-1 — (#None)\nBarras de 30 min de hoy:\n04:00 O10.88 H11.20 L10.80 C11.20 V0\n04:30 O11.10 H11.28 L11.02 C11.02 V0\n05:00 O11.05 H11.20 L11.05 C11.20 V0\n05:30 O11.10 H11.14 L11.10 C11.14 V0\n06:00 O11.19 H11.19 L11.19 C11.19 V0\n06:30 O11.18 H11.18 L11.18 C11.18 V0\n07:30 O20.01 H20.13 L17.51 C18.39 V0\n08:00 O18.49 H18.77 L17.45 C18.14 V0\n08:30 O18.13 H18.17 L17.50 C17.86 V0\n09:00 O17.86 H17.98 L17.02 C17.09 V0\n09:30 O17.05 H1"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "LIND"
+     },
+     "result": "LIND: cierre previo 32.49 | hoy 40.38 (+24.3%) | 1d +2.3% | 5d +3.9% | 21d -9.3% | 63d +9.8% | vs SMA20 -3.2% | vs SMA50 -2.9% | ATR 5.2% | volumen ayer 0.42x | momentum 12-1 — (#None)\nBarras de 30 min de hoy:\n04:30 O32.50 H32.50 L32.50 C32.50 V0\n06:00 O34.99 H39.00 L34.99 C39.00 V0\n06:30 O39.47 H40.00 L39.02 C40.00 V0\n07:00 O40.74 H40.88 L40.08 C40.40 V0\n07:30 O40.22 H40.31 L40.21 C40.27 V0\n08:00 O40.28 H40.35 L40.25 C40.32 V0\n08:30 O40.49 H40.59 L40.30 C40.39 V0\n09:00 O40.38 H40.40 L40.30 C40.32 V0\n09:30 O40.33 H40.48 L40.26 C40.38 V3993158"
+    },
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "AEHL",
+        "verdict": "descartar",
+        "reason": "Spike +84% con volumen relativo 1.8x y $29M/día; sin base ni nivel con riesgo definido."
+       },
+       {
+        "symbol": "LIND",
+        "verdict": "vigilar",
+        "reason": "+24% con 4.6x de volumen, sostiene cerca de máximos (40.3-40.5) en 30m; 21d -9%. Solo entraría con cierre de 30m sobre 41 con volumen y stop bajo 38."
+       },
+       {
+        "symbol": "SMMT",
+        "verdict": "vigilar",
+        "reason": "Gap +67% que se desinfló de 20 a 17.78 con 11M de volumen; ATR 11%. Sin base (21d -33%). Solo con cierre de 30m sobre 18.5 sostenido y volumen."
+       },
+       {
+        "symbol": "SHAZ",
+        "verdict": "descartar",
+        "reason": "Volumen relativo 0.3x; el movimiento de +21% no tiene liquidez de confirmación."
+       },
+       {
+        "symbol": "ANT",
+        "verdict": "descartar",
+        "reason": "Volumen relativo 0.1x; movimiento de +8.9% sin participación. Sin nivel de riesgo definido."
+       }
+      ]
+     },
+     "result": "Registrado: AEHL, LIND, SMMT, SHAZ, ANT. Pantalla evaluada."
+    },
+    {
+     "name": "note",
+     "args": {
+      "text": "30-nov 09:38: NVDA 70 @147.89 stop 140.5 (ffea31c6) activo; 30m 09:30 cerró 148.12, sin salida. PDD 80 @86.74 stop 87.0 (62717d6e) activo; mín 87.21, sin tocar. Pantalla evaluada (sesión): LIND vigilar (cierre 30m >41 con volumen, stop <38), SMMT vigilar (cierre 30m >18.5 sostenido). Resto descartado. Sin órdenes nuevas."
+     },
+     "result": "Anotado."
+    }
+   ],
+   "orders": [],
+   "notes": [
+    "30-nov 09:38: NVDA 70 @147.89 stop 140.5 (ffea31c6) activo; 30m 09:30 cerró 148.12, sin salida. PDD 80 @86.74 stop 87.0 (62717d6e) activo; mín 87.21, sin tocar. Pantalla evaluada (sesión): LIND vigilar (cierre 30m >41 con volumen, stop <38), SMMT vigilar (cierre 30m >18.5 sostenido). Resto descartado. Sin órdenes nuevas."
+   ],
+   "research": [],
+   "cost": {
+    "usd": 0.004716,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.004716,
+      "calls": 3,
+      "tokens": 39033
+     }
+    }
+   },
+   "account": {
+    "equity": 98062.92,
+    "cash": 80673.22,
+    "buying_power": 371384.03,
+    "last_equity": 98281.92
+   },
+   "positions": 2
   }
  ],
- "spent_usd": 0.029232
+ "spent_usd": 0.033948
 }
