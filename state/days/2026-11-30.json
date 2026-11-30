@@ -3222,7 +3222,183 @@
     "last_equity": 98281.92
    },
    "positions": 2
+  },
+  {
+   "at": "2026-11-30T09:08:31-05:00",
+   "time": "09:08",
+   "session": "pre",
+   "last": false,
+   "budget": {
+    "allowance_today": 17.843,
+    "limit": 17.7597,
+    "ticks_left": 22,
+    "est_tick": 0.004,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 11,
+    "shown": [
+     "AEHL",
+     "SNDK",
+     "ANT",
+     "CRWV",
+     "SPCX",
+     "ITUB",
+     "NU",
+     "IREN",
+     "AAL",
+     "RIG",
+     "VALE"
+    ],
+    "reviews": [
+     {
+      "symbol": "AEHL",
+      "verdict": "descartar",
+      "reason": "Spike de +52.6% sin base y con solo $29M/día de liquidez; riesgo de salto alto."
+     },
+     {
+      "symbol": "SNDK",
+      "verdict": "descartar",
+      "reason": "Cae -5.1% sin soporte claro ni volumen relativo que confirme; no hay disparador medible."
+     },
+     {
+      "symbol": "ANT",
+      "verdict": "vigilar",
+      "reason": "Liquidez alta y +2.7% sin nivel definido; solo operaría con cierre de 30m sobre resistencia reciente con volumen."
+     },
+     {
+      "symbol": "CRWV",
+      "verdict": "descartar",
+      "reason": "-2.4% sin setup ni nivel de riesgo claro, ya descartada en sesiones previas."
+     },
+     {
+      "symbol": "SPCX",
+      "verdict": "vigilar",
+      "reason": "-2.4% con liquidez alta; esperar cierre de 30m con volumen que defina un nivel de entrada y stop."
+     },
+     {
+      "symbol": "ITUB",
+      "verdict": "descartar",
+      "reason": "+1.4% en pre-market, movimiento plano y sin catalizador ni nivel con riesgo definido."
+     },
+     {
+      "symbol": "NU",
+      "verdict": "descartar",
+      "reason": "+1.1% plano en pre-market, sin nivel con riesgo definido."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "descartar",
+      "reason": "-0.8% sin base y alta volatilidad; descartada en sesiones previas."
+     },
+     {
+      "symbol": "AAL",
+      "verdict": "descartar",
+      "reason": "-0.5% plano y sin catalizador; no hay setup."
+     },
+     {
+      "symbol": "RIG",
+      "verdict": "vigilar",
+      "reason": "Precio ~5.19; solo entrada con cierre de 30m sobre 5.22 con volumen."
+     },
+     {
+      "symbol": "VALE",
+      "verdict": "descartar",
+      "reason": "+0.1% plano, sin nivel con riesgo definido."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "**Vi:** pre-market de 09:08. NVDA en 146.99 (-2.3%, bajo 147 pero sin cierre de 30m que cumpla la regla de salida) y PDD en 88.45, sobre su stop de 87.0. La pantalla no trae nombres nuevos con setup.\n**Hice:** evalué las 11 de la pantalla: AEHL, SNDK, CRWV, ITUB, NU, IREN, AAL y VALE quedan descartadas; ANT, SPCX y RIG en vigilar. No envié órdenes ni cambié stops (NVDA 70 con stop 140.5 y PDD 80 con stop 87.0 siguen activos).\n**Vigilo en regular:** primero órdenes y posiciones. NVDA sale si una barra de 30m cierra bajo 147 y vuelve a 141, o si toca 140.5. PDD no reentra si toca 87.0. ANT y SPCX solo con cierre de 30m y volumen; RIG solo con cierre de 30m sobre 5.22.",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "AEHL",
+        "verdict": "descartar",
+        "reason": "Spike de +52.6% sin base y con solo $29M/día de liquidez; riesgo de salto alto."
+       },
+       {
+        "symbol": "SNDK",
+        "verdict": "descartar",
+        "reason": "Cae -5.1% sin soporte claro ni volumen relativo que confirme; no hay disparador medible."
+       },
+       {
+        "symbol": "ANT",
+        "verdict": "vigilar",
+        "reason": "Liquidez alta y +2.7% sin nivel definido; solo operaría con cierre de 30m sobre resistencia reciente con volumen."
+       },
+       {
+        "symbol": "CRWV",
+        "verdict": "descartar",
+        "reason": "-2.4% sin setup ni nivel de riesgo claro, ya descartada en sesiones previas."
+       },
+       {
+        "symbol": "SPCX",
+        "verdict": "vigilar",
+        "reason": "-2.4% con liquidez alta; esperar cierre de 30m con volumen que defina un nivel de entrada y stop."
+       },
+       {
+        "symbol": "ITUB",
+        "verdict": "descartar",
+        "reason": "+1.4% en pre-market, movimiento plano y sin catalizador ni nivel con riesgo definido."
+       },
+       {
+        "symbol": "NU",
+        "verdict": "descartar",
+        "reason": "+1.1% plano en pre-market, sin nivel con riesgo definido."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "descartar",
+        "reason": "-0.8% sin base y alta volatilidad; descartada en sesiones previas."
+       },
+       {
+        "symbol": "AAL",
+        "verdict": "descartar",
+        "reason": "-0.5% plano y sin catalizador; no hay setup."
+       },
+       {
+        "symbol": "RIG",
+        "verdict": "vigilar",
+        "reason": "Precio ~5.19; solo entrada con cierre de 30m sobre 5.22 con volumen."
+       },
+       {
+        "symbol": "VALE",
+        "verdict": "descartar",
+        "reason": "+0.1% plano, sin nivel con riesgo definido."
+       }
+      ]
+     },
+     "result": "Registrado: AEHL, SNDK, ANT, CRWV, SPCX, ITUB, NU, IREN, AAL, RIG, VALE. Pantalla evaluada."
+    }
+   ],
+   "orders": [],
+   "notes": [],
+   "research": [],
+   "cost": {
+    "usd": 0.003061,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.003061,
+      "calls": 2,
+      "tokens": 23814
+     }
+    }
+   },
+   "account": {
+    "equity": 98035.52,
+    "cash": 80673.22,
+    "buying_power": 371307.32,
+    "last_equity": 98281.92
+   },
+   "positions": 2
   }
  ],
- "spent_usd": 0.026171
+ "spent_usd": 0.029232
 }
