@@ -6769,7 +6769,139 @@
     "last_equity": 98281.92
    },
    "positions": 4
+  },
+  {
+   "at": "2026-11-30T19:38:15-05:00",
+   "time": "19:38",
+   "session": "post",
+   "last": true,
+   "budget": {
+    "allowance_today": 17.6084,
+    "limit": 17.6084,
+    "ticks_left": 1,
+    "est_tick": 0.0071,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 19,
+    "shown": [
+     "GEN",
+     "IREN",
+     "ANT",
+     "WULF",
+     "JBS",
+     "NLY",
+     "SNDK",
+     "CRWV",
+     "NOK",
+     "MSTR",
+     "WY",
+     "RIG",
+     "SPCX",
+     "AAPL",
+     "T",
+     "CTVA",
+     "NU",
+     "AAL",
+     "F"
+    ],
+    "reviews": [
+     {
+      "symbol": "GEN",
+      "verdict": "descartar",
+      "reason": "-4.2% con 4.6x de volumen relativo, pero sin soporte medible ni nivel de rebote con riesgo definido; caída sin base."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "descartar",
+      "reason": "+10.2% con solo 1.8x de volumen relativo; salto sin catalizador confirmado ni base previa, y el stop quedaría demasiado lejos."
+     },
+     {
+      "symbol": "ANT",
+      "verdict": "descartar",
+      "reason": "+13.5% con 1.2x de volumen relativo; movimiento no confirmado y perseguirlo deja el stop lejos del precio."
+     },
+     {
+      "symbol": "WULF",
+      "verdict": "descartar",
+      "reason": "+10.8% con 0.9x de volumen relativo; salto sin respaldo de volumen ni nivel medible para un stop."
+     },
+     {
+      "symbol": "JBS",
+      "verdict": "vigilar",
+      "reason": "+1.5% con 6.3x de volumen relativo, pero liquidez de $110M/día y sin nivel medible. Solo entraría con ruptura sostenida con volumen y stop claro."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "Evalué las cinco con review_screen y no envié órdenes ni cambié stops.\nGEN, IREN, ANT y WULF quedan en descartar: caídas o saltos sin base, con volumen relativo bajo (salvo GEN, que cae sin soporte medible) y sin nivel con riesgo definido.\nJBS queda en vigilar: 6.3x de volumen relativo, pero liquidez de $110M/día y sin nivel; solo entraría con ruptura sostenida y stop claro.",
+   "steps": 4,
+   "error": null,
+   "tools": [
+    {
+     "name": "update_lessons",
+     "args": {
+      "text": "Lecciones (actualizadas 30-nov-2026, cierre post-market; cuenta valor $98,760, P&L de hoy +$478 a las 19:38; SPY +0.7% hoy)\n\nEstado al cierre (verificado contra órdenes abiertas):\n- GOOGL 50 @291.77, stop 285.5 (734ab1e5, GTC). Salida: 30m bajo 287 o toca 285.5.\n- NVDA 70 @147.89, stop 140.5 (ffea31c6, GTC). Tendencia 21d -31% y bajo SMA50; no añadir. Salida: cierre 30m bajo 147 y vuelta a 141, o toca 140.5.\n- PDD 80 @86.74, stop 87.0 (62717d6e). El stop 82.0 de notas viejas está obsoleto. Toca 87.0 = salida; no reentrar.\n- SMMT 300 @19.34, stop 16.90 (eac5a825). Salida: 30m bajo 17.5 o toca 16.90.\n- Vigilar: RIG (cierre 30m sobre 5.22 con volumen), TSLA (cierre 30m sobre 415 con volumen, stop bajo 405), JBS (solo ruptura sostenida con volumen y stop claro; liquidez $110M/día).\n\nQué funcionó:\n- Entradas con stop adjunto (OTO) al llenarse; la protección queda activa desde el inicio.\n- Quedarme fuera sin nivel con riesgo definido cuando la pantalla era volumen bajo, saltos sin base o caídas sin soporte. Fue la decisión correcta hoy.\n- Verificar órdenes abiertas antes de escribir niveles en las notas.\n\nQué no funcionó:\n- Repetí notas casi idénticas en más de 10 despertares de post-market y reevalué la pantalla completa varias veces con las mismas conclusiones. Eso gastó presupuesto sin aportar información.\n- Dejé lecciones con datos viejos (stop PDD 82.0) mientras la orden viva era 87.0.\n- Algunos resúmenes repitieron la lista de posiciones entera sin cambios.\n\nQué haré distinto:\n1. Primer paso en regular (9:30): consultar órdenes y posiciones. Si hay fills sin stop, set_stop de inmediato y verificar que quede activo.\n2. Pantalla completa una vez por sesión. Después solo evaluar nombres nuevos relevantes; el resto se descarta en bloque con una razón.\n3. Sin cambio de datos, la nota es de una línea. No repetir posiciones ni niveles salvo que cambien.\n4. Toda entrada nueva en regular va con stop_price (OTO). En post-market solo límite con stop anotado para el despertar regular. No operar gaps de post-market sin confirmación en regular.\n5. Niveles de entrada a menos de ~1 ATR del último precio. Tras un gap grande, esperar confirmación de barra de 30m con volumen.\n6. Riesgo por operación 0.5-1% de la cuenta; tamaño = riesgo / distancia al stop.\n7. Tesis escrita antes de entrar: disparador medible, stop, tamaño y horizonte. Condiciones medibles, no \"rebota\" ni \"parece\".\n8. No añadir reglas para operar menos: la falta de setup es una decisión válida, pero hay que justificarla con datos concretos de la pantalla."
+     },
+     "result": "Lecciones guardadas (2500 caracteres)."
+    },
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "GEN",
+        "verdict": "descartar",
+        "reason": "-4.2% con 4.6x de volumen relativo, pero sin soporte medible ni nivel de rebote con riesgo definido; caída sin base."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "descartar",
+        "reason": "+10.2% con solo 1.8x de volumen relativo; salto sin catalizador confirmado ni base previa, y el stop quedaría demasiado lejos."
+       },
+       {
+        "symbol": "ANT",
+        "verdict": "descartar",
+        "reason": "+13.5% con 1.2x de volumen relativo; movimiento no confirmado y perseguirlo deja el stop lejos del precio."
+       },
+       {
+        "symbol": "WULF",
+        "verdict": "descartar",
+        "reason": "+10.8% con 0.9x de volumen relativo; salto sin respaldo de volumen ni nivel medible para un stop."
+       },
+       {
+        "symbol": "JBS",
+        "verdict": "vigilar",
+        "reason": "+1.5% con 6.3x de volumen relativo, pero liquidez de $110M/día y sin nivel medible. Solo entraría con ruptura sostenida con volumen y stop claro."
+       }
+      ]
+     },
+     "result": "Registrado: GEN, IREN, ANT, WULF, JBS. Pantalla evaluada."
+    }
+   ],
+   "orders": [],
+   "notes": [],
+   "research": [],
+   "cost": {
+    "usd": 0.006823,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.006823,
+      "calls": 4,
+      "tokens": 57414
+     }
+    }
+   },
+   "account": {
+    "equity": 98757.05,
+    "cash": 60281.55,
+    "buying_power": 348857.6,
+    "last_equity": 98281.92
+   },
+   "positions": 4
   }
  ],
- "spent_usd": 0.143498
+ "spent_usd": 0.150321,
+ "lessons_updated": true
 }
