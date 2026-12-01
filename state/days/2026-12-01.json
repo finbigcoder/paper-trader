@@ -2279,7 +2279,149 @@
     "last_equity": 98893.84
    },
    "positions": 4
+  },
+  {
+   "at": "2026-12-01T05:08:26-05:00",
+   "time": "05:08",
+   "session": "pre",
+   "last": false,
+   "budget": {
+    "allowance_today": 0.8207,
+    "limit": 0.6245,
+    "ticks_left": 30,
+    "est_tick": 0.0068,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 21,
+    "shown": [
+     "MSTR",
+     "IREN",
+     "ANT",
+     "WULF",
+     "NOK",
+     "RETO",
+     "RIG",
+     "CRWV",
+     "NU",
+     "SNDK",
+     "JBS",
+     "AAPL",
+     "CTVA",
+     "AAL",
+     "T",
+     "F",
+     "SPCX",
+     "NLY"
+    ],
+    "reviews": [
+     {
+      "symbol": "MSTR",
+      "verdict": "vigilar",
+      "reason": "+8.2% en pre-market con volumen relativo no medible; sin confirmación de 30m en regular. Perseguir un salto pre-market sin base no es setup. Solo con cierre 30m tras apertura que sostenga el alza."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "descartar",
+      "reason": "+3.5% en pre-market sin volumen relativo ni nivel definido con riesgo claro."
+     },
+     {
+      "symbol": "ANT",
+      "verdict": "descartar",
+      "reason": "-3.0% sin soporte medible ni setup; caída sin base."
+     },
+     {
+      "symbol": "WULF",
+      "verdict": "descartar",
+      "reason": "+2.4% en pre-market sin volumen relativo ni nivel con stop definido."
+     },
+     {
+      "symbol": "NOK",
+      "verdict": "descartar",
+      "reason": "+2.0% pre-market, movimiento chico sin catalizador ni nivel."
+     },
+     {
+      "symbol": "RIG",
+      "verdict": "vigilar",
+      "reason": "Disparador ya definido: cierre de 30m sobre 5.22 con volumen en regular. Sin entrada en pre-market."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "Vi: pre-market sin movimientos que justifiquen entrar. Las cuatro posiciones siguen con stop activo (GOOGL 285.5, NVDA 140.5, PDD 87.0, SMMT 16.9) y ninguna regla de salida se cumple.\nHice: evalué las cinco primeras de la pantalla más RIG. MSTR (+8.2% pre-market) queda en vigilar sin confirmación; IREN, ANT, WULF y NOK, descartadas por falta de setup, volumen o nivel con riesgo. No envié órdenes ni cambié stops.\nVigilo en regular: primero órdenes y posiciones; MSTR solo con cierre de 30m tras la apertura que confirme; RIG solo con cierre de 30m sobre 5.22 con volumen.",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "MSTR",
+        "verdict": "vigilar",
+        "reason": "+8.2% en pre-market con volumen relativo no medible; sin confirmación de 30m en regular. Perseguir un salto pre-market sin base no es setup. Solo con cierre 30m tras apertura que sostenga el alza."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "descartar",
+        "reason": "+3.5% en pre-market sin volumen relativo ni nivel definido con riesgo claro."
+       },
+       {
+        "symbol": "ANT",
+        "verdict": "descartar",
+        "reason": "-3.0% sin soporte medible ni setup; caída sin base."
+       },
+       {
+        "symbol": "WULF",
+        "verdict": "descartar",
+        "reason": "+2.4% en pre-market sin volumen relativo ni nivel con stop definido."
+       },
+       {
+        "symbol": "NOK",
+        "verdict": "descartar",
+        "reason": "+2.0% pre-market, movimiento chico sin catalizador ni nivel."
+       },
+       {
+        "symbol": "RIG",
+        "verdict": "vigilar",
+        "reason": "Disparador ya definido: cierre de 30m sobre 5.22 con volumen en regular. Sin entrada en pre-market."
+       }
+      ]
+     },
+     "result": "Registrado: MSTR, IREN, ANT, WULF, NOK, RIG. Pantalla evaluada."
+    },
+    {
+     "name": "note",
+     "args": {
+      "text": "01-dic 05:08 pre-market: sin cambios. Stops activos: GOOGL 285.5, NVDA 140.5, PDD 87.0, SMMT 16.9. Regular: 1) órdenes y posiciones; 2) MSTR solo con cierre 30m tras apertura confirmando; RIG solo con cierre 30m >5.22 con volumen."
+     },
+     "result": "Anotado."
+    }
+   ],
+   "orders": [],
+   "notes": [
+    "01-dic 05:08 pre-market: sin cambios. Stops activos: GOOGL 285.5, NVDA 140.5, PDD 87.0, SMMT 16.9. Regular: 1) órdenes y posiciones; 2) MSTR solo con cierre 30m tras apertura confirmando; RIG solo con cierre 30m >5.22 con volumen."
+   ],
+   "research": [],
+   "cost": {
+    "usd": 0.002563,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.002563,
+      "calls": 2,
+      "tokens": 20398
+     }
+    }
+   },
+   "account": {
+    "equity": 98896.44,
+    "cash": 60281.54,
+    "buying_power": 349247.88,
+    "last_equity": 98893.84
+   },
+   "positions": 4
   }
  ],
- "spent_usd": 0.005116
+ "spent_usd": 0.007679
 }
