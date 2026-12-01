@@ -2697,7 +2697,148 @@
     "last_equity": 98893.84
    },
    "positions": 4
+  },
+  {
+   "at": "2026-12-01T06:38:22-05:00",
+   "time": "06:38",
+   "session": "pre",
+   "last": false,
+   "budget": {
+    "allowance_today": 0.8124,
+    "limit": 0.6527,
+    "ticks_left": 27,
+    "est_tick": 0.0061,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 21,
+    "shown": [
+     "MSTR",
+     "IREN",
+     "SLGL",
+     "WULF",
+     "CRWV",
+     "RIG",
+     "SNDK",
+     "ANT",
+     "NOK",
+     "GEN",
+     "NU",
+     "SPCX",
+     "AAL",
+     "CTVA",
+     "AAPL",
+     "T",
+     "JBS",
+     "F",
+     "RETO",
+     "NLY"
+    ],
+    "reviews": [
+     {
+      "symbol": "MSTR",
+      "verdict": "vigilar",
+      "reason": "+9.7% en pre-market con volumen relativo sin confirmar; sin barra de 30m en regular no hay nivel con riesgo definido."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "descartar",
+      "reason": "+5.9% en pre sin volumen relativo; subida sin base y sin nivel claro."
+     },
+     {
+      "symbol": "SLGL",
+      "verdict": "descartar",
+      "reason": "-5.6% con liquidez de $28M/día, debajo del mínimo de liquidez y cayendo sin soporte."
+     },
+     {
+      "symbol": "WULF",
+      "verdict": "descartar",
+      "reason": "+4.5% en pre sin volumen relativo; subida sin base."
+     },
+     {
+      "symbol": "CRWV",
+      "verdict": "descartar",
+      "reason": "+3.9% en pre sin volumen relativo y sin nivel con riesgo definido."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "Vi pre-market sin cambios: GOOGL, NVDA, PDD y SMMT tienen stop activo (285.5, 140.5, 87.0 y 16.9) y ninguna regla de salida se cumple.\nHice: revisé MSTR con gráfico y la mantengo en vigilar (+9.7% en pre, sin volumen, 21 días -44% y bajo SMA50). IREN, SLGL, WULF y CRWV quedan descartadas por falta de volumen, liquidez baja o subidas sin base. No envié órdenes ni cambié stops.\nVigilo en regular: primero órdenes y posiciones; MSTR solo con cierre de 30m confirmado tras la apertura; RIG con cierre de 30m sobre 5.22 con volumen.",
+   "steps": 3,
+   "error": null,
+   "tools": [
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "MSTR"
+     },
+     "result": "MSTR: cierre previo 79.55 | hoy 87.25 (+9.7%) | 1d -2.5% | 5d +2.2% | 21d -43.8% | 63d -40.2% | vs SMA20 -24.9% | vs SMA50 -40.4% | ATR 10.0% | volumen ayer 2.37x | momentum 12-1 — (#None)\nBarras de 30 min de hoy:\n04:00 O85.00 H86.45 L83.56 C86.00 V0\n04:30 O86.34 H86.88 L85.84 C85.84 V0\n05:00 O85.98 H86.40 L85.80 C86.19 V0\n05:30 O86.39 H87.52 L86.39 C87.45 V0\n06:00 O87.39 H87.87 L87.20 C87.22 V0\n06:30 O87.35 H87.40 L87.03 C87.25 V0"
+    },
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "MSTR",
+        "verdict": "vigilar",
+        "reason": "+9.7% en pre-market con volumen relativo sin confirmar; sin barra de 30m en regular no hay nivel con riesgo definido."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "descartar",
+        "reason": "+5.9% en pre sin volumen relativo; subida sin base y sin nivel claro."
+       },
+       {
+        "symbol": "SLGL",
+        "verdict": "descartar",
+        "reason": "-5.6% con liquidez de $28M/día, debajo del mínimo de liquidez y cayendo sin soporte."
+       },
+       {
+        "symbol": "WULF",
+        "verdict": "descartar",
+        "reason": "+4.5% en pre sin volumen relativo; subida sin base."
+       },
+       {
+        "symbol": "CRWV",
+        "verdict": "descartar",
+        "reason": "+3.9% en pre sin volumen relativo y sin nivel con riesgo definido."
+       }
+      ]
+     },
+     "result": "Registrado: MSTR, IREN, SLGL, WULF, CRWV. Pantalla evaluada."
+    },
+    {
+     "name": "note",
+     "args": {
+      "text": "01-dic 06:38 pre-market: sin cambios. Stops activos: GOOGL 285.5, NVDA 140.5, PDD 87.0, SMMT 16.9. MSTR vigilar: +9.7% pre, 21d -44%, vs SMA50 -40%, ATR 10%, sin volumen pre; solo con cierre 30m sobre máximo previo confirmado en regular. RIG: cierre 30m >5.22 con volumen. Primer paso en regular: órdenes y posiciones."
+     },
+     "result": "Anotado."
+    }
+   ],
+   "orders": [],
+   "notes": [
+    "01-dic 06:38 pre-market: sin cambios. Stops activos: GOOGL 285.5, NVDA 140.5, PDD 87.0, SMMT 16.9. MSTR vigilar: +9.7% pre, 21d -44%, vs SMA50 -40%, ATR 10%, sin volumen pre; solo con cierre 30m sobre máximo previo confirmado en regular. RIG: cierre 30m >5.22 con volumen. Primer paso en regular: órdenes y posiciones."
+   ],
+   "research": [],
+   "cost": {
+    "usd": 0.004083,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.004083,
+      "calls": 3,
+      "tokens": 35091
+     }
+    }
+   },
+   "account": {
+    "equity": 99325.7,
+    "cash": 60281.54,
+    "buying_power": 350449.81,
+    "last_equity": 98893.84
+   },
+   "positions": 4
   }
  ],
- "spent_usd": 0.013073
+ "spent_usd": 0.017156
 }
