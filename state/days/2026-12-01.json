@@ -3417,7 +3417,153 @@
     "last_equity": 98893.84
    },
    "positions": 4
+  },
+  {
+   "at": "2026-12-01T09:08:22-05:00",
+   "time": "09:08",
+   "session": "pre",
+   "last": false,
+   "budget": {
+    "allowance_today": 0.7954,
+    "limit": 0.6914,
+    "ticks_left": 22,
+    "est_tick": 0.005,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 21,
+    "shown": [
+     "RETO",
+     "MSTR",
+     "SNDK",
+     "WULF",
+     "IREN",
+     "RIG",
+     "JBS",
+     "ANT",
+     "SLGL",
+     "GEN",
+     "CRWV",
+     "NOK",
+     "SPCX",
+     "AAPL",
+     "WY",
+     "F",
+     "NU",
+     "NLY",
+     "T",
+     "AAL",
+     "CTVA"
+    ],
+    "reviews": [
+     {
+      "symbol": "RETO",
+      "verdict": "descartar",
+      "reason": "Sube +10.8% con $26M/día de liquidez y volumen relativo sin dato; subida sin base y spread ancho."
+     },
+     {
+      "symbol": "MSTR",
+      "verdict": "vigilar",
+      "reason": "Pre-market +7.4%, 21d -44% y bajo SMA50; sin confirmación. Solo entraría con cierre de 30m sobre máximo previo en regular."
+     },
+     {
+      "symbol": "SNDK",
+      "verdict": "descartar",
+      "reason": "Cae -5.3% sin soporte medible ni volumen relativo; no hay nivel con riesgo definido."
+     },
+     {
+      "symbol": "WULF",
+      "verdict": "descartar",
+      "reason": "+4.7% con volumen relativo no disponible en pre; sin base ni nivel con stop claro."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "descartar",
+      "reason": "+4.2% en pre sin volumen confirmado; sin setup con riesgo definido."
+     },
+     {
+      "symbol": "RIG",
+      "verdict": "vigilar",
+      "reason": "Precio 5.29 cerca del disparador: cierre 30m sobre 5.22 con volumen. Liquidez $289M/día."
+     },
+     {
+      "symbol": "JBS",
+      "verdict": "vigilar",
+      "reason": "Liquidez $150M/día; solo ruptura sostenida con volumen y stop claro."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "**Vi:** pre-market sin movimiento que justifique acción. GOOGL, NVDA, PDD y SMMT tienen stop activo (285.5, 140.5, 87.0 y 16.9) y ninguna regla de salida se cumple.\n**Hice:** evalué las primeras 7 de la pantalla. RETO, SNDK, WULF e IREN quedan descartadas (subidas sin base, caídas sin soporte o volumen insuficiente). MSTR, RIG y JBS quedan en vigilar. No envié órdenes ni cambié stops.\n**Vigilo en regular:** primero órdenes y posiciones. MSTR solo con cierre de 30m sobre su máximo previo; RIG con cierre de 30m sobre 5.22 con volumen; JBS solo con ruptura sostenida y volumen.",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "RETO",
+        "verdict": "descartar",
+        "reason": "Sube +10.8% con $26M/día de liquidez y volumen relativo sin dato; subida sin base y spread ancho."
+       },
+       {
+        "symbol": "MSTR",
+        "verdict": "vigilar",
+        "reason": "Pre-market +7.4%, 21d -44% y bajo SMA50; sin confirmación. Solo entraría con cierre de 30m sobre máximo previo en regular."
+       },
+       {
+        "symbol": "SNDK",
+        "verdict": "descartar",
+        "reason": "Cae -5.3% sin soporte medible ni volumen relativo; no hay nivel con riesgo definido."
+       },
+       {
+        "symbol": "WULF",
+        "verdict": "descartar",
+        "reason": "+4.7% con volumen relativo no disponible en pre; sin base ni nivel con stop claro."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "descartar",
+        "reason": "+4.2% en pre sin volumen confirmado; sin setup con riesgo definido."
+       },
+       {
+        "symbol": "RIG",
+        "verdict": "vigilar",
+        "reason": "Precio 5.29 cerca del disparador: cierre 30m sobre 5.22 con volumen. Liquidez $289M/día."
+       },
+       {
+        "symbol": "JBS",
+        "verdict": "vigilar",
+        "reason": "Liquidez $150M/día; solo ruptura sostenida con volumen y stop claro."
+       }
+      ]
+     },
+     "result": "Registrado: RETO, MSTR, SNDK, WULF, IREN, RIG, JBS. Pantalla evaluada."
+    }
+   ],
+   "orders": [],
+   "notes": [],
+   "research": [],
+   "cost": {
+    "usd": 0.00313,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.00313,
+      "calls": 2,
+      "tokens": 25824
+     }
+    }
+   },
+   "account": {
+    "equity": 99171.68,
+    "cash": 60281.54,
+    "buying_power": 350018.55,
+    "last_equity": 98893.84
+   },
+   "positions": 4
   }
  ],
- "spent_usd": 0.029455
+ "spent_usd": 0.032585
 }
