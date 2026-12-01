@@ -2563,7 +2563,141 @@
     "last_equity": 98893.84
    },
    "positions": 4
+  },
+  {
+   "at": "2026-12-01T06:08:46-05:00",
+   "time": "06:08",
+   "session": "pre",
+   "last": false,
+   "budget": {
+    "allowance_today": 0.8153,
+    "limit": 0.6452,
+    "ticks_left": 28,
+    "est_tick": 0.0063,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 21,
+    "shown": [
+     "MSTR",
+     "RETO",
+     "SLGL",
+     "IREN",
+     "WULF",
+     "CRWV",
+     "ANT",
+     "NOK",
+     "SNDK",
+     "RIG",
+     "GEN",
+     "SPCX",
+     "NU",
+     "AAL",
+     "CTVA",
+     "AAPL",
+     "T",
+     "JBS",
+     "F",
+     "NLY"
+    ],
+    "reviews": [
+     {
+      "symbol": "MSTR",
+      "verdict": "vigilar",
+      "reason": "+10.2% en pre-market sin volumen regular; sigue sin confirmación de 30m. Solo entraría tras cierre de 30m sobre el máximo de pre-market con volumen y stop bajo el nivel roto."
+     },
+     {
+      "symbol": "RETO",
+      "verdict": "descartar",
+      "reason": "Cae -9.8% con liquidez de $26M/día, por debajo del filtro de volumen para operar con riesgo controlado."
+     },
+     {
+      "symbol": "SLGL",
+      "verdict": "descartar",
+      "reason": "Cae -5.6% con $28M/día de liquidez y sin nivel técnico claro."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "descartar",
+      "reason": "+5.1% en pre-market sin volumen relativo; subir sin base no justifica entrada con stop razonable."
+     },
+     {
+      "symbol": "WULF",
+      "verdict": "descartar",
+      "reason": "+3.7% en pre-market sin volumen relativo ni nivel con riesgo definido."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "Vi pre-market sin movimientos que justifiquen entrar: GOOGL, NVDA, PDD y SMMT tienen stop activo (285.5, 140.5, 87.0 y 16.9) y ninguna regla de salida se cumple.\nHice: evalué MSTR (vigilar, +10.2% en pre sin confirmación), y RETO, SLGL, IREN y WULF (descartadas por liquidez baja o subidas sin base). No envié órdenes ni cambié stops.\nVigilo en regular: primero órdenes y posiciones; MSTR solo con cierre de 30m confirmando tras la apertura, y RIG con cierre de 30m sobre 5.22 con volumen.",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "MSTR",
+        "verdict": "vigilar",
+        "reason": "+10.2% en pre-market sin volumen regular; sigue sin confirmación de 30m. Solo entraría tras cierre de 30m sobre el máximo de pre-market con volumen y stop bajo el nivel roto."
+       },
+       {
+        "symbol": "RETO",
+        "verdict": "descartar",
+        "reason": "Cae -9.8% con liquidez de $26M/día, por debajo del filtro de volumen para operar con riesgo controlado."
+       },
+       {
+        "symbol": "SLGL",
+        "verdict": "descartar",
+        "reason": "Cae -5.6% con $28M/día de liquidez y sin nivel técnico claro."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "descartar",
+        "reason": "+5.1% en pre-market sin volumen relativo; subir sin base no justifica entrada con stop razonable."
+       },
+       {
+        "symbol": "WULF",
+        "verdict": "descartar",
+        "reason": "+3.7% en pre-market sin volumen relativo ni nivel con riesgo definido."
+       }
+      ]
+     },
+     "result": "Registrado: MSTR, RETO, SLGL, IREN, WULF. Pantalla evaluada."
+    },
+    {
+     "name": "note",
+     "args": {
+      "text": "01-dic 06:08 pre-market: sin cambios. Stops activos: GOOGL 285.5, NVDA 140.5, PDD 87.0, SMMT 16.9. Regular: 1) órdenes y posiciones; 2) MSTR solo con cierre 30m tras apertura confirmando; RIG solo con cierre 30m >5.22 con volumen."
+     },
+     "result": "Anotado."
+    }
+   ],
+   "orders": [],
+   "notes": [
+    "01-dic 06:08 pre-market: sin cambios. Stops activos: GOOGL 285.5, NVDA 140.5, PDD 87.0, SMMT 16.9. Regular: 1) órdenes y posiciones; 2) MSTR solo con cierre 30m tras apertura confirmando; RIG solo con cierre 30m >5.22 con volumen."
+   ],
+   "research": [],
+   "cost": {
+    "usd": 0.002736,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.002736,
+      "calls": 2,
+      "tokens": 22213
+     }
+    }
+   },
+   "account": {
+    "equity": 99077.24,
+    "cash": 60281.54,
+    "buying_power": 349754.12,
+    "last_equity": 98893.84
+   },
+   "positions": 4
   }
  ],
- "spent_usd": 0.010337
+ "spent_usd": 0.013073
 }
