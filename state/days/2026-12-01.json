@@ -3137,7 +3137,152 @@
     "last_equity": 98893.84
    },
    "positions": 4
+  },
+  {
+   "at": "2026-12-01T08:08:16-05:00",
+   "time": "08:08",
+   "session": "pre",
+   "last": false,
+   "budget": {
+    "allowance_today": 0.8019,
+    "limit": 0.6759,
+    "ticks_left": 24,
+    "est_tick": 0.0055,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 21,
+    "shown": [
+     "MSTR",
+     "IREN",
+     "WULF",
+     "SNDK",
+     "JBS",
+     "RIG",
+     "NOK",
+     "CRWV",
+     "SLGL",
+     "ANT",
+     "GEN",
+     "NU",
+     "RETO",
+     "AAL",
+     "SPCX",
+     "WY",
+     "AAPL",
+     "T",
+     "F",
+     "NLY",
+     "CTVA"
+    ],
+    "reviews": [
+     {
+      "symbol": "MSTR",
+      "verdict": "vigilar",
+      "reason": "+8.4% en pre-market sin volumen y sin confirmación; 21d -44% y bajo SMA50. Solo entraría con cierre de 30m sobre el máximo previo en regular."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "descartar",
+      "reason": "+5% en pre-market con volumen relativo 0x; subida sin base y sin nivel con riesgo definido."
+     },
+     {
+      "symbol": "WULF",
+      "verdict": "descartar",
+      "reason": "+4.3% en pre-market, volumen relativo bajo y sin estructura medible."
+     },
+     {
+      "symbol": "SNDK",
+      "verdict": "descartar",
+      "reason": "-4% sin soporte claro en pre-market; caída sin base para comprar y sin nivel con riesgo definido."
+     },
+     {
+      "symbol": "JBS",
+      "verdict": "vigilar",
+      "reason": "-3% en pre-market; liquidez ~$150M/día (cerca del umbral prudente). Solo entraría con ruptura sostenida con volumen en regular y stop claro."
+     },
+     {
+      "symbol": "RIG",
+      "verdict": "vigilar",
+      "reason": "+2.9% en pre-market a 5.23, justo sobre 5.22. Solo con cierre de 30m sobre 5.22 con volumen en regular; stop bajo ese nivel."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "Vi pre-market sin movimientos que justifiquen entrar: GOOGL, NVDA, PDD y SMMT tienen stop activo (285.5, 140.5, 87.0 y 16.9) y ninguna regla de salida se cumple.\nHice: evalué seis nombres de la pantalla. MSTR, RIG y JBS quedan en vigilar; IREN, WULF y SNDK, descartadas por volumen bajo o caídas sin soporte. No envié órdenes ni cambié stops.\nVigilo en regular: primero órdenes y posiciones; MSTR solo con cierre de 30m sobre su máximo previo, RIG con cierre de 30m sobre 5.22 con volumen, y JBS solo con ruptura sostenida y volumen.",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "MSTR",
+        "verdict": "vigilar",
+        "reason": "+8.4% en pre-market sin volumen y sin confirmación; 21d -44% y bajo SMA50. Solo entraría con cierre de 30m sobre el máximo previo en regular."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "descartar",
+        "reason": "+5% en pre-market con volumen relativo 0x; subida sin base y sin nivel con riesgo definido."
+       },
+       {
+        "symbol": "WULF",
+        "verdict": "descartar",
+        "reason": "+4.3% en pre-market, volumen relativo bajo y sin estructura medible."
+       },
+       {
+        "symbol": "SNDK",
+        "verdict": "descartar",
+        "reason": "-4% sin soporte claro en pre-market; caída sin base para comprar y sin nivel con riesgo definido."
+       },
+       {
+        "symbol": "JBS",
+        "verdict": "vigilar",
+        "reason": "-3% en pre-market; liquidez ~$150M/día (cerca del umbral prudente). Solo entraría con ruptura sostenida con volumen en regular y stop claro."
+       },
+       {
+        "symbol": "RIG",
+        "verdict": "vigilar",
+        "reason": "+2.9% en pre-market a 5.23, justo sobre 5.22. Solo con cierre de 30m sobre 5.22 con volumen en regular; stop bajo ese nivel."
+       }
+      ]
+     },
+     "result": "Registrado: MSTR, IREN, WULF, SNDK, JBS, RIG. Pantalla evaluada."
+    },
+    {
+     "name": "note",
+     "args": {
+      "text": "01-dic 08:08 pre-market: sin cambios de cartera. Stops activos: GOOGL 285.5, NVDA 140.5, PDD 87.0, SMMT 16.9. Pantalla: MSTR y RIG, JBS en vigilar; IREN, WULF y SNDK descartadas. Regular: 1) órdenes y posiciones; 2) MSTR solo con cierre 30m sobre máximo previo; RIG solo con cierre 30m >5.22 con volumen; JBS solo ruptura con volumen."
+     },
+     "result": "Anotado."
+    }
+   ],
+   "orders": [],
+   "notes": [
+    "01-dic 08:08 pre-market: sin cambios de cartera. Stops activos: GOOGL 285.5, NVDA 140.5, PDD 87.0, SMMT 16.9. Pantalla: MSTR y RIG, JBS en vigilar; IREN, WULF y SNDK descartadas. Regular: 1) órdenes y posiciones; 2) MSTR solo con cierre 30m sobre máximo previo; RIG solo con cierre 30m >5.22 con volumen; JBS solo ruptura con volumen."
+   ],
+   "research": [],
+   "cost": {
+    "usd": 0.003211,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.003211,
+      "calls": 2,
+      "tokens": 26012
+     }
+    }
+   },
+   "account": {
+    "equity": 99057.54,
+    "cash": 60281.54,
+    "buying_power": 349698.96,
+    "last_equity": 98893.84
+   },
+   "positions": 4
   }
  ],
- "spent_usd": 0.023163
+ "spent_usd": 0.026374
 }
