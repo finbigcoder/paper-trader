@@ -6178,7 +6178,233 @@
     "last_equity": 98893.84
    },
    "positions": 5
+  },
+  {
+   "at": "2026-12-01T17:38:28-05:00",
+   "time": "17:38",
+   "session": "post",
+   "last": false,
+   "budget": {
+    "allowance_today": 0.7042,
+    "limit": 0.68,
+    "ticks_left": 5,
+    "est_tick": 0.006,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 21,
+    "shown": [
+     "PCVX",
+     "SLGL",
+     "BNAI",
+     "SNAP",
+     "RKT",
+     "CIFR",
+     "FCUV",
+     "WULF",
+     "IREN",
+     "SNDK",
+     "AAL",
+     "CRWV",
+     "NOK",
+     "RIG",
+     "SOFI",
+     "ANT",
+     "SPCX",
+     "AMZN",
+     "NU",
+     "AES",
+     "F"
+    ],
+    "reviews": [
+     {
+      "symbol": "PCVX",
+      "verdict": "descartar",
+      "reason": "Caída -24% con 17x de volumen sin base ni nivel de entrada con riesgo definido; liquidez $86M/día."
+     },
+     {
+      "symbol": "SLGL",
+      "verdict": "descartar",
+      "reason": "Subida +35% sobre volumen relativo 3.2x y liquidez de $28M/día; extendida y con spread riesgoso."
+     },
+     {
+      "symbol": "BNAI",
+      "verdict": "descartar",
+      "reason": "Subida +47% con volumen relativo 1.4x; sin nivel claro y con riesgo de salto."
+     },
+     {
+      "symbol": "SNAP",
+      "verdict": "vigilar",
+      "reason": "+9.9% con 3.0x de volumen y liquidez alta, pero sin ruptura confirmada en 30m; solo entraría con cierre 30m sostenido con volumen y stop lógico en regular."
+     },
+     {
+      "symbol": "RKT",
+      "verdict": "descartar",
+      "reason": "+8.4% con volumen relativo 1.6x sobre movimiento ya extendido; sin retroceso con nivel definido."
+     },
+     {
+      "symbol": "SNDK",
+      "verdict": "descartar",
+      "reason": "+1.1% con 3.2x de volumen pero sin dirección ni nivel; ya descartada en sesiones previas."
+     },
+     {
+      "symbol": "AMZN",
+      "verdict": "descartar",
+      "reason": "+0.8% sin movimiento significativo; no hay setup con riesgo definido."
+     },
+     {
+      "symbol": "CIFR",
+      "verdict": "descartar",
+      "reason": "+7.6% con volumen relativo 1.1x; sin volumen que respalde el movimiento."
+     },
+     {
+      "symbol": "FCUV",
+      "verdict": "descartar",
+      "reason": "-30.6% con volumen relativo 0.1x y liquidez de $46M/día; caída sin soporte medible."
+     },
+     {
+      "symbol": "WULF",
+      "verdict": "descartar",
+      "reason": "+5.8% con volumen relativo 0.9x; sin setup ni nivel definido."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "descartar",
+      "reason": "+4.1% con volumen relativo 1.1x; sin ruptura ni nivel con riesgo acotado."
+     },
+     {
+      "symbol": "AAL",
+      "verdict": "descartar",
+      "reason": "-2.3% con volumen relativo 1.4x; sin nivel claro para operar."
+     },
+     {
+      "symbol": "CRWV",
+      "verdict": "descartar",
+      "reason": "+4.4% con volumen relativo 0.7x; sin volumen que respalde."
+     },
+     {
+      "symbol": "F",
+      "verdict": "descartar",
+      "reason": "Plano (-0.1%); sin catalizador ni nivel."
+     },
+     {
+      "symbol": "AES",
+      "verdict": "descartar",
+      "reason": "Plano (+0.1%) aunque 3.6x de volumen; sin dirección ni nivel."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "**Vi:** post-market sin novedades relevantes. Cartera con stops activos: GOOGL 285.5, NVDA 140.5, PDD 87.0, SMMT 21.8 y BE 212. BE está en 223.37, cerca de su nivel de entrada 229.90, pero sin regla de salida cumplida.\n**Hice:** evalué las 15 de la pantalla. Descarté PCVX, SLGL, BNAI, RKT, SNDK, AMZN, CIFR, FCUV, WULF, IREN, AAL, CRWV, F y AES por caídas o subidas sin volumen, liquidez insuficiente o falta de nivel. No envié órdenes ni cambié stops.\n**Vigilo:** en regular, primero órdenes y stops activos. SNAP solo con cierre 30m sostenido con volumen y stop lógico. BE sigue con stop 212.",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "PCVX",
+        "verdict": "descartar",
+        "reason": "Caída -24% con 17x de volumen sin base ni nivel de entrada con riesgo definido; liquidez $86M/día."
+       },
+       {
+        "symbol": "SLGL",
+        "verdict": "descartar",
+        "reason": "Subida +35% sobre volumen relativo 3.2x y liquidez de $28M/día; extendida y con spread riesgoso."
+       },
+       {
+        "symbol": "BNAI",
+        "verdict": "descartar",
+        "reason": "Subida +47% con volumen relativo 1.4x; sin nivel claro y con riesgo de salto."
+       },
+       {
+        "symbol": "SNAP",
+        "verdict": "vigilar",
+        "reason": "+9.9% con 3.0x de volumen y liquidez alta, pero sin ruptura confirmada en 30m; solo entraría con cierre 30m sostenido con volumen y stop lógico en regular."
+       },
+       {
+        "symbol": "RKT",
+        "verdict": "descartar",
+        "reason": "+8.4% con volumen relativo 1.6x sobre movimiento ya extendido; sin retroceso con nivel definido."
+       },
+       {
+        "symbol": "SNDK",
+        "verdict": "descartar",
+        "reason": "+1.1% con 3.2x de volumen pero sin dirección ni nivel; ya descartada en sesiones previas."
+       },
+       {
+        "symbol": "AMZN",
+        "verdict": "descartar",
+        "reason": "+0.8% sin movimiento significativo; no hay setup con riesgo definido."
+       },
+       {
+        "symbol": "CIFR",
+        "verdict": "descartar",
+        "reason": "+7.6% con volumen relativo 1.1x; sin volumen que respalde el movimiento."
+       },
+       {
+        "symbol": "FCUV",
+        "verdict": "descartar",
+        "reason": "-30.6% con volumen relativo 0.1x y liquidez de $46M/día; caída sin soporte medible."
+       },
+       {
+        "symbol": "WULF",
+        "verdict": "descartar",
+        "reason": "+5.8% con volumen relativo 0.9x; sin setup ni nivel definido."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "descartar",
+        "reason": "+4.1% con volumen relativo 1.1x; sin ruptura ni nivel con riesgo acotado."
+       },
+       {
+        "symbol": "AAL",
+        "verdict": "descartar",
+        "reason": "-2.3% con volumen relativo 1.4x; sin nivel claro para operar."
+       },
+       {
+        "symbol": "CRWV",
+        "verdict": "descartar",
+        "reason": "+4.4% con volumen relativo 0.7x; sin volumen que respalde."
+       },
+       {
+        "symbol": "F",
+        "verdict": "descartar",
+        "reason": "Plano (-0.1%); sin catalizador ni nivel."
+       },
+       {
+        "symbol": "AES",
+        "verdict": "descartar",
+        "reason": "Plano (+0.1%) aunque 3.6x de volumen; sin dirección ni nivel."
+       }
+      ]
+     },
+     "result": "Registrado: PCVX, SLGL, BNAI, SNAP, RKT, SNDK, AMZN, CIFR, FCUV, WULF, IREN, AAL, CRWV, F, AES. Pantalla evaluada."
+    }
+   ],
+   "orders": [],
+   "notes": [],
+   "research": [],
+   "cost": {
+    "usd": 0.003517,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.003517,
+      "calls": 2,
+      "tokens": 28249
+     }
+    }
+   },
+   "account": {
+    "equity": 99769.47,
+    "cash": 51085.4,
+    "buying_power": 340657.0,
+    "last_equity": 98893.84
+   },
+   "positions": 5
   }
  ],
- "spent_usd": 0.116823
+ "spent_usd": 0.12034
 }
