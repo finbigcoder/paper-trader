@@ -3282,7 +3282,142 @@
     "last_equity": 98893.84
    },
    "positions": 4
+  },
+  {
+   "at": "2026-12-01T08:38:34-05:00",
+   "time": "08:38",
+   "session": "pre",
+   "last": false,
+   "budget": {
+    "allowance_today": 0.7986,
+    "limit": 0.6865,
+    "ticks_left": 23,
+    "est_tick": 0.0051,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 21,
+    "shown": [
+     "RETO",
+     "MSTR",
+     "IREN",
+     "RIG",
+     "WULF",
+     "ANT",
+     "SLGL",
+     "NOK",
+     "GEN",
+     "CRWV",
+     "NU",
+     "WY",
+     "SPCX",
+     "F",
+     "AAPL",
+     "SNDK",
+     "T",
+     "AAL",
+     "NLY",
+     "CTVA",
+     "JBS"
+    ],
+    "reviews": [
+     {
+      "symbol": "RETO",
+      "verdict": "descartar",
+      "reason": "Subida +20.4% sin volumen relativo medible y liquidez de $26M/día; salto sin base ni nivel con riesgo definido."
+     },
+     {
+      "symbol": "MSTR",
+      "verdict": "vigilar",
+      "reason": "+7.2% en pre sin volumen; 21 días -44% y bajo SMA50. Solo entraría con cierre de 30m sobre máximo previo confirmado en regular."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "descartar",
+      "reason": "+4.1% en pre sin volumen relativo ni base; sin nivel de entrada con riesgo definido."
+     },
+     {
+      "symbol": "RIG",
+      "verdict": "vigilar",
+      "reason": "Precio 5.28 ya sobre 5.22, pero sin volumen confirmado en barras regulares. Entrada solo con cierre de 30m sobre 5.22 con volumen, stop bajo ese nivel."
+     },
+     {
+      "symbol": "WULF",
+      "verdict": "descartar",
+      "reason": "+3.6% en pre sin volumen ni soporte definido; subida sin base."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "**Vi:** pre-market sin movimientos que justifiquen entrar. GOOGL, NVDA, PDD y SMMT tienen stop activo (285.5, 140.5, 87.0 y 16.9) y ninguna regla de salida se cumple.\n**Hice:** evalué las cinco primeras de la pantalla. RETO, IREN y WULF quedan descartadas por subidas sin base o volumen insuficiente. MSTR y RIG quedan en vigilar. No envié órdenes ni cambié stops.\n**Vigilo en regular:** primero órdenes y posiciones. MSTR solo con cierre de 30m sobre su máximo previo, y RIG con cierre de 30m sobre 5.22 con volumen.",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "RETO",
+        "verdict": "descartar",
+        "reason": "Subida +20.4% sin volumen relativo medible y liquidez de $26M/día; salto sin base ni nivel con riesgo definido."
+       },
+       {
+        "symbol": "MSTR",
+        "verdict": "vigilar",
+        "reason": "+7.2% en pre sin volumen; 21 días -44% y bajo SMA50. Solo entraría con cierre de 30m sobre máximo previo confirmado en regular."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "descartar",
+        "reason": "+4.1% en pre sin volumen relativo ni base; sin nivel de entrada con riesgo definido."
+       },
+       {
+        "symbol": "RIG",
+        "verdict": "vigilar",
+        "reason": "Precio 5.28 ya sobre 5.22, pero sin volumen confirmado en barras regulares. Entrada solo con cierre de 30m sobre 5.22 con volumen, stop bajo ese nivel."
+       },
+       {
+        "symbol": "WULF",
+        "verdict": "descartar",
+        "reason": "+3.6% en pre sin volumen ni soporte definido; subida sin base."
+       }
+      ]
+     },
+     "result": "Registrado: RETO, MSTR, IREN, RIG, WULF. Pantalla evaluada."
+    },
+    {
+     "name": "note",
+     "args": {
+      "text": "01-dic 08:38 pre-market: sin cambios de cartera. Stops activos: GOOGL 285.5, NVDA 140.5, PDD 87.0, SMMT 16.9. Pantalla: RETO, IREN, WULF descartadas; MSTR y RIG en vigilar (MSTR: cierre 30m sobre máximo previo en regular; RIG: cierre 30m >5.22 con volumen). JBS vigilar. Regular: 1) órdenes y posiciones."
+     },
+     "result": "Anotado."
+    }
+   ],
+   "orders": [],
+   "notes": [
+    "01-dic 08:38 pre-market: sin cambios de cartera. Stops activos: GOOGL 285.5, NVDA 140.5, PDD 87.0, SMMT 16.9. Pantalla: RETO, IREN, WULF descartadas; MSTR y RIG en vigilar (MSTR: cierre 30m sobre máximo previo en regular; RIG: cierre 30m >5.22 con volumen). JBS vigilar. Regular: 1) órdenes y posiciones."
+   ],
+   "research": [],
+   "cost": {
+    "usd": 0.003081,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.003081,
+      "calls": 2,
+      "tokens": 25651
+     }
+    }
+   },
+   "account": {
+    "equity": 99070.24,
+    "cash": 60281.54,
+    "buying_power": 349734.51,
+    "last_equity": 98893.84
+   },
+   "positions": 4
   }
  ],
- "spent_usd": 0.026374
+ "spent_usd": 0.029455
 }
