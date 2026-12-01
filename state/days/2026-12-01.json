@@ -5891,7 +5891,152 @@
     "last_equity": 98893.84
    },
    "positions": 5
+  },
+  {
+   "at": "2026-12-01T16:38:38-05:00",
+   "time": "16:38",
+   "session": "post",
+   "last": false,
+   "budget": {
+    "allowance_today": 0.7131,
+    "limit": 0.6773,
+    "ticks_left": 7,
+    "est_tick": 0.006,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 21,
+    "shown": [
+     "PCVX",
+     "SLGL",
+     "BNAI",
+     "SNAP",
+     "SNDK",
+     "CIFR",
+     "IREN",
+     "WULF",
+     "FCUV",
+     "RKT",
+     "ANT",
+     "CRWV",
+     "AAL",
+     "NOK",
+     "AMZN",
+     "SOFI",
+     "RIG",
+     "SPCX",
+     "AES",
+     "F",
+     "NU"
+    ],
+    "reviews": [
+     {
+      "symbol": "PCVX",
+      "verdict": "descartar",
+      "reason": "Cae -24.9% con 17x de volumen relativo y sin soporte medible; no hay nivel con riesgo definido."
+     },
+     {
+      "symbol": "SLGL",
+      "verdict": "descartar",
+      "reason": "Subida +23% sobre extensión fuerte y liquidez de $28M/día, insuficiente para entrar y salir limpio."
+     },
+     {
+      "symbol": "BNAI",
+      "verdict": "descartar",
+      "reason": "Sube +42% con solo 1.4x de volumen y liquidez de $35M/día; movimiento sin respaldo ni nivel."
+     },
+     {
+      "symbol": "SNAP",
+      "verdict": "vigilar",
+      "reason": "+10.5% con 3x de volumen y $239M/día; solo entraría con cierre 30m sostenido con volumen en regular y stop lógico."
+     },
+     {
+      "symbol": "SNDK",
+      "verdict": "descartar",
+      "reason": "+3.5% sin ruptura clara ni nivel de entrada con riesgo definido."
+     },
+     {
+      "symbol": "RIG",
+      "verdict": "vigilar",
+      "reason": "Último 5.20 (+2.4%), 0.9x de volumen; solo con cierre 30m sobre 5.22 con volumen, stop bajo ese nivel."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "**Vi:** post-market sin novedades. Cartera con stops activos: GOOGL 285.5, NVDA 140.5, PDD 87.0, SMMT 21.8 y BE 212.\n**Hice:** evalué las seis primeras de la pantalla. PCVX, SLGL, BNAI y SNDK quedan descartadas por caídas o subidas sin base, liquidez insuficiente o falta de nivel. SNAP y RIG quedan en vigilar. No envié órdenes ni cambié stops.\n**Vigilo:** en regular, primero órdenes y stops. SNAP solo con cierre 30m sostenido con volumen; RIG solo con cierre 30m sobre 5.22 con volumen.",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "PCVX",
+        "verdict": "descartar",
+        "reason": "Cae -24.9% con 17x de volumen relativo y sin soporte medible; no hay nivel con riesgo definido."
+       },
+       {
+        "symbol": "SLGL",
+        "verdict": "descartar",
+        "reason": "Subida +23% sobre extensión fuerte y liquidez de $28M/día, insuficiente para entrar y salir limpio."
+       },
+       {
+        "symbol": "BNAI",
+        "verdict": "descartar",
+        "reason": "Sube +42% con solo 1.4x de volumen y liquidez de $35M/día; movimiento sin respaldo ni nivel."
+       },
+       {
+        "symbol": "SNAP",
+        "verdict": "vigilar",
+        "reason": "+10.5% con 3x de volumen y $239M/día; solo entraría con cierre 30m sostenido con volumen en regular y stop lógico."
+       },
+       {
+        "symbol": "SNDK",
+        "verdict": "descartar",
+        "reason": "+3.5% sin ruptura clara ni nivel de entrada con riesgo definido."
+       },
+       {
+        "symbol": "RIG",
+        "verdict": "vigilar",
+        "reason": "Último 5.20 (+2.4%), 0.9x de volumen; solo con cierre 30m sobre 5.22 con volumen, stop bajo ese nivel."
+       }
+      ]
+     },
+     "result": "Registrado: PCVX, SLGL, BNAI, SNAP, SNDK, RIG. Pantalla evaluada."
+    },
+    {
+     "name": "note",
+     "args": {
+      "text": "01-dic 16:38 post-market: sin cambios en cartera. Stops activos: GOOGL 285.5 (734ab1e5), NVDA 140.5 (ffea31c6), PDD 87.0 (62717d6e), SMMT 21.8 (8ff56af3), BE 212 (d35cea4e). Vigilo en regular: SNAP (cierre 30m sostenido con volumen) y RIG (cierre 30m >5.22 con volumen). Primero en regular: órdenes y posiciones."
+     },
+     "result": "Anotado."
+    }
+   ],
+   "orders": [],
+   "notes": [
+    "01-dic 16:38 post-market: sin cambios en cartera. Stops activos: GOOGL 285.5 (734ab1e5), NVDA 140.5 (ffea31c6), PDD 87.0 (62717d6e), SMMT 21.8 (8ff56af3), BE 212 (d35cea4e). Vigilo en regular: SNAP (cierre 30m sostenido con volumen) y RIG (cierre 30m >5.22 con volumen). Primero en regular: órdenes y posiciones."
+   ],
+   "research": [],
+   "cost": {
+    "usd": 0.003587,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.003587,
+      "calls": 2,
+      "tokens": 28580
+     }
+    }
+   },
+   "account": {
+    "equity": 100301.57,
+    "cash": 51085.4,
+    "buying_power": 342146.88,
+    "last_equity": 98893.84
+   },
+   "positions": 5
   }
  ],
- "spent_usd": 0.108326
+ "spent_usd": 0.111913
 }
