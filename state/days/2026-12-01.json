@@ -2838,7 +2838,161 @@
     "last_equity": 98893.84
    },
    "positions": 4
+  },
+  {
+   "at": "2026-12-01T07:08:37-05:00",
+   "time": "07:08",
+   "session": "pre",
+   "last": false,
+   "budget": {
+    "allowance_today": 0.8082,
+    "limit": 0.6577,
+    "ticks_left": 26,
+    "est_tick": 0.006,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 21,
+    "shown": [
+     "MSTR",
+     "IREN",
+     "WULF",
+     "RETO",
+     "CRWV",
+     "RIG",
+     "SLGL",
+     "ANT",
+     "NOK",
+     "SNDK",
+     "GEN",
+     "NU",
+     "SPCX",
+     "AAPL",
+     "AAL",
+     "T",
+     "JBS",
+     "F",
+     "NLY",
+     "CTVA"
+    ],
+    "reviews": [
+     {
+      "symbol": "MSTR",
+      "verdict": "vigilar",
+      "reason": "+9.4% en pre sin volumen confirmado; 21d -44% y bajo SMA50. Solo entraría con cierre de 30m sobre el máximo previo en regular, con stop bajo ese nivel."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "descartar",
+      "reason": "+5.9% en pre con volumen relativo 0.0x y sin nivel de entrada con riesgo definido. Subida sin base."
+     },
+     {
+      "symbol": "WULF",
+      "verdict": "descartar",
+      "reason": "+4.8% en pre, volumen relativo bajo y sin estructura previa que defina un stop."
+     },
+     {
+      "symbol": "RETO",
+      "verdict": "descartar",
+      "reason": "Liquidez de $26M/día, por debajo del mínimo de la pantalla y con spread ancho; cae -3.8%."
+     },
+     {
+      "symbol": "CRWV",
+      "verdict": "descartar",
+      "reason": "+3.2% en pre sin setup medible; liquidez alta pero sin nivel con riesgo definido."
+     },
+     {
+      "symbol": "ANT",
+      "verdict": "descartar",
+      "reason": "-2.6% en pre sin soporte claro; no hay setup con stop definido."
+     },
+     {
+      "symbol": "NOK",
+      "verdict": "descartar",
+      "reason": "+2.4% en pre, movimiento pequeño sin catalizador ni nivel con riesgo."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "Vi pre-market sin movimientos que justifiquen entrar. GOOGL, NVDA, PDD y SMMT siguen con stop activo (285.5, 140.5, 87.0 y 16.9) y ninguna regla de salida se cumple.\nHice: evalué MSTR, IREN, WULF, RETO, CRWV, ANT y NOK. MSTR queda en vigilar; las demás, descartadas por falta de setup, liquidez baja o subidas sin base. No envié órdenes ni cambié stops.\nVigilo en regular: primero órdenes y posiciones; MSTR solo con cierre de 30m sobre su máximo previo, y RIG con cierre de 30m sobre 5.22 con volumen.",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "MSTR",
+        "verdict": "vigilar",
+        "reason": "+9.4% en pre sin volumen confirmado; 21d -44% y bajo SMA50. Solo entraría con cierre de 30m sobre el máximo previo en regular, con stop bajo ese nivel."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "descartar",
+        "reason": "+5.9% en pre con volumen relativo 0.0x y sin nivel de entrada con riesgo definido. Subida sin base."
+       },
+       {
+        "symbol": "WULF",
+        "verdict": "descartar",
+        "reason": "+4.8% en pre, volumen relativo bajo y sin estructura previa que defina un stop."
+       },
+       {
+        "symbol": "RETO",
+        "verdict": "descartar",
+        "reason": "Liquidez de $26M/día, por debajo del mínimo de la pantalla y con spread ancho; cae -3.8%."
+       },
+       {
+        "symbol": "CRWV",
+        "verdict": "descartar",
+        "reason": "+3.2% en pre sin setup medible; liquidez alta pero sin nivel con riesgo definido."
+       },
+       {
+        "symbol": "ANT",
+        "verdict": "descartar",
+        "reason": "-2.6% en pre sin soporte claro; no hay setup con stop definido."
+       },
+       {
+        "symbol": "NOK",
+        "verdict": "descartar",
+        "reason": "+2.4% en pre, movimiento pequeño sin catalizador ni nivel con riesgo."
+       }
+      ]
+     },
+     "result": "Registrado: MSTR, IREN, WULF, RETO, CRWV, ANT, NOK. Pantalla evaluada."
+    },
+    {
+     "name": "note",
+     "args": {
+      "text": "01-dic 07:08 pre-market: sin cambios. Stops activos: GOOGL 285.5, NVDA 140.5, PDD 87.0, SMMT 16.9. MSTR vigilar (solo cierre 30m sobre máximo previo en regular). RIG: cierre 30m >5.22 con volumen. Primer paso en regular: órdenes y posiciones."
+     },
+     "result": "Anotado."
+    }
+   ],
+   "orders": [],
+   "notes": [
+    "01-dic 07:08 pre-market: sin cambios. Stops activos: GOOGL 285.5, NVDA 140.5, PDD 87.0, SMMT 16.9. MSTR vigilar (solo cierre 30m sobre máximo previo en regular). RIG: cierre 30m >5.22 con volumen. Primer paso en regular: órdenes y posiciones."
+   ],
+   "research": [],
+   "cost": {
+    "usd": 0.003004,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.003004,
+      "calls": 2,
+      "tokens": 24222
+     }
+    }
+   },
+   "account": {
+    "equity": 99119.1,
+    "cash": 60281.54,
+    "buying_power": 349871.32,
+    "last_equity": 98893.84
+   },
+   "positions": 4
   }
  ],
- "spent_usd": 0.017156
+ "spent_usd": 0.02016
 }
