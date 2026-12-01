@@ -2421,7 +2421,149 @@
     "last_equity": 98893.84
    },
    "positions": 4
+  },
+  {
+   "at": "2026-12-01T05:38:31-05:00",
+   "time": "05:38",
+   "session": "pre",
+   "last": false,
+   "budget": {
+    "allowance_today": 0.8181,
+    "limit": 0.6339,
+    "ticks_left": 29,
+    "est_tick": 0.0066,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 21,
+    "shown": [
+     "MSTR",
+     "IREN",
+     "SNDK",
+     "ANT",
+     "WULF",
+     "CRWV",
+     "RETO",
+     "RIG",
+     "NOK",
+     "NU",
+     "JBS",
+     "SPCX",
+     "AAPL",
+     "CTVA",
+     "T",
+     "AAL",
+     "F",
+     "NLY"
+    ],
+    "reviews": [
+     {
+      "symbol": "MSTR",
+      "verdict": "vigilar",
+      "reason": "+8.8% en pre-market, sin confirmación en regular; solo entraría con cierre de 30m tras la apertura que sostenga el nivel."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "descartar",
+      "reason": "+3.9% en pre con volumen relativo bajo y sin nivel con riesgo definido."
+     },
+     {
+      "symbol": "SNDK",
+      "verdict": "descartar",
+      "reason": "-3.5% en pre sin soporte medible; caída sin base."
+     },
+     {
+      "symbol": "ANT",
+      "verdict": "descartar",
+      "reason": "-2.8% en pre, sin setup ni nivel con riesgo definido."
+     },
+     {
+      "symbol": "WULF",
+      "verdict": "descartar",
+      "reason": "+2.8% en pre con volumen relativo bajo y sin nivel claro."
+     },
+     {
+      "symbol": "CRWV",
+      "verdict": "descartar",
+      "reason": "+2.2% en pre sin nivel con riesgo definido."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "Vi pre-market sin cambios relevantes: GOOGL, NVDA, PDD y SMMT tienen stop activo (285.5, 140.5, 87.0 y 16.9), y ninguna regla de salida se cumple.\nHice: evalué seis nombres de la pantalla. MSTR queda en vigilar (+8.8% en pre, sin confirmación); IREN, SNDK, ANT, WULF y CRWV quedan descartadas por falta de setup, volumen bajo o caída sin soporte. No envié órdenes ni cambié stops.\nVigilo en regular: primero órdenes y posiciones; MSTR solo con cierre de 30m tras la apertura que confirme, y RIG solo con cierre de 30m sobre 5.22 con volumen.",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "MSTR",
+        "verdict": "vigilar",
+        "reason": "+8.8% en pre-market, sin confirmación en regular; solo entraría con cierre de 30m tras la apertura que sostenga el nivel."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "descartar",
+        "reason": "+3.9% en pre con volumen relativo bajo y sin nivel con riesgo definido."
+       },
+       {
+        "symbol": "SNDK",
+        "verdict": "descartar",
+        "reason": "-3.5% en pre sin soporte medible; caída sin base."
+       },
+       {
+        "symbol": "ANT",
+        "verdict": "descartar",
+        "reason": "-2.8% en pre, sin setup ni nivel con riesgo definido."
+       },
+       {
+        "symbol": "WULF",
+        "verdict": "descartar",
+        "reason": "+2.8% en pre con volumen relativo bajo y sin nivel claro."
+       },
+       {
+        "symbol": "CRWV",
+        "verdict": "descartar",
+        "reason": "+2.2% en pre sin nivel con riesgo definido."
+       }
+      ]
+     },
+     "result": "Registrado: MSTR, IREN, SNDK, ANT, WULF, CRWV. Pantalla evaluada."
+    },
+    {
+     "name": "note",
+     "args": {
+      "text": "01-dic 05:38 pre-market: sin cambios de datos. Stops activos: GOOGL 285.5, NVDA 140.5, PDD 87.0, SMMT 16.9. Regular: 1) órdenes y posiciones; 2) MSTR solo con cierre 30m tras apertura confirmando; RIG solo con cierre 30m >5.22 con volumen."
+     },
+     "result": "Anotado."
+    }
+   ],
+   "orders": [],
+   "notes": [
+    "01-dic 05:38 pre-market: sin cambios de datos. Stops activos: GOOGL 285.5, NVDA 140.5, PDD 87.0, SMMT 16.9. Regular: 1) órdenes y posiciones; 2) MSTR solo con cierre 30m tras apertura confirmando; RIG solo con cierre 30m >5.22 con volumen."
+   ],
+   "research": [],
+   "cost": {
+    "usd": 0.002658,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.002658,
+      "calls": 2,
+      "tokens": 21282
+     }
+    }
+   },
+   "account": {
+    "equity": 99025.44,
+    "cash": 60281.54,
+    "buying_power": 349609.08,
+    "last_equity": 98893.84
+   },
+   "positions": 4
   }
  ],
- "spent_usd": 0.007679
+ "spent_usd": 0.010337
 }
