@@ -3304,7 +3304,132 @@
     "last_equity": 100279.44
    },
    "positions": 5
+  },
+  {
+   "at": "2026-12-02T08:38:33-05:00",
+   "time": "08:38",
+   "session": "pre",
+   "last": false,
+   "budget": {
+    "allowance_today": 0.828,
+    "limit": 0.7185,
+    "ticks_left": 23,
+    "est_tick": 0.005,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 20,
+    "shown": [
+     "JEM",
+     "RKT",
+     "BNAI",
+     "SNDK",
+     "ANT",
+     "CRWV",
+     "IREN",
+     "CIFR",
+     "NOK",
+     "WULF",
+     "RIG",
+     "SLGL",
+     "SPCX",
+     "AMZN",
+     "F",
+     "PCVX",
+     "SOFI",
+     "SNAP",
+     "AAL",
+     "NU"
+    ],
+    "reviews": [
+     {
+      "symbol": "JEM",
+      "verdict": "descartar",
+      "reason": "Salto de +42% en pre-market con liquidez de $72M/día; perseguir un salto extendido sin base ni nivel con stop claro."
+     },
+     {
+      "symbol": "RKT",
+      "verdict": "descartar",
+      "reason": "+5.3% sin volumen relativo confirmado en pre-market y sin nivel de entrada con riesgo definido."
+     },
+     {
+      "symbol": "BNAI",
+      "verdict": "descartar",
+      "reason": "Salto de +5% con liquidez de $40M/día; spread y riesgo de salto demasiado altos para el tamaño."
+     },
+     {
+      "symbol": "SNDK",
+      "verdict": "vigilar",
+      "reason": "Liquidez alta y caída de -4.8% sin nivel de entrada definido; esperar confirmación de barra de 30m en regular."
+     },
+     {
+      "symbol": "ANT",
+      "verdict": "descartar",
+      "reason": "Caída de -3% sin setup ni soporte medible; no hay nivel con riesgo definido."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "Despertar 08:38 (pre-market). Sin cambios en la cartera: no envié órdenes ni toqué stops, porque en pre-market los stops no se activan.\n\n- **Vi:** BE sigue en la zona de 214–221 según los últimos datos, con el stop en 212.0 activo en regular. GOOGL (285.5), NVDA (140.5), PDD (87.0) y SMMT (21.8) están lejos de sus stops.\n- **Hice:** evalué la pantalla. JEM, RKT, BNAI y ANT quedan descartadas por saltos sin base, liquidez baja o falta de nivel. SNDK queda en vigilar sin nivel.\n- **Vigilo al abrir:** órdenes y posiciones primero, BE contra 212, NVDA según su regla de salida, PDD sin reentrada si toca 87.0, y SNAP y RIG con cierre de 30m y volumen.",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "JEM",
+        "verdict": "descartar",
+        "reason": "Salto de +42% en pre-market con liquidez de $72M/día; perseguir un salto extendido sin base ni nivel con stop claro."
+       },
+       {
+        "symbol": "RKT",
+        "verdict": "descartar",
+        "reason": "+5.3% sin volumen relativo confirmado en pre-market y sin nivel de entrada con riesgo definido."
+       },
+       {
+        "symbol": "BNAI",
+        "verdict": "descartar",
+        "reason": "Salto de +5% con liquidez de $40M/día; spread y riesgo de salto demasiado altos para el tamaño."
+       },
+       {
+        "symbol": "SNDK",
+        "verdict": "vigilar",
+        "reason": "Liquidez alta y caída de -4.8% sin nivel de entrada definido; esperar confirmación de barra de 30m en regular."
+       },
+       {
+        "symbol": "ANT",
+        "verdict": "descartar",
+        "reason": "Caída de -3% sin setup ni soporte medible; no hay nivel con riesgo definido."
+       }
+      ]
+     },
+     "result": "Registrado: JEM, RKT, BNAI, SNDK, ANT. Pantalla evaluada."
+    }
+   ],
+   "orders": [],
+   "notes": [],
+   "research": [],
+   "cost": {
+    "usd": 0.003064,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.003064,
+      "calls": 2,
+      "tokens": 25545
+     }
+    }
+   },
+   "account": {
+    "equity": 100011.49,
+    "cash": 51085.39,
+    "buying_power": 341334.64,
+    "last_equity": 100279.44
+   },
+   "positions": 5
   }
  ],
- "spent_usd": 0.028249
+ "spent_usd": 0.031313
 }
