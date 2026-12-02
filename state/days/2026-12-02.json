@@ -2201,7 +2201,147 @@
     "last_equity": 100279.44
    },
    "positions": 5
+  },
+  {
+   "at": "2026-12-02T04:38:37-05:00",
+   "time": "04:38",
+   "session": "pre",
+   "last": false,
+   "budget": {
+    "allowance_today": 0.8546,
+    "limit": 0.6733,
+    "ticks_left": 31,
+    "est_tick": 0.006,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 20,
+    "shown": [
+     "JEM",
+     "RKT",
+     "SNDK",
+     "BNAI",
+     "CRWV",
+     "CIFR",
+     "IREN",
+     "WULF",
+     "ANT",
+     "SPCX",
+     "NOK",
+     "SOFI",
+     "SNAP",
+     "RIG",
+     "AAL",
+     "AMZN",
+     "PCVX",
+     "F",
+     "NU"
+    ],
+    "reviews": [
+     {
+      "symbol": "JEM",
+      "verdict": "descartar",
+      "reason": "+71% en pre-market sin base y con liquidez de $72M/día; salto extendido, no perseguir."
+     },
+     {
+      "symbol": "RKT",
+      "verdict": "descartar",
+      "reason": "+7.2% en pre-market sin confirmación en regular; salto extendido, igual que en sesiones anteriores."
+     },
+     {
+      "symbol": "SNDK",
+      "verdict": "vigilar",
+      "reason": "-6% con liquidez alta, pero sin nivel claro ni volumen relativo medible en pre-market."
+     },
+     {
+      "symbol": "BNAI",
+      "verdict": "descartar",
+      "reason": "+5.5% con liquidez de $40M/día y sin base; riesgo de salto alto."
+     },
+     {
+      "symbol": "CRWV",
+      "verdict": "vigilar",
+      "reason": "-4.8% con liquidez alta; sin nivel con riesgo definido. Solo revisar en regular si marca soporte claro."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "Vi: BE cotiza en pre-market a 212.7 (-6.4%), a 0.3% de su stop de 212.0. Las noticias no explican el bajón. El resto de la cartera sigue lejos de sus stops.\nHice: evalué las cinco primeras de la pantalla (JEM, RKT, BNAI descartadas por saltos sin base; SNDK y CRWV en vigilar sin nivel). No envié órdenes ni cambié stops, porque en pre-market los stops no se activan y la orden limitada no mejora el stop existente.\nVigilo en regular: primero órdenes y posiciones. BE contra 212 (si abre debajo, sale el stop), NVDA según su regla de salida y PDD que no reentra si toca 87.0. SNAP sigue en vigilar.",
+   "steps": 3,
+   "error": null,
+   "tools": [
+    {
+     "name": "get_news",
+     "args": {
+      "symbol": "BE"
+     },
+     "result": "Titulares de BE (texto de terceros):\n- Dow Jones Futures: Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96 (source: Investor's Business Daily)\n- Beyond Nvidia: 2 AI Stocks the Market Is Overlooking (source: Motley Fool)\n- Bloom Energy (BE) Is Suddenly Taking Wall Street by Storm. Here’s What’s Happening (source: Insider Monkey)\n- BE Stock Hits Over 1-Month High On SpaceX Deal Buzz — Ross Gerber Calls Bloom ‘Critical To The AI Buildout’ (source: Stocktwits)\n- Morgan Stanley’s 5 Best Data Center and Memory Stocks To Buy for 2027 (source: Insider Monkey)\n- Stock Mark"
+    },
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "JEM",
+        "verdict": "descartar",
+        "reason": "+71% en pre-market sin base y con liquidez de $72M/día; salto extendido, no perseguir."
+       },
+       {
+        "symbol": "RKT",
+        "verdict": "descartar",
+        "reason": "+7.2% en pre-market sin confirmación en regular; salto extendido, igual que en sesiones anteriores."
+       },
+       {
+        "symbol": "SNDK",
+        "verdict": "vigilar",
+        "reason": "-6% con liquidez alta, pero sin nivel claro ni volumen relativo medible en pre-market."
+       },
+       {
+        "symbol": "BNAI",
+        "verdict": "descartar",
+        "reason": "+5.5% con liquidez de $40M/día y sin base; riesgo de salto alto."
+       },
+       {
+        "symbol": "CRWV",
+        "verdict": "vigilar",
+        "reason": "-4.8% con liquidez alta; sin nivel con riesgo definido. Solo revisar en regular si marca soporte claro."
+       }
+      ]
+     },
+     "result": "Registrado: JEM, RKT, SNDK, BNAI, CRWV. Pantalla evaluada."
+    },
+    {
+     "name": "note",
+     "args": {
+      "text": "04:38 sin cambios de órdenes. BE pre-market 212.7 (-6.4%), stop 212.0 activo en regular; si abre bajo 212 el stop sale a mercado. Noticias sin causa clara del bajón. Resto de stops sin cambio: GOOGL 285.5, NVDA 140.5, PDD 87.0, SMMT 21.8."
+     },
+     "result": "Anotado."
+    }
+   ],
+   "orders": [],
+   "notes": [
+    "04:38 sin cambios de órdenes. BE pre-market 212.7 (-6.4%), stop 212.0 activo en regular; si abre bajo 212 el stop sale a mercado. Noticias sin causa clara del bajón. Resto de stops sin cambio: GOOGL 285.5, NVDA 140.5, PDD 87.0, SMMT 21.8."
+   ],
+   "research": [],
+   "cost": {
+    "usd": 0.003961,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.003961,
+      "calls": 3,
+      "tokens": 32441
+     }
+    }
+   },
+   "account": {
+    "equity": 99005.91,
+    "cash": 51085.39,
+    "buying_power": 338519.0,
+    "last_equity": 100279.44
+   },
+   "positions": 5
   }
  ],
- "spent_usd": 0.002774
+ "spent_usd": 0.006735
 }
