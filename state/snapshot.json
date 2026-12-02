@@ -1,57 +1,64 @@
 {
- "updated_at": "2026-12-02T15:08:22-05:00",
+ "updated_at": "2026-12-02T15:38:26-05:00",
  "broker": "Alpaca paper",
  "account": {
-  "equity": 100808.49,
-  "cash": 41005.39,
-  "buying_power": 319331.52,
+  "equity": 100746.09,
+  "cash": 47965.39,
+  "buying_power": 327429.6,
   "last_equity": 100279.44
  },
  "positions": {
   "BE": {
    "qty": 40.0,
    "avg_price": 229.9035,
-   "price": 227.64,
-   "market_value": 9105.6,
-   "unrealized_pl": -90.54
+   "price": 227.93,
+   "market_value": 9117.2,
+   "unrealized_pl": -78.94
   },
   "GOOGL": {
    "qty": 50.0,
    "avg_price": 291.7724,
-   "price": 292.43,
-   "market_value": 14621.5,
-   "unrealized_pl": 32.88
+   "price": 291.67,
+   "market_value": 14583.5,
+   "unrealized_pl": -5.12
   },
   "MRNA": {
    "qty": 40.0,
    "avg_price": 252.0,
-   "price": 252.89,
-   "market_value": 10115.6,
-   "unrealized_pl": 35.6
+   "price": 254.54,
+   "market_value": 10181.6,
+   "unrealized_pl": 101.6
   },
   "NVDA": {
    "qty": 70.0,
    "avg_price": 147.89,
-   "price": 152.74,
-   "market_value": 10691.8,
-   "unrealized_pl": 339.5
-  },
-  "PDD": {
-   "qty": 80.0,
-   "avg_price": 86.74275,
-   "price": 87.145,
-   "market_value": 6971.6,
-   "unrealized_pl": 32.18
+   "price": 152.42,
+   "market_value": 10669.4,
+   "unrealized_pl": 317.1
   },
   "SMMT": {
    "qty": 300.0,
    "avg_price": 19.3435,
-   "price": 27.655,
-   "market_value": 8296.5,
-   "unrealized_pl": 2493.45
+   "price": 27.43,
+   "market_value": 8229.0,
+   "unrealized_pl": 2425.95
   }
  },
  "orders": [
+  {
+   "id": "4c11f6d0-8ff5-469d-a04d-6db69a20064b",
+   "submitted_at": "2026-12-02T20:38:49.947636+00:00",
+   "symbol": "SMMT",
+   "limit_price": null,
+   "stop_price": 25.0,
+   "extended_hours": false,
+   "side": "sell",
+   "type": "stop",
+   "qty": 300.0,
+   "filled_qty": 0.0,
+   "filled_avg_price": null,
+   "status": "new"
+  },
   {
    "id": "2f90136f-5574-4ef7-babe-8ec8c2d51ace",
    "submitted_at": "2026-12-02T15:08:56.952412+00:00",
@@ -92,7 +99,7 @@
    "qty": 300.0,
    "filled_qty": 0.0,
    "filled_avg_price": null,
-   "status": "new"
+   "status": "canceled"
   },
   {
    "id": "af46305c-fad7-4ad4-a752-16eca8047faa",
@@ -230,9 +237,9 @@
    "side": "sell",
    "type": "stop",
    "qty": 80.0,
-   "filled_qty": 0.0,
-   "filled_avg_price": null,
-   "status": "new"
+   "filled_qty": 80.0,
+   "filled_avg_price": 87.0,
+   "status": "filled"
   },
   {
    "id": "b12db617-244c-4b8c-a2ee-34e1b88debf1",
