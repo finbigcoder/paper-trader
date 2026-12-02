@@ -1,53 +1,60 @@
 {
- "updated_at": "2026-12-02T11:38:23-05:00",
+ "updated_at": "2026-12-02T12:08:28-05:00",
  "broker": "Alpaca paper",
  "account": {
-  "equity": 100243.34,
-  "cash": 51085.39,
-  "buying_power": 331903.81,
+  "equity": 100444.95,
+  "cash": 41005.39,
+  "buying_power": 318396.63,
   "last_equity": 100279.44
  },
  "positions": {
   "BE": {
    "qty": 40.0,
    "avg_price": 229.9035,
-   "price": 223.51,
-   "market_value": 8940.4,
-   "unrealized_pl": -255.74
+   "price": 224.42,
+   "market_value": 8976.8,
+   "unrealized_pl": -219.34
   },
   "GOOGL": {
    "qty": 50.0,
    "avg_price": 291.7724,
-   "price": 292.74,
-   "market_value": 14637.0,
-   "unrealized_pl": 48.38
+   "price": 292.7,
+   "market_value": 14635.0,
+   "unrealized_pl": 46.38
+  },
+  "MRNA": {
+   "qty": 40.0,
+   "avg_price": 252.0,
+   "price": 251.16,
+   "market_value": 10046.4,
+   "unrealized_pl": -33.6
   },
   "NVDA": {
    "qty": 70.0,
    "avg_price": 147.89,
-   "price": 151.26,
-   "market_value": 10588.2,
-   "unrealized_pl": 235.9
+   "price": 151.8605,
+   "market_value": 10630.235,
+   "unrealized_pl": 277.935
   },
   "PDD": {
    "qty": 80.0,
    "avg_price": 86.74275,
-   "price": 88.22,
-   "market_value": 7057.6,
-   "unrealized_pl": 118.18
+   "price": 87.935,
+   "market_value": 7034.8,
+   "unrealized_pl": 95.38
   },
   "SMMT": {
    "qty": 300.0,
    "avg_price": 19.3435,
-   "price": 26.44,
-   "market_value": 7932.0,
-   "unrealized_pl": 2128.95
+   "price": 27.0544,
+   "market_value": 8116.32,
+   "unrealized_pl": 2313.27
   }
  },
  "orders": [
   {
    "id": "2f90136f-5574-4ef7-babe-8ec8c2d51ace",
-   "submitted_at": "2026-12-02T15:08:56.952411+00:00",
+   "submitted_at": "2026-12-02T15:08:56.952412+00:00",
    "symbol": "MRNA",
    "limit_price": 252.0,
    "stop_price": null,
@@ -55,13 +62,13 @@
    "side": "buy",
    "type": "limit",
    "qty": 40.0,
-   "filled_qty": 0.0,
-   "filled_avg_price": null,
-   "status": "new"
+   "filled_qty": 40.0,
+   "filled_avg_price": 252.0,
+   "status": "filled"
   },
   {
    "id": "fe72058b-437a-4f5e-8be5-1a2a30466a11",
-   "submitted_at": "2026-12-02T15:08:56.939241+00:00",
+   "submitted_at": "2026-12-02T17:07:14.511385+00:00",
    "symbol": "MRNA",
    "limit_price": null,
    "stop_price": 240.0,
@@ -71,7 +78,7 @@
    "qty": 40.0,
    "filled_qty": 0.0,
    "filled_avg_price": null,
-   "status": "held"
+   "status": "new"
   },
   {
    "id": "8ff56af3-31ba-4ffa-9ebb-eb23969df550",
