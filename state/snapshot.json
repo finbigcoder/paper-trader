@@ -1,46 +1,46 @@
 {
- "updated_at": "2026-12-03T15:08:21-05:00",
+ "updated_at": "2026-12-03T15:38:35-05:00",
  "broker": "Alpaca paper",
  "account": {
-  "equity": 100268.7,
+  "equity": 100270.21,
   "cash": 57564.43,
-  "buying_power": 331799.64,
+  "buying_power": 331803.89,
   "last_equity": 100612.53
  },
  "positions": {
   "BE": {
    "qty": 40.0,
    "avg_price": 229.9035,
-   "price": 229.61,
-   "market_value": 9184.4,
-   "unrealized_pl": -11.74
+   "price": 230.23,
+   "market_value": 9209.2,
+   "unrealized_pl": 13.06
   },
   "GOOGL": {
    "qty": 50.0,
    "avg_price": 291.7724,
-   "price": 290.915,
-   "market_value": 14545.75,
-   "unrealized_pl": -42.87
+   "price": 291.12,
+   "market_value": 14556.0,
+   "unrealized_pl": -32.62
   },
   "NVDA": {
    "qty": 70.0,
    "avg_price": 147.89,
-   "price": 149.1088,
-   "market_value": 10437.616,
-   "unrealized_pl": 85.316
+   "price": 149.6369,
+   "market_value": 10474.583,
+   "unrealized_pl": 122.283
   },
   "SMMT": {
    "qty": 300.0,
    "avg_price": 19.3435,
-   "price": 28.455,
-   "market_value": 8536.5,
-   "unrealized_pl": 2733.45
+   "price": 28.22,
+   "market_value": 8466.0,
+   "unrealized_pl": 2662.95
   }
  },
  "orders": [
   {
    "id": "83f0dd2b-32d9-42ce-9ff8-dce0c7a65294",
-   "submitted_at": "2026-12-03T19:38:57.022822+00:00",
+   "submitted_at": "2026-12-03T19:38:57.022823+00:00",
    "symbol": "PANW",
    "limit_price": 446.0,
    "stop_price": null,
@@ -54,7 +54,7 @@
   },
   {
    "id": "1732be9e-5e13-4be0-9ad6-9bb77bfc8fc2",
-   "submitted_at": "2026-12-03T19:38:57.017482+00:00",
+   "submitted_at": "2026-12-03T19:38:57.017483+00:00",
    "symbol": "PANW",
    "limit_price": null,
    "stop_price": 432.0,
@@ -68,7 +68,7 @@
   },
   {
    "id": "325e0365-08da-49e0-81c8-3f3893edf491",
-   "submitted_at": "2026-12-03T19:38:56.982847+00:00",
+   "submitted_at": "2026-12-03T19:38:56.982848+00:00",
    "symbol": "IONQ",
    "limit_price": 31.0,
    "stop_price": null,
@@ -82,7 +82,7 @@
   },
   {
    "id": "ffcbd828-1a18-47df-90ed-8b594354f597",
-   "submitted_at": "2026-12-03T19:38:56.966986+00:00",
+   "submitted_at": "2026-12-03T19:38:56.966987+00:00",
    "symbol": "IONQ",
    "limit_price": null,
    "stop_price": 29.5,
