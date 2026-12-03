@@ -1,50 +1,78 @@
 {
- "updated_at": "2026-12-03T09:08:24-05:00",
+ "updated_at": "2026-12-03T09:38:33-05:00",
  "broker": "Alpaca paper",
  "account": {
-  "equity": 99937.91,
+  "equity": 99597.83,
   "cash": 47965.23,
-  "buying_power": 325549.54,
+  "buying_power": 311426.35,
   "last_equity": 100612.53
  },
  "positions": {
   "BE": {
    "qty": 40.0,
    "avg_price": 229.9035,
-   "price": 227.54,
-   "market_value": 9101.6,
-   "unrealized_pl": -94.54
+   "price": 227.755,
+   "market_value": 9110.2,
+   "unrealized_pl": -85.94
   },
   "GOOGL": {
    "qty": 50.0,
    "avg_price": 291.7724,
-   "price": 289.47,
-   "market_value": 14473.5,
-   "unrealized_pl": -115.12
+   "price": 289.8,
+   "market_value": 14490.0,
+   "unrealized_pl": -98.62
   },
   "MRNA": {
    "qty": 40.0,
    "avg_price": 252.0,
-   "price": 246.56,
-   "market_value": 9862.4,
-   "unrealized_pl": -217.6
+   "price": 242.205,
+   "market_value": 9688.2,
+   "unrealized_pl": -391.8
   },
   "NVDA": {
    "qty": 70.0,
    "avg_price": 147.89,
-   "price": 147.37,
-   "market_value": 10315.9,
-   "unrealized_pl": -36.4
+   "price": 147.91,
+   "market_value": 10353.7,
+   "unrealized_pl": 1.4
   },
   "SMMT": {
    "qty": 300.0,
    "avg_price": 19.3435,
-   "price": 27.3976,
-   "market_value": 8219.28,
-   "unrealized_pl": 2416.23
+   "price": 26.635,
+   "market_value": 7990.5,
+   "unrealized_pl": 2187.45
   }
  },
  "orders": [
+  {
+   "id": "875b88e1-b911-42d1-b0af-d10845b7598f",
+   "submitted_at": "2026-12-03T14:38:58.390760+00:00",
+   "symbol": "PANW",
+   "limit_price": 446.0,
+   "stop_price": null,
+   "extended_hours": false,
+   "side": "buy",
+   "type": "limit",
+   "qty": 30.0,
+   "filled_qty": 0.0,
+   "filled_avg_price": null,
+   "status": "new"
+  },
+  {
+   "id": "57a8c908-bef9-4896-bc45-a6e89ec45b67",
+   "submitted_at": "2026-12-03T14:38:58.366268+00:00",
+   "symbol": "PANW",
+   "limit_price": null,
+   "stop_price": 432.0,
+   "extended_hours": false,
+   "side": "sell",
+   "type": "stop",
+   "qty": 30.0,
+   "filled_qty": 0.0,
+   "filled_avg_price": null,
+   "status": "held"
+  },
   {
    "id": "4c11f6d0-8ff5-469d-a04d-6db69a20064b",
    "submitted_at": "2026-12-02T20:38:49.947636+00:00",
