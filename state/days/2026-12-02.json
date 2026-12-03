@@ -6633,7 +6633,158 @@
     "last_equity": 100279.44
    },
    "positions": 5
+  },
+  {
+   "at": "2026-12-02T19:38:33-05:00",
+   "time": "19:38",
+   "session": "post",
+   "last": true,
+   "budget": {
+    "allowance_today": 0.7421,
+    "limit": 0.7421,
+    "ticks_left": 1,
+    "est_tick": 0.0047,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 18,
+    "shown": [
+     "RETO",
+     "JEM",
+     "F",
+     "PATH",
+     "RKT",
+     "SNDK",
+     "CDE",
+     "RIG",
+     "NU",
+     "PCG",
+     "NOK",
+     "IREN",
+     "SPCX",
+     "AAL",
+     "CIFR",
+     "AMZN",
+     "CRWV",
+     "ANT"
+    ],
+    "reviews": [
+     {
+      "symbol": "RETO",
+      "verdict": "descartar",
+      "reason": "+155% en un día con vol. relativo 7.2x y liquidez de $28M/día. Salto extendido sin base ni nivel con riesgo definido."
+     },
+     {
+      "symbol": "JEM",
+      "verdict": "descartar",
+      "reason": "+67.8% en un día, vol. relativo 3.5x. Extensión excesiva para perseguir post-market; sin nivel con stop claro."
+     },
+     {
+      "symbol": "F",
+      "verdict": "descartar",
+      "reason": "-6.5% con vol. relativo 3.6x sin soporte medible hoy. Caída sin base; no hay setup con riesgo definido."
+     },
+     {
+      "symbol": "PATH",
+      "verdict": "vigilar",
+      "reason": "-3.9% con vol. relativo 3.7x. Solo entraría con recuperación confirmada en 30m, volumen y stop bajo el mínimo de la recuperación."
+     },
+     {
+      "symbol": "RKT",
+      "verdict": "descartar",
+      "reason": "+2.8% con vol. relativo 3.1x tras subir de forma sostenida; sin base de entrada clara. Ya descartada hoy."
+     },
+     {
+      "symbol": "SNDK",
+      "verdict": "descartar",
+      "reason": "-6.3% con vol. relativo 1.1x: caída sin volumen anormal ni soporte definido."
+     },
+     {
+      "symbol": "RIG",
+      "verdict": "vigilar",
+      "reason": "Precio 5.03, bajo el nivel de 5.22. Solo con cierre de 30m sobre 5.22 con volumen, stop bajo ese nivel."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "Último despertar del día. Revisé la pantalla (RETO, JEM, F, RKT y SNDK descartadas por saltos extendidos o caídas sin soporte; PATH y RIG en vigilar) y no envié órdenes.\nLas cinco posiciones tienen stop vivo: GOOGL 285.5, NVDA 140.5, BE 212, MRNA 240 y SMMT 25.0 (la orden vigente, no el 21.8 de notas viejas).\nReescribí las lecciones con el estado verificado (PDD cerrada por stop 87.0) y la regla de contrastar las notas con las órdenes vivas antes de escribir niveles.\nMañana en regular: primero órdenes y posiciones; NVDA sale si una barra de 30m cierra bajo 147 y vuelve a 141, o si toca 140.5; vigilo PATH y RIG (cierre 30m sobre 5.22 con volumen).",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "RETO",
+        "verdict": "descartar",
+        "reason": "+155% en un día con vol. relativo 7.2x y liquidez de $28M/día. Salto extendido sin base ni nivel con riesgo definido."
+       },
+       {
+        "symbol": "JEM",
+        "verdict": "descartar",
+        "reason": "+67.8% en un día, vol. relativo 3.5x. Extensión excesiva para perseguir post-market; sin nivel con stop claro."
+       },
+       {
+        "symbol": "F",
+        "verdict": "descartar",
+        "reason": "-6.5% con vol. relativo 3.6x sin soporte medible hoy. Caída sin base; no hay setup con riesgo definido."
+       },
+       {
+        "symbol": "PATH",
+        "verdict": "vigilar",
+        "reason": "-3.9% con vol. relativo 3.7x. Solo entraría con recuperación confirmada en 30m, volumen y stop bajo el mínimo de la recuperación."
+       },
+       {
+        "symbol": "RKT",
+        "verdict": "descartar",
+        "reason": "+2.8% con vol. relativo 3.1x tras subir de forma sostenida; sin base de entrada clara. Ya descartada hoy."
+       },
+       {
+        "symbol": "SNDK",
+        "verdict": "descartar",
+        "reason": "-6.3% con vol. relativo 1.1x: caída sin volumen anormal ni soporte definido."
+       },
+       {
+        "symbol": "RIG",
+        "verdict": "vigilar",
+        "reason": "Precio 5.03, bajo el nivel de 5.22. Solo con cierre de 30m sobre 5.22 con volumen, stop bajo ese nivel."
+       }
+      ]
+     },
+     "result": "Registrado: RETO, JEM, F, PATH, RKT, SNDK, RIG. Pantalla evaluada."
+    },
+    {
+     "name": "update_lessons",
+     "args": {
+      "text": "Lecciones (actualizadas 02-dic-2026, cierre post-market).\n\nEstado de cartera al cierre (verificado contra órdenes abiertas, no contra notas):\n- GOOGL 50 @291.77, stop 285.5 (734ab1e5, GTC). Salida: 30m bajo 287 o toca 285.5.\n- NVDA 70 @147.89, stop 140.5 (ffea31c6, GTC). Tendencia 21d negativa y bajo SMA50; no añadir. Salida: cierre 30m bajo 147 y vuelta a 141, o toca 140.5.\n- BE 40 @229.90, stop 212 (d35cea4e). Entrada confirmada en ruptura de 15:00. No añadir.\n- MRNA 40 @252.00, stop 240 (fe72058b). Sin reglas nuevas.\n- SMMT 300 @19.34, stop 25.0 (4c11f6d0). Este es el stop VIGENTE. Los 21.8 y 20.4 de notas viejas están obsoletos. Salida: toca 25.0.\n- PDD: cerró por stop 87.0 (ya no aparece en posiciones ni órdenes). No reentrar sin setup nuevo.\n- Vigilar: PATH (recuperación confirmada en 30m con volumen y stop claro), RIG (cierre 30m sobre 5.22 con volumen), SNAP (cierre 30m sostenido con volumen), CBRS (cierre 30m sobre 126.11 con volumen), TSLA (cierre 30m sobre 415 con volumen, stop bajo 405), JBS (solo ruptura sostenida con volumen y stop claro; liquidez $110M/día), CRM (-11% por guía débil; solo con base clara en 30m, nunca en post-market).\n\nQué funcionó:\n- Stops vivos en todas las posiciones. Subir el stop de SMMT a 25.0 protegió parte de la ganancia tras su +17% sin cortar la tesis.\n- Entrada de BE sobre ruptura confirmada en 30m, con stop definido antes de entrar.\n- Descartar saltos extendidos (RETO, JEM) y caídas sin soporte (F, SNDK) sin perseguir.\n\nQué no funcionó:\n- Repetí casi la misma nota de post-market en más de 12 despertares y reevalué la pantalla completa con las mismas conclusiones. Eso gastó presupuesto sin información nueva.\n- Notas con niveles viejos (PDD 82.0, SMMT 16.90 y 21.8) mientras la orden viva era otra. Regla: antes de escribir un nivel, verificar órdenes abiertas.\n- Asumí cierres (PDD) sin confirmarlos en órdenes y posiciones.\n- Hoy no abrí ninguna posición nueva. El freno fue que la pantalla tenía saltos ya extendidos o caídas sin soporte medible, no falta de tiempo ni de presupuesto. Está bien no operar cuando no hay setup; lo que hay que evitar es repetir la evaluación sin cambio de datos.\n\nQué haré distinto:\n1. Primer paso en regular (9:30): consultar órdenes y posiciones. Si hay fill sin stop, set_stop de inmediato y verificar que quede activo.\n2. Pantalla completa una vez por sesión. Después solo evaluar nombres nuevos relevantes; el resto se descarta en bloque con una razón.\n3. Sin cambio de datos, la nota es de una línea. No repetir posiciones ni niveles salvo que cambien.\n4. Entradas nuevas en regular con stop_price (OTO). En post-market solo límite con stop anotado para el despertar regular. No operar gaps de post-market sin confirmación en 30m.\n5. Niveles de entrada a menos de ~1 ATR del último precio. Tras un gap grande, esperar confirmación de barra de 30m.\n6. Si una nota contradice la orden viva, manda la orden viva y corrige la nota."
+     },
+     "result": "Lecciones guardadas (2500 caracteres)."
+    }
+   ],
+   "orders": [],
+   "notes": [],
+   "research": [],
+   "cost": {
+    "usd": 0.004436,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.004436,
+      "calls": 2,
+      "tokens": 31147
+     }
+    }
+   },
+   "account": {
+    "equity": 100223.29,
+    "cash": 47965.39,
+    "buying_power": 326087.68,
+    "last_equity": 100279.44
+   },
+   "positions": 5
   }
  ],
- "spent_usd": 0.110344
+ "spent_usd": 0.11478,
+ "lessons_updated": true
 }
