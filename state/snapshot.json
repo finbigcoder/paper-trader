@@ -1,46 +1,74 @@
 {
- "updated_at": "2026-12-03T13:38:33-05:00",
+ "updated_at": "2026-12-03T14:08:30-05:00",
  "broker": "Alpaca paper",
  "account": {
-  "equity": 100201.88,
+  "equity": 100279.63,
   "cash": 57564.43,
-  "buying_power": 336262.57,
+  "buying_power": 331830.26,
   "last_equity": 100612.53
  },
  "positions": {
   "BE": {
    "qty": 40.0,
    "avg_price": 229.9035,
-   "price": 230.76,
-   "market_value": 9230.4,
-   "unrealized_pl": 34.26
+   "price": 231.075,
+   "market_value": 9243.0,
+   "unrealized_pl": 46.86
   },
   "GOOGL": {
    "qty": 50.0,
    "avg_price": 291.7724,
-   "price": 290.75,
-   "market_value": 14537.5,
-   "unrealized_pl": -51.12
+   "price": 291.055,
+   "market_value": 14552.75,
+   "unrealized_pl": -35.87
   },
   "NVDA": {
    "qty": 70.0,
    "avg_price": 147.89,
-   "price": 149.565,
-   "market_value": 10469.55,
-   "unrealized_pl": 117.25
+   "price": 149.94,
+   "market_value": 10495.8,
+   "unrealized_pl": 143.5
   },
   "SMMT": {
    "qty": 300.0,
    "avg_price": 19.3435,
-   "price": 28.0,
-   "market_value": 8400.0,
-   "unrealized_pl": 2596.95
+   "price": 28.08,
+   "market_value": 8424.0,
+   "unrealized_pl": 2620.95
   }
  },
  "orders": [
   {
+   "id": "5dff827c-38bf-45c6-983f-9bfb85925c55",
+   "submitted_at": "2026-12-03T19:08:58.336720+00:00",
+   "symbol": "IONQ",
+   "limit_price": 31.0,
+   "stop_price": null,
+   "extended_hours": false,
+   "side": "buy",
+   "type": "limit",
+   "qty": 150.0,
+   "filled_qty": 0.0,
+   "filled_avg_price": null,
+   "status": "new"
+  },
+  {
+   "id": "4866e324-26ad-4b58-972f-a2a053ae4173",
+   "submitted_at": "2026-12-03T19:08:58.328941+00:00",
+   "symbol": "IONQ",
+   "limit_price": null,
+   "stop_price": 29.5,
+   "extended_hours": false,
+   "side": "sell",
+   "type": "stop",
+   "qty": 150.0,
+   "filled_qty": 0.0,
+   "filled_avg_price": null,
+   "status": "held"
+  },
+  {
    "id": "875b88e1-b911-42d1-b0af-d10845b7598f",
-   "submitted_at": "2026-12-03T14:38:58.390760+00:00",
+   "submitted_at": "2026-12-03T14:38:58.390761+00:00",
    "symbol": "PANW",
    "limit_price": 446.0,
    "stop_price": null,
@@ -54,7 +82,7 @@
   },
   {
    "id": "57a8c908-bef9-4896-bc45-a6e89ec45b67",
-   "submitted_at": "2026-12-03T14:38:58.366268+00:00",
+   "submitted_at": "2026-12-03T14:38:58.366269+00:00",
    "symbol": "PANW",
    "limit_price": null,
    "stop_price": 432.0,
