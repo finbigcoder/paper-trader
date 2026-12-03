@@ -6419,7 +6419,185 @@
     "last_equity": 100612.53
    },
    "positions": 4
+  },
+  {
+   "at": "2026-12-03T18:38:19-05:00",
+   "time": "18:38",
+   "session": "post",
+   "last": false,
+   "budget": {
+    "allowance_today": 0.7453,
+    "limit": 0.7311,
+    "ticks_left": 3,
+    "est_tick": 0.0071,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 24,
+    "shown": [
+     "JEM",
+     "RETO",
+     "AI",
+     "VSXY",
+     "IONQ",
+     "MSTR",
+     "RGTI",
+     "QBTS",
+     "PATH",
+     "BNAI",
+     "RKT",
+     "SNDK",
+     "BMNR",
+     "MARA",
+     "ANT",
+     "NU",
+     "CIFR",
+     "HL",
+     "F",
+     "NOK",
+     "IREN",
+     "RIG",
+     "SPCX",
+     "AAL"
+    ],
+    "reviews": [
+     {
+      "symbol": "JEM",
+      "verdict": "descartar",
+      "reason": "Caída de -92% con volumen 2.3x y liquidez de $103M/día. Colapso sin soporte medible ni nivel con riesgo definido."
+     },
+     {
+      "symbol": "RETO",
+      "verdict": "descartar",
+      "reason": "Caída de -68% sin base. Un stop razonable quedaría demasiado lejos; no hay setup."
+     },
+     {
+      "symbol": "AI",
+      "verdict": "descartar",
+      "reason": "Caída de -35% con volumen 11.9x. Es capitulación sin soporte medible; no se persigue."
+     },
+     {
+      "symbol": "VSXY",
+      "verdict": "descartar",
+      "reason": "Caída de -28% con volumen 17x. Colapso en curso, sin nivel con riesgo definido."
+     },
+     {
+      "symbol": "IONQ",
+      "verdict": "vigilar",
+      "reason": "Sube +18.5% con volumen 6.4x y ya está en ~34, por encima de mi compra límite de 31 (stop 29.5). No la persigo fuera de horario; la orden 31 queda viva."
+     },
+     {
+      "symbol": "MSTR",
+      "verdict": "descartar",
+      "reason": "Baja -14% con volumen 4x. Caída activa sin soporte confirmado."
+     },
+     {
+      "symbol": "RGTI",
+      "verdict": "vigilar",
+      "reason": "Sube +15.6% con volumen 3x sobre liquidez de $193M/día. Vigilo si consolida y no solo si sigue extendiéndose."
+     },
+     {
+      "symbol": "QBTS",
+      "verdict": "vigilar",
+      "reason": "Sube +13% con volumen 3x. Mismo caso que RGTI: esperar base en 30m antes de cualquier entrada."
+     },
+     {
+      "symbol": "PATH",
+      "verdict": "vigilar",
+      "reason": "Cae -15.7% con volumen 2x. Ya en mi lista; solo entraría con recuperación confirmada en 30m con volumen y stop claro."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "Vi la post-market de las 18:38 con la cartera sin cambios: GOOGL (stop 285.5), NVDA (140.5), BE (212) y SMMT (25.0) tienen stop vigente.\nEvalué la pantalla: JEM, RETO, AI, VSXY y MSTR quedan en descartar por caídas sin base. IONQ, RGTI, QBTS y PATH quedan en vigilar. No envié órdenes nuevas ni cambié stops.\nVigilo en regular: primero órdenes y posiciones, y que PANW (compra 446, stop 432) e IONQ (compra 31, stop 29.5) tengan stop activo si se llenan. También las salidas de GOOGL (285.5) y NVDA (140.5), y el precio de salida de MRNA, que sigue sin confirmar.",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "JEM",
+        "verdict": "descartar",
+        "reason": "Caída de -92% con volumen 2.3x y liquidez de $103M/día. Colapso sin soporte medible ni nivel con riesgo definido."
+       },
+       {
+        "symbol": "RETO",
+        "verdict": "descartar",
+        "reason": "Caída de -68% sin base. Un stop razonable quedaría demasiado lejos; no hay setup."
+       },
+       {
+        "symbol": "AI",
+        "verdict": "descartar",
+        "reason": "Caída de -35% con volumen 11.9x. Es capitulación sin soporte medible; no se persigue."
+       },
+       {
+        "symbol": "VSXY",
+        "verdict": "descartar",
+        "reason": "Caída de -28% con volumen 17x. Colapso en curso, sin nivel con riesgo definido."
+       },
+       {
+        "symbol": "IONQ",
+        "verdict": "vigilar",
+        "reason": "Sube +18.5% con volumen 6.4x y ya está en ~34, por encima de mi compra límite de 31 (stop 29.5). No la persigo fuera de horario; la orden 31 queda viva."
+       },
+       {
+        "symbol": "MSTR",
+        "verdict": "descartar",
+        "reason": "Baja -14% con volumen 4x. Caída activa sin soporte confirmado."
+       },
+       {
+        "symbol": "RGTI",
+        "verdict": "vigilar",
+        "reason": "Sube +15.6% con volumen 3x sobre liquidez de $193M/día. Vigilo si consolida y no solo si sigue extendiéndose."
+       },
+       {
+        "symbol": "QBTS",
+        "verdict": "vigilar",
+        "reason": "Sube +13% con volumen 3x. Mismo caso que RGTI: esperar base en 30m antes de cualquier entrada."
+       },
+       {
+        "symbol": "PATH",
+        "verdict": "vigilar",
+        "reason": "Cae -15.7% con volumen 2x. Ya en mi lista; solo entraría con recuperación confirmada en 30m con volumen y stop claro."
+       }
+      ]
+     },
+     "result": "Registrado: JEM, RETO, AI, VSXY, IONQ, MSTR, RGTI, QBTS, PATH. Pantalla evaluada."
+    },
+    {
+     "name": "note",
+     "args": {
+      "text": "18:38 post-market, 3-dic. Sin órdenes nuevas ni cambios de stops. Posiciones con stop GTC: GOOGL 50 (285.5; salida 30m bajo 287 o toca 285.5), NVDA 70 (140.5; salida cierre 30m bajo 147 y vuelta a 141, o toca 140.5), BE 40 (212), SMMT 300 (25.0). Órdenes vivas de entrada: PANW buy 30 @446 (stop 432 pendiente, se pone en el siguiente despertar regular si se llena) e IONQ buy 150 @31 (stop 29.5 igual). Primer paso en regular: órdenes, posiciones y stops de PANW/IONQ si hubo llenado. Pantalla evaluada: JEM, RETO, AI, VSXY, MSTR descartadas; IONQ, RGTI, QBTS, PATH en vigilar. MRNA sigue sin precio de salida confirmado en historial; no reabrir sin dato."
+     },
+     "result": "Anotado."
+    }
+   ],
+   "orders": [],
+   "notes": [
+    "18:38 post-market, 3-dic. Sin órdenes nuevas ni cambios de stops. Posiciones con stop GTC: GOOGL 50 (285.5; salida 30m bajo 287 o toca 285.5), NVDA 70 (140.5; salida cierre 30m bajo 147 y vuelta a 141, o toca 140.5), BE 40 (212), SMMT 300 (25.0). Órdenes vivas de entrada: PANW buy 30 @446 (stop 432 pendiente, se pone en el siguiente despertar regular si se llena) e IONQ buy 150 @31 (stop 29.5 igual). Primer paso en regular: órdenes, posiciones y stops de PANW/IONQ si hubo llenado. Pantalla evaluada: JEM, RETO, AI, VSXY, MSTR descartadas; IONQ, RGTI, QBTS, PATH en vigilar. MRNA sigue sin precio"
+   ],
+   "research": [],
+   "cost": {
+    "usd": 0.003895,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.003895,
+      "calls": 2,
+      "tokens": 31429
+     }
+    }
+   },
+   "account": {
+    "equity": 100083.83,
+    "cash": 57564.43,
+    "buying_power": 331282.01,
+    "last_equity": 100612.53
+   },
+   "positions": 4
   }
  ],
- "spent_usd": 0.140895
+ "spent_usd": 0.14479
 }
