@@ -1,43 +1,71 @@
 {
- "updated_at": "2026-12-03T17:38:33-05:00",
+ "updated_at": "2026-12-03T18:08:37-05:00",
  "broker": "Alpaca paper",
  "account": {
-  "equity": 100343.97,
+  "equity": 100223.56,
   "cash": 57564.43,
-  "buying_power": 332010.41,
+  "buying_power": 331673.25,
   "last_equity": 100612.53
  },
  "positions": {
   "BE": {
    "qty": 40.0,
    "avg_price": 229.9035,
-   "price": 228.33,
-   "market_value": 9133.2,
-   "unrealized_pl": -62.94
+   "price": 227.08,
+   "market_value": 9083.2,
+   "unrealized_pl": -112.94
   },
   "GOOGL": {
    "qty": 50.0,
    "avg_price": 291.7724,
-   "price": 292.15,
-   "market_value": 14607.5,
-   "unrealized_pl": 18.88
+   "price": 291.9,
+   "market_value": 14595.0,
+   "unrealized_pl": 6.38
   },
   "NVDA": {
    "qty": 70.0,
    "avg_price": 147.89,
-   "price": 150.84,
-   "market_value": 10558.8,
-   "unrealized_pl": 206.5
+   "price": 150.0418,
+   "market_value": 10502.926,
+   "unrealized_pl": 150.626
   },
   "SMMT": {
    "qty": 300.0,
    "avg_price": 19.3435,
-   "price": 28.2668,
-   "market_value": 8480.04,
-   "unrealized_pl": 2676.99
+   "price": 28.26,
+   "market_value": 8478.0,
+   "unrealized_pl": 2674.95
   }
  },
  "orders": [
+  {
+   "id": "d886d9de-8ca7-4e44-a2c0-e1f6c50b6a35",
+   "submitted_at": "2026-12-03T23:09:07.169213+00:00",
+   "symbol": "IONQ",
+   "limit_price": 31.0,
+   "stop_price": null,
+   "extended_hours": true,
+   "side": "buy",
+   "type": "limit",
+   "qty": 150.0,
+   "filled_qty": 0.0,
+   "filled_avg_price": null,
+   "status": "new"
+  },
+  {
+   "id": "5a42bfd3-7459-4b29-8bb1-369645c66d9d",
+   "submitted_at": "2026-12-03T23:09:06.928235+00:00",
+   "symbol": "PANW",
+   "limit_price": 446.0,
+   "stop_price": null,
+   "extended_hours": true,
+   "side": "buy",
+   "type": "limit",
+   "qty": 30.0,
+   "filled_qty": 0.0,
+   "filled_avg_price": null,
+   "status": "new"
+  },
   {
    "id": "83f0dd2b-32d9-42ce-9ff8-dce0c7a65294",
    "submitted_at": "2026-12-03T19:38:57.022823+00:00",
@@ -50,7 +78,7 @@
    "qty": 30.0,
    "filled_qty": 0.0,
    "filled_avg_price": null,
-   "status": "new"
+   "status": "canceled"
   },
   {
    "id": "1732be9e-5e13-4be0-9ad6-9bb77bfc8fc2",
@@ -64,7 +92,7 @@
    "qty": 30.0,
    "filled_qty": 0.0,
    "filled_avg_price": null,
-   "status": "held"
+   "status": "canceled"
   },
   {
    "id": "325e0365-08da-49e0-81c8-3f3893edf491",
@@ -78,7 +106,7 @@
    "qty": 150.0,
    "filled_qty": 0.0,
    "filled_avg_price": null,
-   "status": "new"
+   "status": "canceled"
   },
   {
    "id": "ffcbd828-1a18-47df-90ed-8b594354f597",
@@ -92,7 +120,7 @@
    "qty": 150.0,
    "filled_qty": 0.0,
    "filled_avg_price": null,
-   "status": "held"
+   "status": "canceled"
   },
   {
    "id": "5dff827c-38bf-45c6-983f-9bfb85925c55",
