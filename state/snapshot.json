@@ -1,22 +1,36 @@
 {
- "updated_at": "2026-12-04T14:08:41-05:00",
+ "updated_at": "2026-12-04T14:38:28-05:00",
  "broker": "Alpaca paper",
  "account": {
-  "equity": 98718.78,
+  "equity": 98753.28,
   "cash": 90062.28,
-  "buying_power": 384487.32,
+  "buying_power": 384583.92,
   "last_equity": 100272.82
  },
  "positions": {
   "SMMT": {
    "qty": 300.0,
    "avg_price": 19.3435,
-   "price": 28.855,
-   "market_value": 8656.5,
-   "unrealized_pl": 2853.45
+   "price": 28.97,
+   "market_value": 8691.0,
+   "unrealized_pl": 2887.95
   }
  },
  "orders": [
+  {
+   "id": "21b1a26e-cf56-4df4-9f2b-fd00a9cd53ff",
+   "submitted_at": "2026-12-04T19:38:55.116013+00:00",
+   "symbol": "SMMT",
+   "limit_price": null,
+   "stop_price": 27.0,
+   "extended_hours": false,
+   "side": "sell",
+   "type": "stop",
+   "qty": 300.0,
+   "filled_qty": 0.0,
+   "filled_avg_price": null,
+   "status": "new"
+  },
   {
    "id": "21031db1-e8d9-4005-a3f5-2c4f927628d0",
    "submitted_at": "2026-12-04T15:08:50.628640+00:00",
@@ -183,7 +197,7 @@
    "qty": 300.0,
    "filled_qty": 0.0,
    "filled_avg_price": null,
-   "status": "new"
+   "status": "canceled"
   },
   {
    "id": "2f90136f-5574-4ef7-babe-8ec8c2d51ace",
