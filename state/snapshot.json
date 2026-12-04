@@ -1,26 +1,19 @@
 {
- "updated_at": "2026-12-04T10:08:24-05:00",
+ "updated_at": "2026-12-04T10:38:29-05:00",
  "broker": "Alpaca paper",
  "account": {
-  "equity": 98565.77,
-  "cash": 86921.01,
-  "buying_power": 380289.37,
+  "equity": 98450.28,
+  "cash": 90062.28,
+  "buying_power": 383735.52,
   "last_equity": 100272.82
  },
  "positions": {
-  "GOOGL": {
-   "qty": 11.0,
-   "avg_price": 291.7724,
-   "price": 285.61,
-   "market_value": 3141.71,
-   "unrealized_pl": -67.7864
-  },
   "SMMT": {
    "qty": 300.0,
    "avg_price": 19.3435,
-   "price": 28.3435,
-   "market_value": 8503.05,
-   "unrealized_pl": 2700.0
+   "price": 27.96,
+   "market_value": 8388.0,
+   "unrealized_pl": 2584.95
   }
  },
  "orders": [
@@ -34,9 +27,9 @@
    "side": "sell",
    "type": "market",
    "qty": 50.0,
-   "filled_qty": 39.0,
-   "filled_avg_price": 285.61,
-   "status": "partially_filled"
+   "filled_qty": 50.0,
+   "filled_avg_price": 285.6012,
+   "status": "filled"
   },
   {
    "id": "d886d9de-8ca7-4e44-a2c0-e1f6c50b6a35",
