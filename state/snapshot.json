@@ -1,40 +1,40 @@
 {
- "updated_at": "2026-12-04T01:59:24+00:00",
+ "updated_at": "2026-12-04T04:08:47-05:00",
  "broker": "Alpaca paper",
  "account": {
-  "equity": 100259.73,
+  "equity": 98535.93,
   "cash": 57564.43,
-  "buying_power": 349804.56,
+  "buying_power": 344977.92,
   "last_equity": 100612.53
  },
  "positions": {
   "BE": {
    "qty": 40.0,
    "avg_price": 229.9035,
-   "price": 228.5,
-   "market_value": 9140.0,
-   "unrealized_pl": -56.14
+   "price": 210.3,
+   "market_value": 8412.0,
+   "unrealized_pl": -784.14
   },
   "GOOGL": {
    "qty": 50.0,
    "avg_price": 291.7724,
-   "price": 291.99,
-   "market_value": 14599.5,
-   "unrealized_pl": 10.88
+   "price": 285.79,
+   "market_value": 14289.5,
+   "unrealized_pl": -299.12
   },
   "NVDA": {
    "qty": 70.0,
    "avg_price": 147.89,
-   "price": 149.94,
-   "market_value": 10495.8,
-   "unrealized_pl": 143.5
+   "price": 144.0,
+   "market_value": 10080.0,
+   "unrealized_pl": -272.3
   },
   "SMMT": {
    "qty": 300.0,
    "avg_price": 19.3435,
-   "price": 28.2,
-   "market_value": 8460.0,
-   "unrealized_pl": 2656.95
+   "price": 27.3,
+   "market_value": 8190.0,
+   "unrealized_pl": 2386.95
   }
  },
  "orders": [
