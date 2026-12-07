@@ -2344,7 +2344,261 @@
     "last_equity": 98776.6
    },
    "positions": 1
+  },
+  {
+   "at": "2026-12-07T05:38:33-05:00",
+   "time": "05:38",
+   "session": "pre",
+   "last": false,
+   "budget": {
+    "allowance_today": 0.9591,
+    "limit": 0.8043,
+    "ticks_left": 29,
+    "est_tick": 0.0055,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 20,
+    "shown": [
+     "IONQ",
+     "SNDK",
+     "NVDA",
+     "CRWV",
+     "ANT",
+     "INTC",
+     "MSTR",
+     "SPCX",
+     "IREN",
+     "WULF",
+     "ORCL",
+     "SOFI",
+     "NU",
+     "CIFR",
+     "PATH",
+     "NOK",
+     "BMNR",
+     "HL",
+     "F",
+     "AAL"
+    ],
+    "reviews": [
+     {
+      "symbol": "SPCX",
+      "verdict": "descartar",
+      "reason": "Bajo SMA20 (-3.4%) y SMA50 (-8.8%), 63d -10.8%, volumen ayer 0.71x. Tendencia bajista sin base; sin nivel a menos de 1 ATR con riesgo definido."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "descartar",
+      "reason": "-43% vs SMA50, -67% en 63d, ATR 14%. Caída sin base; el rebote de 5d no cambia la tendencia."
+     },
+     {
+      "symbol": "PATH",
+      "verdict": "descartar",
+      "reason": "-19% vs SMA50, -17.5% en 5d, -8.5% ayer con volumen 2.9x. Colapso activo; no hay base confirmada."
+     },
+     {
+      "symbol": "SOFI",
+      "verdict": "vigilar",
+      "reason": "Sin gráfico esta sesión; -1% en pre-market. Sin setup; solo la reviso si aparece base en 30m."
+     },
+     {
+      "symbol": "NU",
+      "verdict": "vigilar",
+      "reason": "Sin gráfico; -0.9% en pre-market. Sin nivel definido."
+     },
+     {
+      "symbol": "CIFR",
+      "verdict": "descartar",
+      "reason": "Precio ~$7 con caída de sector mineros de IA; sin gráfico ni base. Riesgo de salto alto."
+     },
+     {
+      "symbol": "NOK",
+      "verdict": "descartar",
+      "reason": "Movimiento de -0.4% en pre-market, sin catalizador ni gráfico; sin setup."
+     },
+     {
+      "symbol": "HL",
+      "verdict": "descartar",
+      "reason": "Plano (-0.1%), sin volumen relativo ni gráfico; sin setup."
+     },
+     {
+      "symbol": "F",
+      "verdict": "descartar",
+      "reason": "Plano (+0.1%), sin gráfico ni catalizador; sin setup."
+     },
+     {
+      "symbol": "AAL",
+      "verdict": "descartar",
+      "reason": "Plano (-0.1%), sin gráfico ni catalizador; sin setup."
+     },
+     {
+      "symbol": "IONQ",
+      "verdict": "descartar",
+      "reason": "Sigue extendida sobre mi límite de 31 con salto +6.3%; sin base en 30m. No persigo."
+     },
+     {
+      "symbol": "SNDK",
+      "verdict": "descartar",
+      "reason": "-4.6% en tendencia bajista; sin base confirmada."
+     },
+     {
+      "symbol": "NVDA",
+      "verdict": "vigilar",
+      "reason": "Sin cambio: solo entrar con cierre 30m sobre 141 con volumen y stop debajo."
+     },
+     {
+      "symbol": "CRWV",
+      "verdict": "descartar",
+      "reason": "-3.4% bajo SMA50 sin base; sin nivel."
+     },
+     {
+      "symbol": "ANT",
+      "verdict": "descartar",
+      "reason": "-3.0% sin base; sin nivel a menos de 1 ATR con riesgo definido."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "Vi que SMMT sigue +300 @19.34, último 28.95, con stop vivo en 27.0 y sin órdenes de entrada. Revisé gráficos de SPCX, IREN y PATH: todas en tendencia bajista sin base, así que las descarté. Evalué las 15 de la pantalla; NVDA queda en vigilar.\n\nNo envié órdenes ni cambié stops: ninguna acción tiene nivel a menos de 1 ATR con riesgo definido.\n\nVigilo SMMT (salida si una barra de 30m cierra bajo 27.5 o toca 27.0) y NVDA (solo con cierre de 30m sobre 141 con volumen). En regular buscaré niveles nuevos en CRWD, MU y AMD si aparece una base confirmada.",
+   "steps": 4,
+   "error": null,
+   "tools": [
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "SPCX"
+     },
+     "result": "SPCX: cierre previo 132.01 | hoy 129.27 (-2.1%) | 1d -4.9% | 5d -1.2% | 21d -2.9% | 63d -10.8% | vs SMA20 -3.4% | vs SMA50 -8.8% | ATR 6.1% | volumen ayer 0.71x | momentum 12-1 — (#None)\nBarras de 30 min de hoy:\n04:00 O131.34 H131.60 L130.95 C131.06 V0\n04:30 O131.15 H131.21 L129.76 C129.89 V0\n05:00 O129.87 H130.16 L129.57 C129.67 V0\n05:30 O129.74 H129.75 L129.24 C129.27 V0"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "IREN"
+     },
+     "result": "IREN: cierre previo 14.48 | hoy 14.22 (-1.8%) | 1d -11.2% | 5d +6.4% | 21d -33.3% | 63d -67.6% | vs SMA20 -11.3% | vs SMA50 -43.3% | ATR 14.2% | volumen ayer 0.84x | momentum 12-1 — (#None)\nBarras de 30 min de hoy:\n04:00 O14.48 H14.68 L14.40 C14.60 V0\n04:30 O14.62 H14.66 L14.36 C14.37 V0\n05:00 O14.37 H14.38 L14.28 C14.29 V0\n05:30 O14.30 H14.33 L14.20 C14.22 V0"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "PATH"
+     },
+     "result": "PATH: cierre previo 10.44 | hoy 10.48 (+0.4%) | 1d -8.5% | 5d -17.5% | 21d -22.7% | 63d -31.3% | vs SMA20 -14.7% | vs SMA50 -19.0% | ATR 7.0% | volumen ayer 2.89x | momentum 12-1 — (#None)\nBarras de 30 min de hoy:\n04:00 O10.46 H10.51 L10.44 C10.48 V0\n04:30 O10.48 H10.49 L10.47 C10.49 V0\n05:00 O10.47 H10.48 L10.47 C10.48 V0"
+    },
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "SPCX",
+        "verdict": "descartar",
+        "reason": "Bajo SMA20 (-3.4%) y SMA50 (-8.8%), 63d -10.8%, volumen ayer 0.71x. Tendencia bajista sin base; sin nivel a menos de 1 ATR con riesgo definido."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "descartar",
+        "reason": "-43% vs SMA50, -67% en 63d, ATR 14%. Caída sin base; el rebote de 5d no cambia la tendencia."
+       },
+       {
+        "symbol": "PATH",
+        "verdict": "descartar",
+        "reason": "-19% vs SMA50, -17.5% en 5d, -8.5% ayer con volumen 2.9x. Colapso activo; no hay base confirmada."
+       },
+       {
+        "symbol": "SOFI",
+        "verdict": "vigilar",
+        "reason": "Sin gráfico esta sesión; -1% en pre-market. Sin setup; solo la reviso si aparece base en 30m."
+       },
+       {
+        "symbol": "NU",
+        "verdict": "vigilar",
+        "reason": "Sin gráfico; -0.9% en pre-market. Sin nivel definido."
+       },
+       {
+        "symbol": "CIFR",
+        "verdict": "descartar",
+        "reason": "Precio ~$7 con caída de sector mineros de IA; sin gráfico ni base. Riesgo de salto alto."
+       },
+       {
+        "symbol": "NOK",
+        "verdict": "descartar",
+        "reason": "Movimiento de -0.4% en pre-market, sin catalizador ni gráfico; sin setup."
+       },
+       {
+        "symbol": "HL",
+        "verdict": "descartar",
+        "reason": "Plano (-0.1%), sin volumen relativo ni gráfico; sin setup."
+       },
+       {
+        "symbol": "F",
+        "verdict": "descartar",
+        "reason": "Plano (+0.1%), sin gráfico ni catalizador; sin setup."
+       },
+       {
+        "symbol": "AAL",
+        "verdict": "descartar",
+        "reason": "Plano (-0.1%), sin gráfico ni catalizador; sin setup."
+       }
+      ]
+     },
+     "result": "Registrado: SPCX, IREN, PATH, SOFI, NU, CIFR, NOK, HL, F, AAL. Te falta evaluar: IONQ, SNDK, NVDA, CRWV, ANT."
+    },
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "IONQ",
+        "verdict": "descartar",
+        "reason": "Sigue extendida sobre mi límite de 31 con salto +6.3%; sin base en 30m. No persigo."
+       },
+       {
+        "symbol": "SNDK",
+        "verdict": "descartar",
+        "reason": "-4.6% en tendencia bajista; sin base confirmada."
+       },
+       {
+        "symbol": "NVDA",
+        "verdict": "vigilar",
+        "reason": "Sin cambio: solo entrar con cierre 30m sobre 141 con volumen y stop debajo."
+       },
+       {
+        "symbol": "CRWV",
+        "verdict": "descartar",
+        "reason": "-3.4% bajo SMA50 sin base; sin nivel."
+       },
+       {
+        "symbol": "ANT",
+        "verdict": "descartar",
+        "reason": "-3.0% sin base; sin nivel a menos de 1 ATR con riesgo definido."
+       }
+      ]
+     },
+     "result": "Registrado: IONQ, SNDK, NVDA, CRWV, ANT. Pantalla evaluada."
+    }
+   ],
+   "orders": [],
+   "notes": [],
+   "research": [],
+   "cost": {
+    "usd": 0.005697,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.005697,
+      "calls": 4,
+      "tokens": 46329
+     }
+    }
+   },
+   "account": {
+    "equity": 98728.6,
+    "cash": 90061.6,
+    "buying_power": 384514.0,
+    "last_equity": 98776.6
+   },
+   "positions": 1
   }
  ],
- "spent_usd": 0.011863
+ "spent_usd": 0.01756
 }
