@@ -2022,7 +2022,204 @@
     "last_equity": 98776.6
    },
    "positions": 1
+  },
+  {
+   "at": "2026-12-07T04:38:22-05:00",
+   "time": "04:38",
+   "session": "pre",
+   "last": false,
+   "budget": {
+    "allowance_today": 0.9663,
+    "limit": 0.7946,
+    "ticks_left": 31,
+    "est_tick": 0.0057,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 20,
+    "shown": [
+     "IONQ",
+     "MSTR",
+     "SNDK",
+     "BMNR",
+     "ANT",
+     "NVDA",
+     "INTC",
+     "CRWV",
+     "HL",
+     "SPCX",
+     "CIFR",
+     "SOFI",
+     "IREN",
+     "NU",
+     "AAL",
+     "ORCL",
+     "PATH",
+     "F",
+     "WULF",
+     "NOK"
+    ],
+    "reviews": [
+     {
+      "symbol": "IONQ",
+      "verdict": "descartar",
+      "reason": "Extendida (+6.4% hoy) y por encima de mi límite de 31; sin nivel con riesgo definido."
+     },
+     {
+      "symbol": "MSTR",
+      "verdict": "descartar",
+      "reason": "Rebote de +5% en pre-market sin base confirmada; no perseguir el salto."
+     },
+     {
+      "symbol": "SNDK",
+      "verdict": "descartar",
+      "reason": "Caída -2.9% dentro de tendencia bajista; sin soporte medido."
+     },
+     {
+      "symbol": "BMNR",
+      "verdict": "descartar",
+      "reason": "Tendencia bajista fuerte; rebote de +2.7% no alcanza para un setup."
+     },
+     {
+      "symbol": "ANT",
+      "verdict": "descartar",
+      "reason": "Sin datos de gráfico útiles; no hay nivel con riesgo definido."
+     },
+     {
+      "symbol": "NVDA",
+      "verdict": "vigilar",
+      "reason": "-2.1% en pre-market; sin posición. Solo entraría con cierre 30m sobre resistencia clara y stop debajo."
+     },
+     {
+      "symbol": "INTC",
+      "verdict": "descartar",
+      "reason": "-27.5% vs SMA50 y -7.2% en la sesión previa; sin base."
+     },
+     {
+      "symbol": "CRWV",
+      "verdict": "descartar",
+      "reason": "-12% el día previo, -22% vs SMA50 y ATR 12.6%; riesgo demasiado alto para un nivel útil."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "Resumen del despertar (04:38, pre-market):\n- **Qué vi:** SMMT +300 @19.34 con stop vivo en 27.0 (orden 21b1a26e) y sin órdenes de entrada. Revisé gráficos de MU, PANW, CRWD, AMD, INTC y CRWV: ninguno tiene un nivel de entrada a menos de 1 ATR con riesgo definido (PANW y CRWD están muy extendidos sobre SMA20; MU, AMD, INTC y CRWV siguen bajo SMA50 sin base).\n- **Qué hice:** No envié órdenes ni cambié stops. Evalué la pantalla: IONQ, MSTR, SNDK, BMNR, ANT e INTC y CRWV en descartar; NVDA en vigilar. No escribí nota nueva porque el estado no cambió.\n- **Qué vigilo:** SMMT: salida si una barra de 30m cierra bajo 27.5 o toca el stop 27.0. NVDA solo con cierre 30m sobre resistencia clara y stop debajo. En regular reviso si CRWD vuelve a una zona cercana a su SMA20 para evaluar un nivel nuevo.",
+   "steps": 3,
+   "error": null,
+   "tools": [
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "MU"
+     },
+     "result": "MU: cierre previo 727.08 | hoy 707.0 (-2.8%) | 1d -4.5% | 5d +12.4% | 21d -8.6% | 63d -28.5% | vs SMA20 +2.6% | vs SMA50 -15.0% | ATR 9.3% | volumen ayer 0.93x | momentum 12-1 +240.0% (#2)\nBarras de 30 min de hoy:\n04:00 O705.55 H709.52 L702.00 C708.12 V0\n04:30 O708.15 H709.50 L706.75 C707.00 V0"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "PANW"
+     },
+     "result": "PANW: cierre previo 466.61 | hoy 486.2 (+4.2%) | 1d +1.0% | 5d +27.2% | 21d +34.1% | 63d +40.0% | vs SMA20 +29.9% | vs SMA50 +25.8% | ATR 5.7% | volumen ayer 1.03x | momentum 12-1 +79.7% (#6)\nBarras de 30 min de hoy:\n04:00 O483.35 H486.47 L482.63 C484.99 V0\n04:30 O485.60 H486.50 L485.60 C486.20 V0"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "CRWD"
+     },
+     "result": "CRWD: cierre previo 267.31 | hoy 275.75 (+3.2%) | 1d -1.6% | 5d +23.1% | 21d +10.9% | 63d +25.4% | vs SMA20 +16.2% | vs SMA50 +9.4% | ATR 6.3% | volumen ayer 0.9x | momentum 12-1 +83.9% (#5)\nBarras de 30 min de hoy:\n04:00 O274.75 H276.50 L274.45 C275.83 V0\n04:30 O275.76 H275.76 L275.75 C275.75 V0"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "AMD"
+     },
+     "result": "AMD: cierre previo 451.14 | hoy 444.0 (-1.6%) | 1d -8.0% | 5d +6.3% | 21d -7.7% | 63d -5.5% | vs SMA20 -5.9% | vs SMA50 -15.0% | ATR 9.4% | volumen ayer 0.77x | momentum 12-1 +124.6% (#3)\nBarras de 30 min de hoy:\n04:00 O443.76 H446.00 L440.00 C444.80 V0\n04:30 O445.97 H445.97 L443.68 C444.00 V0"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "INTC"
+     },
+     "result": "INTC: cierre previo 58.51 | hoy 57.74 (-1.3%) | 1d -7.2% | 5d +1.9% | 21d +0.4% | 63d -38.9% | vs SMA20 +0.9% | vs SMA50 -27.5% | ATR 7.8% | volumen ayer 0.85x | momentum 12-1 +33.2% (#35)\nBarras de 30 min de hoy:\n04:00 O57.53 H58.06 L57.30 C57.86 V0\n04:30 O57.89 H57.95 L57.72 C57.74 V0"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "CRWV"
+     },
+     "result": "CRWV: cierre previo 47.94 | hoy 47.33 (-1.3%) | 1d -12.2% | 5d +8.6% | 21d -1.0% | 63d -46.4% | vs SMA20 -2.0% | vs SMA50 -22.0% | ATR 12.6% | volumen ayer 0.73x | momentum 12-1 — (#None)\nBarras de 30 min de hoy:\n04:00 O46.80 H47.52 L46.57 C47.35 V0\n04:30 O47.50 H47.50 L47.33 C47.33 V0"
+    },
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "IONQ",
+        "verdict": "descartar",
+        "reason": "Extendida (+6.4% hoy) y por encima de mi límite de 31; sin nivel con riesgo definido."
+       },
+       {
+        "symbol": "MSTR",
+        "verdict": "descartar",
+        "reason": "Rebote de +5% en pre-market sin base confirmada; no perseguir el salto."
+       },
+       {
+        "symbol": "SNDK",
+        "verdict": "descartar",
+        "reason": "Caída -2.9% dentro de tendencia bajista; sin soporte medido."
+       },
+       {
+        "symbol": "BMNR",
+        "verdict": "descartar",
+        "reason": "Tendencia bajista fuerte; rebote de +2.7% no alcanza para un setup."
+       },
+       {
+        "symbol": "ANT",
+        "verdict": "descartar",
+        "reason": "Sin datos de gráfico útiles; no hay nivel con riesgo definido."
+       },
+       {
+        "symbol": "NVDA",
+        "verdict": "vigilar",
+        "reason": "-2.1% en pre-market; sin posición. Solo entraría con cierre 30m sobre resistencia clara y stop debajo."
+       },
+       {
+        "symbol": "INTC",
+        "verdict": "descartar",
+        "reason": "-27.5% vs SMA50 y -7.2% en la sesión previa; sin base."
+       },
+       {
+        "symbol": "CRWV",
+        "verdict": "descartar",
+        "reason": "-12% el día previo, -22% vs SMA50 y ATR 12.6%; riesgo demasiado alto para un nivel útil."
+       }
+      ]
+     },
+     "result": "Registrado: IONQ, MSTR, SNDK, BMNR, ANT, NVDA, INTC, CRWV. Pantalla evaluada."
+    }
+   ],
+   "orders": [],
+   "notes": [],
+   "research": [],
+   "cost": {
+    "usd": 0.004331,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.004331,
+      "calls": 3,
+      "tokens": 33003
+     }
+    }
+   },
+   "account": {
+    "equity": 98716.6,
+    "cash": 90061.6,
+    "buying_power": 384480.4,
+    "last_equity": 98776.6
+   },
+   "positions": 1
   }
  ],
- "spent_usd": 0.004998
+ "spent_usd": 0.009329
 }
