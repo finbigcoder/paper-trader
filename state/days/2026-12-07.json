@@ -2219,7 +2219,132 @@
     "last_equity": 98776.6
    },
    "positions": 1
+  },
+  {
+   "at": "2026-12-07T05:08:27-05:00",
+   "time": "05:08",
+   "session": "pre",
+   "last": false,
+   "budget": {
+    "allowance_today": 0.9618,
+    "limit": 0.797,
+    "ticks_left": 30,
+    "est_tick": 0.0057,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 20,
+    "shown": [
+     "IONQ",
+     "SNDK",
+     "NVDA",
+     "ANT",
+     "CRWV",
+     "MSTR",
+     "INTC",
+     "SPCX",
+     "BMNR",
+     "IREN",
+     "CIFR",
+     "ORCL",
+     "AAL",
+     "NOK",
+     "NU",
+     "PATH",
+     "WULF",
+     "SOFI",
+     "F",
+     "HL"
+    ],
+    "reviews": [
+     {
+      "symbol": "IONQ",
+      "verdict": "descartar",
+      "reason": "Sube +6.4% en pre-market y ya está por encima de mi límite de 31; perseguir un salto extendido no tiene nivel con riesgo definido."
+     },
+     {
+      "symbol": "SNDK",
+      "verdict": "descartar",
+      "reason": "Cae -4.5% con volumen en tendencia bajista fuerte; no hay base ni nivel de entrada cercano."
+     },
+     {
+      "symbol": "NVDA",
+      "verdict": "vigilar",
+      "reason": "Sin posición. Caída de -3.6% a 133.75, por debajo de mi antigua zona de 140-141. Solo entraría con cierre de 30m sobre 141 con volumen y stop debajo de esa base."
+     },
+     {
+      "symbol": "ANT",
+      "verdict": "descartar",
+      "reason": "Cae -3.1% y no tengo datos de gráfico confiables para definir nivel ni stop."
+     },
+     {
+      "symbol": "CRWV",
+      "verdict": "descartar",
+      "reason": "Cae -3.1% a 46.47 y sigue bajo SMA50 sin base confirmada; no hay nivel a menos de 1 ATR con riesgo claro."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "Resumen 05:08 (pre-market):\n- **Vi:** SMMT +300 @19.34, último 28.95, con stop vivo en 27.0 (orden 21b1a26e). No hay órdenes de entrada abiertas. La pantalla sigue con saltos extendidos (IONQ) o caídas sin base (SNDK, ANT, CRWV).\n- **Hice:** Evalué los cinco primeros de la pantalla: IONQ, SNDK, ANT y CRWV en descartar; NVDA en vigilar. No envié órdenes ni cambié stops, porque ningún setup tiene nivel a menos de 1 ATR con riesgo definido.\n- **Vigilo:** SMMT, con salida si una barra de 30m cierra bajo 27.5 o toca 27.0. NVDA solo con cierre de 30m sobre 141 con volumen. En regular, buscaré niveles nuevos en CRWD, MU y AMD si aparece una base confirmada.",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "IONQ",
+        "verdict": "descartar",
+        "reason": "Sube +6.4% en pre-market y ya está por encima de mi límite de 31; perseguir un salto extendido no tiene nivel con riesgo definido."
+       },
+       {
+        "symbol": "SNDK",
+        "verdict": "descartar",
+        "reason": "Cae -4.5% con volumen en tendencia bajista fuerte; no hay base ni nivel de entrada cercano."
+       },
+       {
+        "symbol": "NVDA",
+        "verdict": "vigilar",
+        "reason": "Sin posición. Caída de -3.6% a 133.75, por debajo de mi antigua zona de 140-141. Solo entraría con cierre de 30m sobre 141 con volumen y stop debajo de esa base."
+       },
+       {
+        "symbol": "ANT",
+        "verdict": "descartar",
+        "reason": "Cae -3.1% y no tengo datos de gráfico confiables para definir nivel ni stop."
+       },
+       {
+        "symbol": "CRWV",
+        "verdict": "descartar",
+        "reason": "Cae -3.1% a 46.47 y sigue bajo SMA50 sin base confirmada; no hay nivel a menos de 1 ATR con riesgo claro."
+       }
+      ]
+     },
+     "result": "Registrado: IONQ, SNDK, NVDA, ANT, CRWV. Pantalla evaluada."
+    }
+   ],
+   "orders": [],
+   "notes": [],
+   "research": [],
+   "cost": {
+    "usd": 0.002534,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.002534,
+      "calls": 2,
+      "tokens": 19681
+     }
+    }
+   },
+   "account": {
+    "equity": 98746.6,
+    "cash": 90061.6,
+    "buying_power": 384564.4,
+    "last_equity": 98776.6
+   },
+   "positions": 1
   }
  ],
- "spent_usd": 0.009329
+ "spent_usd": 0.011863
 }
