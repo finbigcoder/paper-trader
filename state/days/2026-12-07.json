@@ -2862,7 +2862,153 @@
     "last_equity": 98776.6
    },
    "positions": 1
+  },
+  {
+   "at": "2026-12-07T07:08:28-05:00",
+   "time": "07:08",
+   "session": "pre",
+   "last": false,
+   "budget": {
+    "allowance_today": 0.9473,
+    "limit": 0.8151,
+    "ticks_left": 26,
+    "est_tick": 0.0053,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 20,
+    "shown": [
+     "IONQ",
+     "SNDK",
+     "NVDA",
+     "CRWV",
+     "ANT",
+     "INTC",
+     "CIFR",
+     "IREN",
+     "SPCX",
+     "WULF",
+     "HL",
+     "ORCL",
+     "MSTR",
+     "NOK",
+     "NU",
+     "BMNR",
+     "SOFI",
+     "PATH",
+     "F",
+     "AAL"
+    ],
+    "reviews": [
+     {
+      "symbol": "IONQ",
+      "verdict": "descartar",
+      "reason": "Subió +6.3% en pre-market, ya superó mi límite de 31 y está extendida; no persigo."
+     },
+     {
+      "symbol": "SNDK",
+      "verdict": "descartar",
+      "reason": "-4.9% sin base medible en pre-market; caída sin soporte."
+     },
+     {
+      "symbol": "NVDA",
+      "verdict": "vigilar",
+      "reason": "-4.6%; sigo solo con cierre de 30m sobre 141 con volumen. Sin posición ni orden."
+     },
+     {
+      "symbol": "CRWV",
+      "verdict": "descartar",
+      "reason": "-3.5% en tendencia bajista; sin base confirmada."
+     },
+     {
+      "symbol": "ANT",
+      "verdict": "descartar",
+      "reason": "-2.7%, precio alto y sin señal de setup con nivel definido."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "Vi SMMT +300 @19.34 (último 28.89) con stop vivo en 27.0 y sin órdenes de entrada. Revisé la pantalla y los gráficos de CRWD, TXN y MU.\n\nNo envié órdenes ni cambié stops. IONQ, SNDK, CRWV y ANT quedan en descartar, y NVDA en vigilar. CRWD está +16% sobre SMA20 y en pre-market cae hacia 271, así que no hay nivel limpio a menos de 1 ATR. TXN sigue bajo SMA50 sin base y MU −15% bajo SMA50 con ATR 9%, así que tampoco.\n\nVigilo SMMT (salida si una barra de 30m cierra bajo 27.5 o toca 27.0), NVDA (solo con cierre de 30m sobre 141 con volumen) y un pullback de CRWD hacia su SMA20.",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "IONQ",
+        "verdict": "descartar",
+        "reason": "Subió +6.3% en pre-market, ya superó mi límite de 31 y está extendida; no persigo."
+       },
+       {
+        "symbol": "SNDK",
+        "verdict": "descartar",
+        "reason": "-4.9% sin base medible en pre-market; caída sin soporte."
+       },
+       {
+        "symbol": "NVDA",
+        "verdict": "vigilar",
+        "reason": "-4.6%; sigo solo con cierre de 30m sobre 141 con volumen. Sin posición ni orden."
+       },
+       {
+        "symbol": "CRWV",
+        "verdict": "descartar",
+        "reason": "-3.5% en tendencia bajista; sin base confirmada."
+       },
+       {
+        "symbol": "ANT",
+        "verdict": "descartar",
+        "reason": "-2.7%, precio alto y sin señal de setup con nivel definido."
+       }
+      ]
+     },
+     "result": "Registrado: IONQ, SNDK, NVDA, CRWV, ANT. Pantalla evaluada."
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "CRWD"
+     },
+     "result": "CRWD: cierre previo 267.31 | hoy 271.92 (+1.7%) | 1d -1.6% | 5d +23.1% | 21d +10.9% | 63d +25.4% | vs SMA20 +16.2% | vs SMA50 +9.4% | ATR 6.3% | volumen ayer 0.9x | momentum 12-1 +83.9% (#5)\nBarras de 30 min de hoy:\n04:00 O274.75 H276.50 L274.45 C275.83 V0\n04:30 O275.76 H275.76 L275.39 C275.70 V0\n05:00 O276.00 H276.70 L275.18 C275.65 V0\n05:30 O276.00 H276.00 L273.78 C273.78 V0\n06:00 O273.80 H273.80 L273.54 C273.54 V0\n06:30 O273.80 H274.50 L273.56 C273.64 V0\n07:00 O275.00 H275.02 L270.99 C271.92 V0"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "TXN"
+     },
+     "result": "TXN: cierre previo 282.19 | hoy 278.8 (-1.2%) | 1d -4.2% | 5d +0.1% | 21d -9.4% | 63d +9.7% | vs SMA20 -2.3% | vs SMA50 -2.2% | ATR 6.2% | volumen ayer 0.79x | momentum 12-1 +74.3% (#7)\nBarras de 30 min de hoy:\n04:00 O277.90 H279.17 L277.90 C279.17 V0\n05:00 O277.41 H277.60 L277.37 C277.56 V0\n05:30 O277.22 H277.24 L276.89 C277.24 V0\n06:00 O277.29 H277.45 L277.29 C277.45 V0\n06:30 O277.36 H278.80 L277.36 C278.80 V0"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "MU"
+     },
+     "result": "MU: cierre previo 727.08 | hoy 695.08 (-4.4%) | 1d -4.5% | 5d +12.4% | 21d -8.6% | 63d -28.5% | vs SMA20 +2.6% | vs SMA50 -15.0% | ATR 9.3% | volumen ayer 0.93x | momentum 12-1 +240.0% (#2)\nBarras de 30 min de hoy:\n04:00 O705.55 H709.52 L702.00 C708.12 V0\n04:30 O708.15 H709.50 L704.50 C705.99 V0\n05:00 O705.80 H705.80 L701.16 C704.25 V0\n05:30 O704.35 H704.35 L697.76 C698.63 V0\n06:00 O698.60 H700.48 L695.04 C696.11 V0\n06:30 O696.50 H703.39 L693.36 C698.80 V0\n07:00 O699.00 H699.63 L694.27 C695.08 V0"
+    }
+   ],
+   "orders": [],
+   "notes": [],
+   "research": [],
+   "cost": {
+    "usd": 0.002793,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.002793,
+      "calls": 2,
+      "tokens": 22720
+     }
+    }
+   },
+   "account": {
+    "equity": 98713.6,
+    "cash": 90061.6,
+    "buying_power": 384472.0,
+    "last_equity": 98776.6
+   },
+   "positions": 1
   }
  ],
- "spent_usd": 0.023079
+ "spent_usd": 0.025872
 }
