@@ -5733,7 +5733,185 @@
     "last_equity": 98776.6
    },
    "positions": 0
+  },
+  {
+   "at": "2026-12-07T16:08:17-05:00",
+   "time": "16:08",
+   "session": "post",
+   "last": false,
+   "budget": {
+    "allowance_today": 0.8576,
+    "limit": 0.8179,
+    "ticks_left": 8,
+    "est_tick": 0.0057,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 24,
+    "shown": [
+     "BKV",
+     "MOD",
+     "TSLA",
+     "NVDA",
+     "IONQ",
+     "SNDK",
+     "SPCX",
+     "ANT",
+     "MARA",
+     "IREN",
+     "AAL",
+     "CRWV",
+     "INTC",
+     "CMCSA",
+     "WULF",
+     "CIFR",
+     "SOFI",
+     "NOK",
+     "HL",
+     "PATH",
+     "F",
+     "NU",
+     "CDE",
+     "T"
+    ],
+    "reviews": [
+     {
+      "symbol": "TSLA",
+      "verdict": "comprar",
+      "reason": "Orden límite viva 1f03c9b6: 40 @362 con stop 352 (riesgo ~$400). Precio 366.96, ATR 4.7%. Mínimo de 357.7 sostenido y cierres de 30m entre 364 y 371 desde las 10:00. Sin posición aún; no persigo por encima del límite."
+     },
+     {
+      "symbol": "NVDA",
+      "verdict": "descartar",
+      "reason": "130.33, -28.6% bajo SMA50 y -30% en 21d. Ya no está cerca de mi nivel de 141 y el cierre de 30m sigue sin recuperarlo. Sin base; fuera hasta que recupere 141."
+     },
+     {
+      "symbol": "BKV",
+      "verdict": "descartar",
+      "reason": "-36% en la sesión con volumen relativo 10.8x y liquidez de $23M/día. Caída de colapso, sin base medible y spread ancho."
+     },
+     {
+      "symbol": "MOD",
+      "verdict": "descartar",
+      "reason": "+33% en la sesión. Persecución de salto extendido; no entro sin base por debajo del precio actual."
+     },
+     {
+      "symbol": "SNDK",
+      "verdict": "descartar",
+      "reason": "-11.6% con volumen relativo solo 0.9x. Caída sin confirmación de volumen ni nivel técnico que defina el riesgo."
+     },
+     {
+      "symbol": "IONQ",
+      "verdict": "vigilar",
+      "reason": "31.70 (+2.3%) con volumen relativo 7.1x. Ya está por encima de mi límite previo de 31 sin base confirmada en 30m. No persigo; solo con cierre de 30m sostenido por encima de 32 y stop bajo la base."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "Resumen del despertar (16:08, post-market):\n\n- **Qué vi:** cuenta sin posiciones. La única orden viva es la compra límite de 40 TSLA a 362 con stop 352 (1f03c9b6). TSLA cerró en 366.96 tras la caída de -10.6%, sin cerrar bajo 357.7. NVDA cae a 130.33, por debajo de mi nivel de 141.\n- **Qué hice:** no envié órdenes ni cambié stops. Evalué la pantalla completa: TSLA comprar (orden viva), MU, CRWD e IONQ en vigilar, y BKV, MOD, SNDK y NVDA en descartar. No escribí nota porque el estado no cambió.\n- **Qué vigilo:** el llenado de TSLA a 362 y que el stop 352 quede activo en la sesión regular. Salgo si una barra de 30m cierra bajo 352 y tomo parcial en 380-385. MU solo con cierre de 30m sobre 680 con volumen. IONQ solo con cierre sostenido sobre 32.",
+   "steps": 4,
+   "error": null,
+   "tools": [
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "TSLA"
+     },
+     "result": "TSLA: cierre previo 410.65 | hoy 366.96 (-10.6%) | 1d -3.3% | 5d +2.7% | 21d +6.6% | 63d +16.0% | vs SMA20 +5.2% | vs SMA50 +7.4% | ATR 4.7% | volumen ayer 0.91x | momentum 12-1 -13.8% (#102)\nBarras de 30 min de hoy:\n06:30 O408.39 H410.97 L361.69 C375.50 V0\n07:00 O376.00 H379.88 L370.29 C379.08 V0\n07:30 O379.46 H381.67 L372.50 C374.46 V0\n08:00 O374.23 H377.50 L372.50 C374.58 V0\n08:30 O374.55 H377.85 L371.07 C371.18 V0\n09:00 O371.26 H374.50 L370.50 C370.71 V0\n09:30 O370.61 H371.43 L357.70 C360.44 V23302314\n10:00 O360.44 H366.37 L359.60 C366.20 V120899396\n10:30 O366.20 H369.37 L365.71 C367.62 V4"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "MU"
+     },
+     "result": "MU: cierre previo 727.08 | hoy 677.76 (-6.8%) | 1d -4.5% | 5d +12.4% | 21d -8.6% | 63d -28.5% | vs SMA20 +2.6% | vs SMA50 -15.0% | ATR 9.3% | volumen ayer 0.93x | momentum 12-1 +240.0% (#2)\nBarras de 30 min de hoy:\n06:30 O696.50 H703.39 L693.36 C698.80 V0\n07:00 O699.00 H699.63 L690.52 C691.70 V0\n07:30 O691.74 H693.23 L682.80 C686.35 V0\n08:00 O686.23 H687.50 L683.41 C686.58 V0\n08:30 O686.47 H686.48 L684.00 C684.42 V0\n09:00 O684.54 H687.50 L680.11 C682.00 V0\n09:30 O669.03 H669.21 L653.88 C659.46 V17505198\n10:00 O659.25 H679.37 L657.75 C672.45 V14253238\n10:30 O672.48 H678.42 L669.18 C670.91 V2161"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "NVDA"
+     },
+     "result": "NVDA: cierre previo 138.81 | hoy 130.33 (-6.1%) | 1d -7.8% | 5d -7.6% | 21d -30.5% | 63d -39.6% | vs SMA20 -11.5% | vs SMA50 -28.6% | ATR 9.4% | volumen ayer 0.9x | momentum 12-1 +11.7% (#68)\nBarras de 30 min de hoy:\n06:30 O133.12 H134.19 L133.06 C133.91 V0\n07:00 O133.93 H134.00 L131.60 C131.71 V0\n07:30 O131.72 H131.89 L130.69 C131.23 V0\n08:00 O131.26 H139.16 L130.61 C131.05 V0\n08:30 O131.05 H131.35 L130.60 C130.76 V0\n09:00 O130.76 H131.50 L128.80 C129.74 V0\n09:30 O129.60 H130.28 L126.54 C129.11 V159541981\n10:00 O129.16 H131.20 L128.94 C130.24 V300203880\n10:30 O130.24 H132.46 L130.11 C132.18 V"
+    },
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "TSLA",
+        "verdict": "comprar",
+        "reason": "Orden límite viva 1f03c9b6: 40 @362 con stop 352 (riesgo ~$400). Precio 366.96, ATR 4.7%. Mínimo de 357.7 sostenido y cierres de 30m entre 364 y 371 desde las 10:00. Sin posición aún; no persigo por encima del límite."
+       },
+       {
+        "symbol": "MU",
+        "verdict": "vigilar",
+        "reason": "677.76 (-6.8%), ATR 9.3% y -15% bajo SMA50. Rebote desde 653.9 con volumen en la barra de 15:30, pero sin confirmación. Solo con cierre de 30m sobre 680 con volumen; si entro, stop bajo 653."
+       },
+       {
+        "symbol": "NVDA",
+        "verdict": "descartar",
+        "reason": "130.33, -28.6% bajo SMA50 y -30% en 21d. Ya no está cerca de mi nivel de 141 y el cierre de 30m sigue sin recuperarlo. Sin base; fuera hasta que recupere 141."
+       },
+       {
+        "symbol": "BKV",
+        "verdict": "descartar",
+        "reason": "-36% en la sesión con volumen relativo 10.8x y liquidez de $23M/día. Caída de colapso, sin base medible y spread ancho."
+       },
+       {
+        "symbol": "MOD",
+        "verdict": "descartar",
+        "reason": "+33% en la sesión. Persecución de salto extendido; no entro sin base por debajo del precio actual."
+       },
+       {
+        "symbol": "SNDK",
+        "verdict": "descartar",
+        "reason": "-11.6% con volumen relativo solo 0.9x. Caída sin confirmación de volumen ni nivel técnico que defina el riesgo."
+       },
+       {
+        "symbol": "CRWD",
+        "verdict": "vigilar",
+        "reason": "-8.2% hoy pero +23% en 21d y +9.4% vs SMA50. Caída de la lista de vigilancia; sin nivel medido a menos de 1 ATR (6.3%). Espero base de 30m antes de decidir."
+       }
+      ]
+     },
+     "result": "Registrado: TSLA, NVDA, BKV, MOD, SNDK. Te falta evaluar: IONQ. Si tu veredicto es comprar o corto, la orden va con place_order y su stop con set_stop."
+    },
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "IONQ",
+        "verdict": "vigilar",
+        "reason": "31.70 (+2.3%) con volumen relativo 7.1x. Ya está por encima de mi límite previo de 31 sin base confirmada en 30m. No persigo; solo con cierre de 30m sostenido por encima de 32 y stop bajo la base."
+       }
+      ]
+     },
+     "result": "Registrado: IONQ. Pantalla evaluada."
+    }
+   ],
+   "orders": [],
+   "notes": [],
+   "research": [],
+   "cost": {
+    "usd": 0.007071,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.007071,
+      "calls": 4,
+      "tokens": 58619
+     }
+    }
+   },
+   "account": {
+    "equity": 98245.6,
+    "cash": 98245.6,
+    "buying_power": 378502.39,
+    "last_equity": 98776.6
+   },
+   "positions": 0
   }
  ],
- "spent_usd": 0.108293
+ "spent_usd": 0.115364
 }
