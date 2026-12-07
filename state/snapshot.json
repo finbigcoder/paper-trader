@@ -1,14 +1,42 @@
 {
- "updated_at": "2026-12-07T10:08:26-05:00",
+ "updated_at": "2026-12-07T10:38:40-05:00",
  "broker": "Alpaca paper",
  "account": {
   "equity": 98245.6,
   "cash": 98245.6,
-  "buying_power": 392982.4,
+  "buying_power": 378502.39,
   "last_equity": 98776.6
  },
  "positions": {},
  "orders": [
+  {
+   "id": "aa5de752-bfd7-416f-a562-99253ebcf70d",
+   "submitted_at": "2026-12-07T15:39:09.001931+00:00",
+   "symbol": "TSLA",
+   "limit_price": 362.0,
+   "stop_price": null,
+   "extended_hours": false,
+   "side": "buy",
+   "type": "limit",
+   "qty": 40.0,
+   "filled_qty": 0.0,
+   "filled_avg_price": null,
+   "status": "new"
+  },
+  {
+   "id": "6414b041-6e9a-42ef-8f91-a582b26d45fd",
+   "submitted_at": "2026-12-07T15:39:08.977745+00:00",
+   "symbol": "TSLA",
+   "limit_price": null,
+   "stop_price": 352.0,
+   "extended_hours": false,
+   "side": "sell",
+   "type": "stop",
+   "qty": 40.0,
+   "filled_qty": 0.0,
+   "filled_avg_price": null,
+   "status": "held"
+  },
   {
    "id": "266b08af-d3db-41b6-9527-c2327cf20169",
    "submitted_at": "2026-12-07T15:08:51.100172+00:00",
