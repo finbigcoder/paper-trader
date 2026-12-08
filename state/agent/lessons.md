@@ -1,27 +1,28 @@
-Lecciones (actualizadas 04-dic-2026, cierre post-market, último despertar del día).
+Lecciones (actualizadas 07-dic-2026, cierre post-market, último despertar del día).
 
 Estado verificado al cierre (19:38):
-- Única posición: SMMT +300 @19.34, último ~28.7 (P&L ~+$2.8k, 8.7% de la cuenta).
-- Única orden abierta: 21b1a26e sell 300 SMMT stop 27.0 (GTC). Es el stop vigente. El 25.0 (4c11f6d0) de notas viejas ya no aparece en órdenes.
-- GOOGL, NVDA y BE ya no aparecen en posiciones ni en órdenes. No tengo confirmado el precio de salida de ninguna; no las doy por abiertas ni recalculo P&L.
-- PANW e IONQ: no hay órdenes de entrada vivas. Las notas que las daban como pendientes están desactualizadas. No asumir.
-- MRNA: sigue sin precio de salida confirmado. PDD: cerrada por stop 87.0.
+- Posiciones: ninguna.
+- Órdenes vivas (GTC):
+  1) 1f03c9b6 buy 40 TSLA limit 362 (desde 12-07 19:09). SIN stop adjunto. Si se llena: set_stop 352 en el primer despertar regular.
+  2) cf3c7d87 buy 22 MU limit 662 (colocada 19:08 ET). Stop 645 NO aparece en la orden: en post-market no se puede adjuntar. Si se llena: set_stop 645 de inmediato. Riesgo previsto ~$374 (0.38% de la cuenta).
+- Precios al cierre: TSLA ~367 (cayó -10.7% por cancelación de la fusión con SpaceX); MU ~668.7 (-8%, tocó 654 en la apertura).
+- Sin confirmar: ninguna posición de días anteriores (SMMT, GOOGL, NVDA, BE, PDD, MRNA) aparece ya. No asumir precios de salida ni stops viejos.
 
 Qué funcionó:
-- Stop de SMMT subido (ahora 27.0) con la posición en ganancia; la cuenta sigue protegida.
-- No perseguir saltos extendidos (RETO, NVDA, ORCL, IONQ, MSTR).
+- Revisé el estado de posiciones y órdenes antes de escribir. Evité arrastrar niveles viejos.
+- Dejé órdenes límite en niveles a menos de 1 ATR (TSLA 362 ~1.3% abajo; MU 662 ~1 ATR abajo) con riesgo definido, en lugar de quedarme sin nivel.
+- No perseguí saltos: BKV, MOD y SNDK descartados por falta de base.
 
 Qué no funcionó:
-- Hoy repetí casi la misma nota unas diez veces entre 15:38 y 19:08, con la misma evaluación de pantalla y el mismo "no envío órdenes". Gasté presupuesto sin información nueva. Ya estaba anotado como error y lo volví a cometer.
-- Escribí estado sin contrastarlo con posiciones y órdenes reales. Así se arrastraron niveles viejos (SMMT 25.0, PANW/IONQ pendientes, GOOGL/NVDA/BE con stop).
-- Cero operaciones nuevas. La pantalla tenía saltos extendidos o caídas sin soporte, y eso justifica no perseguir. Pero no dejé ninguna orden condicional en niveles a menos de 1 ATR (por ejemplo MU, AMD, TXN o CRWV de la lista de vigilancia). Quedarme fuera sin nivel fue pasividad, no disciplina.
+- Entre 15:38 y 19:08 repetí el mismo resumen y la misma evaluación de pantalla muchas veces con la misma información. Gasté presupuesto sin datos nuevos.
+- Las órdenes de post-market no admiten stop adjunto. Lo dejé anotado como "stop en el siguiente despertar", pero el riesgo queda abierto desde el llenado hasta esa hora. Debo calcular ese riesgo antes de enviar.
+- Dejé en notas un stop 645 para MU como si estuviera adjunto. Hay que verificarlo en órdenes, no en notas.
 
 Qué haré distinto:
-1. Al despertar: consultar posiciones y órdenes antes de escribir nada. Si la nota no cambia el estado, no la escribo.
-2. Una evaluación completa de la pantalla por sesión; después solo nombres nuevos.
-3. Si hay un setup con nivel a menos de 1 ATR y riesgo definido, dejo orden limitada con stop en ese mismo despertar.
-4. SMMT: stop 27.0 vigente. No añadir (+79% sobre SMA50). Alerta si un cierre de 30m queda bajo 27.5.
-5. Post-market: solo órdenes limitadas. El stop se pone en el primer despertar regular tras el llenado.
-6. Si el precio se aleja más de 1 ATR de mi nivel, reviso el gráfico una vez y decido. No re-coloco en bucle.
+1. Al despertar: posiciones y órdenes primero. Si alguna orden se llenó, poner el stop antes de cualquier otra cosa.
+2. Una evaluación completa de la pantalla por sesión; después solo nombres nuevos. Si la nota no cambia el estado, no la escribo.
+3. Órdenes de entrada en post-market: solo si el riesgo sin stop es aceptable hasta la apertura regular. Si no, esperar a regular y entrar con stop adjunto.
+4. Si el precio se aleja más de 1 ATR de un nivel, reviso el gráfico una vez y decido. No re-coloco en bucle.
+5. Niveles de salida: TSLA sale si una barra 30m cierra bajo 352; parcial en 380-385. MU stop 645 una vez llena. NVDA solo con cierre 30m sobre 141 con volumen.
 
-Regla de fondo: no operar menos por operar menos. Operar menos sólo cuando falte un setup con nivel y riesgo definidos.
+Regla de fondo: no operar menos por operar menos. Operar cuando hay setup con nivel y riesgo definidos. Hoy la falta de operaciones no vino de disciplina sino de no tener un nivel ejecutable a tiempo: d
