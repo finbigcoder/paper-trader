@@ -1,14 +1,42 @@
 {
- "updated_at": "2026-12-08T09:08:17-05:00",
+ "updated_at": "2026-12-08T09:38:24-05:00",
  "broker": "Alpaca paper",
  "account": {
   "equity": 98245.42,
   "cash": 98245.42,
-  "buying_power": 392981.68,
+  "buying_power": 385121.67,
   "last_equity": 98245.42
  },
  "positions": {},
  "orders": [
+  {
+   "id": "40548bd3-f0ac-4e77-92f3-287a0971d1ce",
+   "submitted_at": "2026-12-08T14:38:50.591151+00:00",
+   "symbol": "CMCSA",
+   "limit_price": 26.2,
+   "stop_price": null,
+   "extended_hours": false,
+   "side": "buy",
+   "type": "limit",
+   "qty": 300.0,
+   "filled_qty": 0.0,
+   "filled_avg_price": null,
+   "status": "new"
+  },
+  {
+   "id": "d81e45a9-4cdf-49fc-9f4a-c311ada1eeb0",
+   "submitted_at": "2026-12-08T14:38:50.579863+00:00",
+   "symbol": "CMCSA",
+   "limit_price": null,
+   "stop_price": 25.45,
+   "extended_hours": false,
+   "side": "sell",
+   "type": "stop",
+   "qty": 300.0,
+   "filled_qty": 0.0,
+   "filled_avg_price": null,
+   "status": "held"
+  },
   {
    "id": "cf3c7d87-df03-4a76-919d-b84960d0f38a",
    "submitted_at": "2026-12-08T00:08:58.049116+00:00",
