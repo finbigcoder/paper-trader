@@ -2849,7 +2849,149 @@
     "last_equity": 98245.42
    },
    "positions": 0
+  },
+  {
+   "at": "2026-12-08T07:08:33-05:00",
+   "time": "07:08",
+   "session": "pre",
+   "last": false,
+   "budget": {
+    "allowance_today": 0.9912,
+    "limit": 0.8478,
+    "ticks_left": 26,
+    "est_tick": 0.0057,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 23,
+    "shown": [
+     "BKV",
+     "MOD",
+     "T",
+     "CRWV",
+     "CIFR",
+     "IREN",
+     "WULF",
+     "TSLA",
+     "INTC",
+     "NVDA",
+     "CMCSA",
+     "SPCX",
+     "SNDK",
+     "NOK",
+     "HL",
+     "SOFI",
+     "AAL",
+     "CDE",
+     "ANT",
+     "IONQ",
+     "NU",
+     "PATH",
+     "F"
+    ],
+    "reviews": [
+     {
+      "symbol": "BKV",
+      "verdict": "descartar",
+      "reason": "Subió +17% con volumen relativo 0 y $30M/día de liquidez; movimiento sin base ni datos de volumen confiables en pre-market."
+     },
+     {
+      "symbol": "MOD",
+      "verdict": "vigilar",
+      "reason": "+4.2% en pre-market, $382M/día; sin nivel definido. Esperar base en regular."
+     },
+     {
+      "symbol": "T",
+      "verdict": "descartar",
+      "reason": "-3% en un día por noticia de sector sin setup claro; sin nivel definido."
+     },
+     {
+      "symbol": "CRWV",
+      "verdict": "descartar",
+      "reason": "+2.6% sin base clara; volatilidad alta y ya extendida."
+     },
+     {
+      "symbol": "CIFR",
+      "verdict": "vigilar",
+      "reason": "+2.4% en pre-market; minero con volatilidad alta, sin nivel técnico definido."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "Qué vi: sin posiciones ni órdenes abiertas. TSLA sigue en 360-361, bajo sus medias, sin base confirmada. MRNA está en 261.5 (+1.2%), sobre sus medias, sin nivel de entrada definido.\n\nQué hice: no envié órdenes porque no hay setup con nivel ejecutable en pre-market. Evalué las primeras 5 de la pantalla: BKV, T y CRWV en descartar; MOD y CIFR en vigilar.\n\nQué vigilo: en regular, TSLA solo con cierre de 30m sobre 362 y volumen (entrada con OTO en 352, unas 45-50 acciones). MRNA si marca base en regular. NVDA solo con cierre de 30m sobre 141 con volumen.",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "MRNA"
+     },
+     "result": "MRNA: cierre previo 258.39 | hoy 261.5 (+1.2%) | 1d +2.0% | 5d +6.0% | 21d +7.0% | 63d +84.1% | vs SMA20 +11.9% | vs SMA50 +16.4% | ATR 6.5% | volumen ayer 0.56x | momentum 12-1 +847.3% (#1)\nBarras de 30 min de hoy:\n04:00 O259.80 H259.80 L259.80 C259.80 V0\n04:30 O259.48 H259.48 L259.48 C259.48 V0\n05:00 O258.99 H263.00 L258.99 C262.80 V0\n05:30 O262.95 H262.95 L262.83 C262.83 V0\n06:00 O262.02 H262.43 L262.00 C262.43 V0\n06:30 O261.53 H263.00 L261.53 C262.08 V0\n07:00 O262.12 H263.00 L261.45 C261.50 V0"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "TSLA"
+     },
+     "result": "TSLA: cierre previo 368.12 | hoy 360.85 (-2.0%) | 1d -10.4% | 5d -11.0% | 21d +7.1% | 63d -0.0% | vs SMA20 -5.8% | vs SMA50 -3.7% | ATR 6.0% | volumen ayer 2.29x | momentum 12-1 -24.4% (#107)\nBarras de 30 min de hoy:\n04:00 O366.23 H367.97 L362.00 C362.09 V0\n04:30 O362.09 H363.42 L361.01 C361.17 V0\n05:00 O361.47 H362.78 L360.88 C362.40 V0\n05:30 O362.32 H362.50 L360.45 C361.00 V0\n06:00 O361.07 H362.28 L360.51 C361.30 V0\n06:30 O361.39 H362.85 L360.72 C360.73 V0\n07:00 O360.81 H361.00 L360.31 C360.85 V0"
+    },
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "BKV",
+        "verdict": "descartar",
+        "reason": "Subió +17% con volumen relativo 0 y $30M/día de liquidez; movimiento sin base ni datos de volumen confiables en pre-market."
+       },
+       {
+        "symbol": "MOD",
+        "verdict": "vigilar",
+        "reason": "+4.2% en pre-market, $382M/día; sin nivel definido. Esperar base en regular."
+       },
+       {
+        "symbol": "T",
+        "verdict": "descartar",
+        "reason": "-3% en un día por noticia de sector sin setup claro; sin nivel definido."
+       },
+       {
+        "symbol": "CRWV",
+        "verdict": "descartar",
+        "reason": "+2.6% sin base clara; volatilidad alta y ya extendida."
+       },
+       {
+        "symbol": "CIFR",
+        "verdict": "vigilar",
+        "reason": "+2.4% en pre-market; minero con volatilidad alta, sin nivel técnico definido."
+       }
+      ]
+     },
+     "result": "Registrado: BKV, MOD, T, CRWV, CIFR. Pantalla evaluada."
+    }
+   ],
+   "orders": [],
+   "notes": [],
+   "research": [],
+   "cost": {
+    "usd": 0.002904,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.002904,
+      "calls": 2,
+      "tokens": 24631
+     }
+    }
+   },
+   "account": {
+    "equity": 98245.42,
+    "cash": 98245.42,
+    "buying_power": 392981.68,
+    "last_equity": 98245.42
+   },
+   "positions": 0
   }
  ],
- "spent_usd": 0.024859
+ "spent_usd": 0.027763
 }
