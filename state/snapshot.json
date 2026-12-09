@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T10:08:29-05:00",
+ "updated_at": "2026-12-09T10:38:48-05:00",
  "broker": "Alpaca paper",
  "account": {
   "equity": 98245.42,
@@ -9,6 +9,62 @@
  },
  "positions": {},
  "orders": [
+  {
+   "id": "a6dee673-f10c-444a-9fa6-4657380cb295",
+   "submitted_at": "2026-12-09T15:39:11.806096+00:00",
+   "symbol": "SPCX",
+   "limit_price": 132.0,
+   "stop_price": null,
+   "extended_hours": false,
+   "side": "buy",
+   "type": "limit",
+   "qty": 100.0,
+   "filled_qty": 0.0,
+   "filled_avg_price": null,
+   "status": "new"
+  },
+  {
+   "id": "1fd9e107-50f8-401e-97c8-695e72a24a27",
+   "submitted_at": "2026-12-09T15:39:11.796669+00:00",
+   "symbol": "SPCX",
+   "limit_price": null,
+   "stop_price": 128.5,
+   "extended_hours": false,
+   "side": "sell",
+   "type": "stop",
+   "qty": 100.0,
+   "filled_qty": 0.0,
+   "filled_avg_price": null,
+   "status": "held"
+  },
+  {
+   "id": "18805b5f-e7f0-4969-888f-86934e06f9dc",
+   "submitted_at": "2026-12-09T15:39:11.453165+00:00",
+   "symbol": "CMCSA",
+   "limit_price": 26.8,
+   "stop_price": null,
+   "extended_hours": false,
+   "side": "buy",
+   "type": "limit",
+   "qty": 400.0,
+   "filled_qty": 0.0,
+   "filled_avg_price": null,
+   "status": "new"
+  },
+  {
+   "id": "316f2a57-356d-4943-98a4-dcb66c1a9611",
+   "submitted_at": "2026-12-09T15:39:11.432610+00:00",
+   "symbol": "CMCSA",
+   "limit_price": null,
+   "stop_price": 26.2,
+   "extended_hours": false,
+   "side": "sell",
+   "type": "stop",
+   "qty": 400.0,
+   "filled_qty": 0.0,
+   "filled_avg_price": null,
+   "status": "held"
+  },
   {
    "id": "9fbf3684-3256-43ef-a410-a05d62fbf26e",
    "submitted_at": "2026-12-08T20:39:03.329921+00:00",
@@ -21,7 +77,7 @@
    "qty": 400.0,
    "filled_qty": 0.0,
    "filled_avg_price": null,
-   "status": "new"
+   "status": "canceled"
   },
   {
    "id": "d8cc8227-1ebb-428e-a209-e5172d6a9c87",
@@ -35,7 +91,7 @@
    "qty": 400.0,
    "filled_qty": 0.0,
    "filled_avg_price": null,
-   "status": "held"
+   "status": "canceled"
   },
   {
    "id": "3d19f621-ab3f-4b2a-9fbf-4a6e6883d093",
@@ -49,7 +105,7 @@
    "qty": 100.0,
    "filled_qty": 0.0,
    "filled_avg_price": null,
-   "status": "new"
+   "status": "canceled"
   },
   {
    "id": "d04f1c41-db8a-4b38-a8e9-02df41bb8b70",
@@ -63,7 +119,7 @@
    "qty": 100.0,
    "filled_qty": 0.0,
    "filled_avg_price": null,
-   "status": "held"
+   "status": "canceled"
   },
   {
    "id": "40c4b646-acab-4f3a-809a-b8d083988252",
