@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T01:17:37+00:00",
+ "updated_at": "2026-12-09T04:08:37-05:00",
  "broker": "Alpaca paper",
  "account": {
   "equity": 98245.42,
@@ -11,7 +11,7 @@
  "orders": [
   {
    "id": "9fbf3684-3256-43ef-a410-a05d62fbf26e",
-   "submitted_at": "2026-12-08T20:39:03.329920+00:00",
+   "submitted_at": "2026-12-08T20:39:03.329921+00:00",
    "symbol": "CMCSA",
    "limit_price": 26.8,
    "stop_price": null,
@@ -25,7 +25,7 @@
   },
   {
    "id": "d8cc8227-1ebb-428e-a209-e5172d6a9c87",
-   "submitted_at": "2026-12-08T20:39:03.325316+00:00",
+   "submitted_at": "2026-12-08T20:39:03.325317+00:00",
    "symbol": "CMCSA",
    "limit_price": null,
    "stop_price": 26.2,
@@ -931,6 +931,10 @@
   },
   {
    "date": "2026-12-08",
+   "equity": 98245.42
+  },
+  {
+   "date": "2026-12-09",
    "equity": 98245.42
   }
  ]
