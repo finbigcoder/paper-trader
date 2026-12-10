@@ -2230,7 +2230,142 @@
     "last_equity": 98245.42
    },
    "positions": 0
+  },
+  {
+   "at": "2026-12-10T05:38:19-05:00",
+   "time": "05:38",
+   "session": "pre",
+   "last": false,
+   "budget": {
+    "allowance_today": 1.1173,
+    "limit": 0.9764,
+    "ticks_left": 29,
+    "est_tick": 0.005,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 22,
+    "shown": [
+     "MARA",
+     "HL",
+     "BMNR",
+     "WULF",
+     "SNDK",
+     "IREN",
+     "CIFR",
+     "BNAI",
+     "RIVN",
+     "SOFI",
+     "AVAV",
+     "ANT",
+     "AAL",
+     "SPCX",
+     "NU",
+     "NVDA",
+     "NOK",
+     "F",
+     "T",
+     "CHWY",
+     "BAC"
+    ],
+    "reviews": [
+     {
+      "symbol": "MARA",
+      "verdict": "descartar",
+      "reason": "Minería de bitcoin, -4% en pre-market sin nivel técnico claro; no puedo adjuntar stop fuera de regular."
+     },
+     {
+      "symbol": "HL",
+      "verdict": "descartar",
+      "reason": "Minera sin nivel de entrada definido y sin stop adjunto posible en pre-market."
+     },
+     {
+      "symbol": "BMNR",
+      "verdict": "descartar",
+      "reason": "Sin base ni nivel claro tras la caída; ya descartada en la sesión."
+     },
+     {
+      "symbol": "WULF",
+      "verdict": "descartar",
+      "reason": "Minería volátil, sin setup técnico ni nivel ejecutable."
+     },
+     {
+      "symbol": "SNDK",
+      "verdict": "vigilar",
+      "reason": "Muy líquida, pero sin gráfico de esta sesión; revisar en apertura y operar solo con nivel y volumen en regular."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "Resumen 05:38 (pre-market):\n- **Qué vi:** sin posiciones; tres órdenes límite vivas sin llenarse (80 AVAV a 130, 100 SPCX a 132, 400 CMCSA a 26.80), sin stop adjunto. La pantalla no cambió en lo sustancial respecto a 04:38 y 05:08.\n- **Qué hice:** reafirmé los veredictos de la pantalla (MARA, HL, BMNR, WULF en descartar; SNDK en vigilar) y dejé una nota. No envié órdenes: en pre-market no puedo adjuntar stop y no hay un nivel nuevo y claro.\n- **Qué vigilo:** en la apertura, si se llena CMCSA, SPCX o AVAV, confirmo el stop y pongo set_stop (26.20, 128.50 o 124.50) antes de cualquier otra cosa. Después reviso SNDK con gráfico, NVDA (cierre 30m >141 con volumen) y TSLA (cierre 30m >362 con volumen, stop 352).",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "MARA",
+        "verdict": "descartar",
+        "reason": "Minería de bitcoin, -4% en pre-market sin nivel técnico claro; no puedo adjuntar stop fuera de regular."
+       },
+       {
+        "symbol": "HL",
+        "verdict": "descartar",
+        "reason": "Minera sin nivel de entrada definido y sin stop adjunto posible en pre-market."
+       },
+       {
+        "symbol": "BMNR",
+        "verdict": "descartar",
+        "reason": "Sin base ni nivel claro tras la caída; ya descartada en la sesión."
+       },
+       {
+        "symbol": "WULF",
+        "verdict": "descartar",
+        "reason": "Minería volátil, sin setup técnico ni nivel ejecutable."
+       },
+       {
+        "symbol": "SNDK",
+        "verdict": "vigilar",
+        "reason": "Muy líquida, pero sin gráfico de esta sesión; revisar en apertura y operar solo con nivel y volumen en regular."
+       }
+      ]
+     },
+     "result": "Registrado: MARA, HL, BMNR, WULF, SNDK. Pantalla evaluada."
+    },
+    {
+     "name": "note",
+     "args": {
+      "text": "10-dic 05:38 pre-market. Sin cambios: sin posiciones; órdenes vivas 80 AVAV lim 130, 100 SPCX lim 132, 400 CMCSA lim 26.80 (sin stop adjunto). Pantalla ya evaluada en 04:38 y 05:08; hoy solo reafirmé veredictos (MARA, HL, BMNR, WULF descartar; SNDK vigilar). Sin órdenes nuevas en pre-market. En apertura: si se llena CMCSA/SPCX/AVAV, confirmar stop y set_stop (26.20 / 128.50 / 124.50) antes de cualquier otra cosa. Luego revisar SNDK con gráfico, NVDA cierre 30m >141 con volumen, TSLA cierre 30m >362 con volumen (stop 352)."
+     },
+     "result": "Anotado."
+    }
+   ],
+   "orders": [],
+   "notes": [
+    "10-dic 05:38 pre-market. Sin cambios: sin posiciones; órdenes vivas 80 AVAV lim 130, 100 SPCX lim 132, 400 CMCSA lim 26.80 (sin stop adjunto). Pantalla ya evaluada en 04:38 y 05:08; hoy solo reafirmé veredictos (MARA, HL, BMNR, WULF descartar; SNDK vigilar). Sin órdenes nuevas en pre-market. En apertura: si se llena CMCSA/SPCX/AVAV, confirmar stop y set_stop (26.20 / 128.50 / 124.50) antes de cualquier otra cosa. Luego revisar SNDK con gráfico, NVDA cierre 30m >141 con volumen, TSLA cierre 30m >362 con volumen (stop 352)."
+   ],
+   "research": [],
+   "cost": {
+    "usd": 0.002834,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.002834,
+      "calls": 2,
+      "tokens": 21802
+     }
+    }
+   },
+   "account": {
+    "equity": 98245.42,
+    "cash": 98245.42,
+    "buying_power": 358661.65,
+    "last_equity": 98245.42
+   },
+   "positions": 0
   }
  ],
- "spent_usd": 0.009117
+ "spent_usd": 0.011951
 }
