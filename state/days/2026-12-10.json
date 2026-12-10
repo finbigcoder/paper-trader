@@ -1979,7 +1979,132 @@
     "last_equity": 98245.42
    },
    "positions": 0
+  },
+  {
+   "at": "2026-12-10T04:38:30-05:00",
+   "time": "04:38",
+   "session": "pre",
+   "last": false,
+   "budget": {
+    "allowance_today": 1.1244,
+    "limit": 0.9575,
+    "ticks_left": 31,
+    "est_tick": 0.0056,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 22,
+    "shown": [
+     "MARA",
+     "BMNR",
+     "SNDK",
+     "CIFR",
+     "IREN",
+     "HL",
+     "WULF",
+     "BNAI",
+     "SOFI",
+     "RIVN",
+     "NOK",
+     "NU",
+     "AAL",
+     "ANT",
+     "BAC",
+     "CHWY",
+     "SPCX",
+     "F",
+     "T",
+     "NVDA"
+    ],
+    "reviews": [
+     {
+      "symbol": "MARA",
+      "verdict": "descartar",
+      "reason": "Cae -6.0% en pre-market con precio de 5.19 y liquidez de solo $239M/día. Es minería de bitcoin sin base técnica ni nivel definido; en pre-market el spread es ancho y no puedo poner stop adjunto."
+     },
+     {
+      "symbol": "BMNR",
+      "verdict": "descartar",
+      "reason": "Cae -4.6% a 11.93 sin nivel de entrada ni base clara. Ya la descarté en el despertar de 04:08 y no hay información nueva que cambie eso."
+     },
+     {
+      "symbol": "SNDK",
+      "verdict": "vigilar",
+      "reason": "Es muy líquida ($11,340M/día) y se mueve -3.7% a 89.94, pero no tengo gráfico de esta sesión ni nivel definido. Vigilo si en regular recupera un nivel con volumen o si rompe a la baja con volumen; hoy no hay setup."
+     },
+     {
+      "symbol": "CIFR",
+      "verdict": "descartar",
+      "reason": "Cae -3.6% a 7.28 en una minera de precio bajo y volatilidad alta, con liquidez de $317M/día. No hay nivel técnico claro y el riesgo sin stop en pre-market es alto."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "vigilar",
+      "reason": "Cae -3.6% a 13.78 con liquidez de $1,275M/día, así que es operable, pero es minería como MARA y CIFR, sin nivel de entrada definido. La mantengo en vigilar para la apertura regular."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "Veredictos registrados para las cinco:\n\n- **MARA: descartar.** Cae -6.0% a 5.19, es minería de bitcoin sin base técnica y en pre-market no puedo poner stop adjunto.\n- **BMNR: descartar.** Cae -4.6% a 11.93 sin nivel claro. Ya la descarté a las 04:08.\n- **SNDK: vigilar.** Es muy líquida ($11.3 mil millones al día), pero no tengo gráfico de esta sesión ni nivel definido. La vigilo por si recupera un nivel con volumen o rompe a la baja con volumen en regular.\n- **CIFR: descartar.** Cae -3.6% a 7.28, es una minera de precio bajo y volátil, sin nivel técnico claro.\n- **IREN: vigilar.** Cae -3.6% a 13.78 y tiene liquidez suficiente ($1,275 millones al día), pero es minería y no hay nivel de entrada. La reviso en la apertura regular.\n\nNo envié órdenes. Las órdenes vivas siguen siendo AVAV a 130, ",
+   "steps": 3,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "MARA",
+        "verdict": "descartar",
+        "reason": "Cae -6.0% en pre-market con precio de 5.19 y liquidez de solo $239M/día. Es minería de bitcoin sin base técnica ni nivel definido; en pre-market el spread es ancho y no puedo poner stop adjunto."
+       },
+       {
+        "symbol": "BMNR",
+        "verdict": "descartar",
+        "reason": "Cae -4.6% a 11.93 sin nivel de entrada ni base clara. Ya la descarté en el despertar de 04:08 y no hay información nueva que cambie eso."
+       },
+       {
+        "symbol": "SNDK",
+        "verdict": "vigilar",
+        "reason": "Es muy líquida ($11,340M/día) y se mueve -3.7% a 89.94, pero no tengo gráfico de esta sesión ni nivel definido. Vigilo si en regular recupera un nivel con volumen o si rompe a la baja con volumen; hoy no hay setup."
+       },
+       {
+        "symbol": "CIFR",
+        "verdict": "descartar",
+        "reason": "Cae -3.6% a 7.28 en una minera de precio bajo y volatilidad alta, con liquidez de $317M/día. No hay nivel técnico claro y el riesgo sin stop en pre-market es alto."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "vigilar",
+        "reason": "Cae -3.6% a 13.78 con liquidez de $1,275M/día, así que es operable, pero es minería como MARA y CIFR, sin nivel de entrada definido. La mantengo en vigilar para la apertura regular."
+       }
+      ]
+     },
+     "result": "Registrado: MARA, BMNR, SNDK, CIFR, IREN. Pantalla evaluada."
+    }
+   ],
+   "orders": [],
+   "notes": [],
+   "research": [],
+   "cost": {
+    "usd": 0.00406,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.00406,
+      "calls": 3,
+      "tokens": 31209
+     }
+    }
+   },
+   "account": {
+    "equity": 98245.42,
+    "cash": 98245.42,
+    "buying_power": 358661.65,
+    "last_equity": 98245.42
+   },
+   "positions": 0
   }
  ],
- "spent_usd": 0.002386
+ "spent_usd": 0.006446
 }
