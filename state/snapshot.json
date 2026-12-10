@@ -1,14 +1,50 @@
 {
- "updated_at": "2026-12-10T09:38:33-05:00",
+ "updated_at": "2026-12-10T10:08:36-05:00",
  "broker": "Alpaca paper",
  "account": {
-  "equity": 98245.42,
-  "cash": 98245.42,
-  "buying_power": 358661.65,
+  "equity": 98271.42,
+  "cash": 87525.42,
+  "buying_power": 366990.47,
   "last_equity": 98245.42
  },
- "positions": {},
+ "positions": {
+  "CMCSA": {
+   "qty": 400.0,
+   "avg_price": 26.8,
+   "price": 26.865,
+   "market_value": 10746.0,
+   "unrealized_pl": 26.0
+  }
+ },
  "orders": [
+  {
+   "id": "fa9023a9-253b-40aa-8839-e1f218e30c3f",
+   "submitted_at": "2026-12-10T15:09:17.362782+00:00",
+   "symbol": "SPCX",
+   "limit_price": 132.0,
+   "stop_price": null,
+   "extended_hours": false,
+   "side": "buy",
+   "type": "limit",
+   "qty": 100.0,
+   "filled_qty": 0.0,
+   "filled_avg_price": null,
+   "status": "new"
+  },
+  {
+   "id": "db859552-dfce-4e10-8367-65cf127cb2fb",
+   "submitted_at": "2026-12-10T15:09:17.354094+00:00",
+   "symbol": "SPCX",
+   "limit_price": null,
+   "stop_price": 128.5,
+   "extended_hours": false,
+   "side": "sell",
+   "type": "stop",
+   "qty": 100.0,
+   "filled_qty": 0.0,
+   "filled_avg_price": null,
+   "status": "held"
+  },
   {
    "id": "adc805b4-a2f9-4da6-9d47-138bee42a9f8",
    "submitted_at": "2026-12-09T20:09:00.421661+00:00",
@@ -21,7 +57,7 @@
    "qty": 80.0,
    "filled_qty": 0.0,
    "filled_avg_price": null,
-   "status": "new"
+   "status": "canceled"
   },
   {
    "id": "a00b4051-06e6-45d4-a957-48d35e4fad77",
@@ -35,7 +71,7 @@
    "qty": 80.0,
    "filled_qty": 0.0,
    "filled_avg_price": null,
-   "status": "held"
+   "status": "canceled"
   },
   {
    "id": "a6dee673-f10c-444a-9fa6-4657380cb295",
@@ -49,7 +85,7 @@
    "qty": 100.0,
    "filled_qty": 0.0,
    "filled_avg_price": null,
-   "status": "new"
+   "status": "canceled"
   },
   {
    "id": "1fd9e107-50f8-401e-97c8-695e72a24a27",
@@ -63,7 +99,7 @@
    "qty": 100.0,
    "filled_qty": 0.0,
    "filled_avg_price": null,
-   "status": "held"
+   "status": "canceled"
   },
   {
    "id": "18805b5f-e7f0-4969-888f-86934e06f9dc",
@@ -75,13 +111,13 @@
    "side": "buy",
    "type": "limit",
    "qty": 400.0,
-   "filled_qty": 0.0,
-   "filled_avg_price": null,
-   "status": "new"
+   "filled_qty": 400.0,
+   "filled_avg_price": 26.8,
+   "status": "filled"
   },
   {
    "id": "316f2a57-356d-4943-98a4-dcb66c1a9611",
-   "submitted_at": "2026-12-09T15:39:11.432611+00:00",
+   "submitted_at": "2026-12-10T15:04:25.219084+00:00",
    "symbol": "CMCSA",
    "limit_price": null,
    "stop_price": 26.2,
@@ -91,7 +127,7 @@
    "qty": 400.0,
    "filled_qty": 0.0,
    "filled_avg_price": null,
-   "status": "held"
+   "status": "new"
   },
   {
    "id": "9fbf3684-3256-43ef-a410-a05d62fbf26e",
