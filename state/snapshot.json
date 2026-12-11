@@ -1,14 +1,42 @@
 {
- "updated_at": "2026-12-11T09:08:35-05:00",
+ "updated_at": "2026-12-11T09:38:26-05:00",
  "broker": "Alpaca paper",
  "account": {
   "equity": 98001.19,
   "cash": 98001.19,
-  "buying_power": 392004.76,
+  "buying_power": 378804.75,
   "last_equity": 98001.19
  },
  "positions": {},
  "orders": [
+  {
+   "id": "47e2e027-410b-453e-9c7a-2894a1e2aaea",
+   "submitted_at": "2026-12-11T14:38:49.938240+00:00",
+   "symbol": "SPCX",
+   "limit_price": 132.0,
+   "stop_price": null,
+   "extended_hours": false,
+   "side": "buy",
+   "type": "limit",
+   "qty": 100.0,
+   "filled_qty": 0.0,
+   "filled_avg_price": null,
+   "status": "new"
+  },
+  {
+   "id": "4e552594-63ed-4f2c-a851-6dfda6566f22",
+   "submitted_at": "2026-12-11T14:38:49.933758+00:00",
+   "symbol": "SPCX",
+   "limit_price": null,
+   "stop_price": 128.5,
+   "extended_hours": false,
+   "side": "sell",
+   "type": "stop",
+   "qty": 100.0,
+   "filled_qty": 0.0,
+   "filled_avg_price": null,
+   "status": "held"
+  },
   {
    "id": "fa9023a9-253b-40aa-8839-e1f218e30c3f",
    "submitted_at": "2026-12-10T15:09:17.362782+00:00",
