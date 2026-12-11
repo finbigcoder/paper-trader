@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-11T15:08:28-05:00",
+ "updated_at": "2026-12-11T15:38:30-05:00",
  "broker": "Alpaca paper",
  "account": {
   "equity": 98001.19,
   "cash": 98001.19,
-  "buying_power": 377492.25,
+  "buying_power": 392004.76,
   "last_equity": 98001.19
  },
  "positions": {},
@@ -21,11 +21,11 @@
    "qty": 43.0,
    "filled_qty": 0.0,
    "filled_avg_price": null,
-   "status": "new"
+   "status": "canceled"
   },
   {
    "id": "66c2ec77-f0e9-4fce-a84d-f5669fd47ee5",
-   "submitted_at": "2026-12-11T16:38:50.162490+00:00",
+   "submitted_at": "2026-12-11T16:38:50.162491+00:00",
    "symbol": "AVGO",
    "limit_price": null,
    "stop_price": 330.0,
@@ -35,7 +35,7 @@
    "qty": 43.0,
    "filled_qty": 0.0,
    "filled_avg_price": null,
-   "status": "held"
+   "status": "canceled"
   },
   {
    "id": "47e2e027-410b-453e-9c7a-2894a1e2aaea",
