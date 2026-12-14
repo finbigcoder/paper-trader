@@ -1,13 +1,21 @@
 {
- "updated_at": "2026-12-14T09:38:17-05:00",
+ "updated_at": "2026-12-14T10:08:26-05:00",
  "broker": "Alpaca paper",
  "account": {
-  "equity": 98001.19,
-  "cash": 98001.19,
-  "buying_power": 363173.74,
+  "equity": 97838.7,
+  "cash": 83613.06,
+  "buying_power": 348463.51,
   "last_equity": 98001.19
  },
- "positions": {},
+ "positions": {
+  "TSLA": {
+   "qty": 39.0,
+   "avg_price": 368.92641,
+   "price": 364.76,
+   "market_value": 14225.64,
+   "unrealized_pl": -162.48999
+  }
+ },
  "orders": [
   {
    "id": "dd85b89b-51fd-4d9a-a919-607e53d3dd41",
@@ -39,7 +47,7 @@
   },
   {
    "id": "d1779da4-f6d3-4d56-8da3-98dfc8bf2da9",
-   "submitted_at": "2026-12-14T14:38:52.382809+00:00",
+   "submitted_at": "2026-12-14T14:38:52.382810+00:00",
    "symbol": "TSLA",
    "limit_price": 369.0,
    "stop_price": null,
@@ -47,13 +55,13 @@
    "side": "buy",
    "type": "limit",
    "qty": 39.0,
-   "filled_qty": 0.0,
-   "filled_avg_price": null,
-   "status": "new"
+   "filled_qty": 39.0,
+   "filled_avg_price": 368.92641,
+   "status": "filled"
   },
   {
    "id": "d1c5843d-dd1f-4ad2-97e8-d69cdca596b1",
-   "submitted_at": "2026-12-14T14:38:52.332301+00:00",
+   "submitted_at": "2026-12-14T14:40:53.315857+00:00",
    "symbol": "TSLA",
    "limit_price": null,
    "stop_price": 352.0,
@@ -63,7 +71,7 @@
    "qty": 39.0,
    "filled_qty": 0.0,
    "filled_avg_price": null,
-   "status": "held"
+   "status": "new"
   },
   {
    "id": "5c79ac3b-1ebc-4d7b-a472-dc20eded7bd3",
