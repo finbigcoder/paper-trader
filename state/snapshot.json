@@ -1,19 +1,26 @@
 {
- "updated_at": "2026-12-14T12:08:33-05:00",
+ "updated_at": "2026-12-14T12:38:35-05:00",
  "broker": "Alpaca paper",
  "account": {
-  "equity": 97805.16,
-  "cash": 83613.06,
-  "buying_power": 348396.43,
+  "equity": 97818.18,
+  "cash": 69175.29,
+  "buying_power": 345578.46,
   "last_equity": 98001.19
  },
  "positions": {
+  "MRVL": {
+   "qty": 95.0,
+   "avg_price": 151.976526,
+   "price": 152.52,
+   "market_value": 14489.4,
+   "unrealized_pl": 51.63003
+  },
   "TSLA": {
    "qty": 39.0,
    "avg_price": 368.92641,
-   "price": 363.9,
-   "market_value": 14192.1,
-   "unrealized_pl": -196.02999
+   "price": 362.91,
+   "market_value": 14153.49,
+   "unrealized_pl": -234.63999
   }
  },
  "orders": [
@@ -27,13 +34,13 @@
    "side": "buy",
    "type": "limit",
    "qty": 95.0,
-   "filled_qty": 0.0,
-   "filled_avg_price": null,
-   "status": "new"
+   "filled_qty": 95.0,
+   "filled_avg_price": 151.976526,
+   "status": "filled"
   },
   {
    "id": "7a21d751-827d-4b99-acd9-ddc2760466a2",
-   "submitted_at": "2026-12-14T14:38:52.500199+00:00",
+   "submitted_at": "2026-12-14T17:16:55.946303+00:00",
    "symbol": "MRVL",
    "limit_price": null,
    "stop_price": 146.5,
@@ -43,7 +50,7 @@
    "qty": 95.0,
    "filled_qty": 0.0,
    "filled_avg_price": null,
-   "status": "held"
+   "status": "new"
   },
   {
    "id": "d1779da4-f6d3-4d56-8da3-98dfc8bf2da9",
