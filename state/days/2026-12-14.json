@@ -4265,7 +4265,155 @@
     "last_equity": 98001.19
    },
    "positions": 1
+  },
+  {
+   "at": "2026-12-14T10:38:35-05:00",
+   "time": "10:38",
+   "session": "regular",
+   "last": false,
+   "budget": {
+    "allowance_today": 1.2041,
+    "limit": 1.1113,
+    "ticks_left": 19,
+    "est_tick": 0.0052,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 13,
+    "shown": [
+     "ORKA",
+     "USAR",
+     "BMY",
+     "ORCL",
+     "NFLX",
+     "SNDK",
+     "HBAN",
+     "CRWV",
+     "ANT",
+     "NOK",
+     "SPCX",
+     "IREN",
+     "NVDA"
+    ],
+    "reviews": [
+     {
+      "symbol": "ORKA",
+      "verdict": "descartar",
+      "reason": "+21.9% en un día: perseguir un salto así no tiene nivel con stop lógico."
+     },
+     {
+      "symbol": "USAR",
+      "verdict": "descartar",
+      "reason": "-14.7% con vol. relativo 1.1x y precio de 5.45: caída sin nivel limpio y riesgo de salto alto."
+     },
+     {
+      "symbol": "BMY",
+      "verdict": "vigilar",
+      "reason": "Cayó de 60 a 53 y rebotó a ~55; en 10:30 sostiene pero sin recuperar 55.5-56 ni cierre 30m arriba. Rebote solo con nivel y stop en regular."
+     },
+     {
+      "symbol": "ORCL",
+      "verdict": "vigilar",
+      "reason": "Gap +5.7% con volumen alto a 102.7, pero sigue -19.9% vs SMA50 y -9% vs SMA20; sin setup con nivel ni tendencia a favor."
+     },
+     {
+      "symbol": "NFLX",
+      "verdict": "descartar",
+      "reason": "-4.1% con vol. relativo 0.6x: caída sin volumen ni nivel definido."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "Resumen 10:38: la cuenta tiene TSLA (39 @ 368.93) con stop 352 activo, y la orden de MRVL (95 @ 152) sigue sin llenarse con el precio en 155.96, a unos 0.2 ATR del límite.\nRevisé MRVL, BMY y ORCL en gráfico. BMY sostiene cerca de 55 sin recuperar 55.5-56, y ORCL abrió con gap de +5.7% pero sigue bajo sus medias, así que ninguno tiene setup con nivel. Evalué la pantalla: ORKA, USAR y NFLX descartadas; BMY y ORCL en vigilar. No envié órdenes nuevas.\nVigilo: si MRVL se llena, verificar que el stop 146.5 quede activo (si no, set_stop). También NVDA con cierre 30m >141 con volumen, un rebote de BMY solo con nivel y stop, y la conciliación pendiente de SPCX, CMCSA y AVAV (sin herramienta de historial, no confirmados).",
+   "steps": 3,
+   "error": null,
+   "tools": [
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "MRVL"
+     },
+     "result": "MRVL: cierre previo 148.86 | hoy 155.96 (+4.8%) | 1d +2.5% | 5d -2.0% | 21d -11.8% | 63d -32.0% | vs SMA20 +2.2% | vs SMA50 -22.2% | ATR 8.2% | volumen ayer 0.65x | momentum 12-1 +82.8% (#4)\nBarras de 30 min de hoy:\n04:00 O148.87 H150.00 L148.87 C149.69 V0\n04:30 O149.48 H149.61 L148.96 C148.96 V0\n05:00 O149.41 H149.41 L147.24 C147.29 V0\n05:30 O147.73 H148.28 L147.40 C147.84 V0\n06:00 O147.98 H153.53 L147.98 C151.76 V0\n06:30 O151.80 H152.30 L151.50 C151.83 V0\n07:00 O151.50 H151.84 L151.02 C151.62 V0\n07:30 O151.78 H151.93 L148.49 C151.87 V0\n08:00 O151.50 H151.50 L150.50 C151.09 V0\n08:30 O150.96 H"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "BMY"
+     },
+     "result": "BMY: cierre previo 59.9 | hoy 54.98 (-8.2%) | 1d -1.8% | 5d -7.7% | 21d -4.8% | 63d -5.6% | vs SMA20 -2.9% | vs SMA50 -2.2% | ATR 2.8% | volumen ayer 1.28x | momentum 12-1 +28.3% (#39)\nBarras de 30 min de hoy:\n05:00 O60.40 H60.40 L60.40 C60.40 V0\n05:30 O60.40 H60.40 L60.40 C60.40 V0\n06:30 O59.91 H60.10 L53.35 C54.00 V0\n07:00 O56.28 H56.46 L52.99 C54.60 V0\n07:30 O54.49 H55.24 L54.00 C55.24 V0\n08:00 O55.19 H55.85 L54.90 C55.58 V0\n08:30 O55.70 H55.81 L55.50 C55.67 V0\n09:00 O55.67 H55.81 L55.50 C55.66 V0\n09:30 O55.44 H55.58 L53.40 C54.71 V10411022\n10:00 O54.72 H55.85 L54.44 C55.09 V3947083\n10:30 O"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "ORCL"
+     },
+     "result": "ORCL: cierre previo 97.18 | hoy 102.7 (+5.7%) | 1d +0.4% | 5d -0.4% | 21d -24.3% | 63d -32.6% | vs SMA20 -9.0% | vs SMA50 -19.9% | ATR 6.8% | volumen ayer 0.98x | momentum 12-1 -41.7% (#115)\nBarras de 30 min de hoy:\n04:00 O99.65 H100.38 L99.49 C100.30 V0\n04:30 O100.11 H100.14 L99.67 C99.71 V0\n05:00 O99.66 H99.89 L98.61 C98.83 V0\n05:30 O98.82 H99.17 L98.75 C99.06 V0\n06:00 O99.19 H99.80 L99.08 C99.22 V0\n06:30 O99.34 H99.46 L99.10 C99.13 V0\n07:00 O99.23 H99.24 L98.86 C99.07 V0\n07:30 O99.06 H99.08 L98.68 C98.97 V0\n08:00 O98.93 H99.04 L98.35 C98.62 V0\n08:30 O98.62 H99.47 L98.57 C99.15 V0\n09:00 O99."
+    },
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "ORKA",
+        "verdict": "descartar",
+        "reason": "+21.9% en un día: perseguir un salto así no tiene nivel con stop lógico."
+       },
+       {
+        "symbol": "USAR",
+        "verdict": "descartar",
+        "reason": "-14.7% con vol. relativo 1.1x y precio de 5.45: caída sin nivel limpio y riesgo de salto alto."
+       },
+       {
+        "symbol": "BMY",
+        "verdict": "vigilar",
+        "reason": "Cayó de 60 a 53 y rebotó a ~55; en 10:30 sostiene pero sin recuperar 55.5-56 ni cierre 30m arriba. Rebote solo con nivel y stop en regular."
+       },
+       {
+        "symbol": "ORCL",
+        "verdict": "vigilar",
+        "reason": "Gap +5.7% con volumen alto a 102.7, pero sigue -19.9% vs SMA50 y -9% vs SMA20; sin setup con nivel ni tendencia a favor."
+       },
+       {
+        "symbol": "NFLX",
+        "verdict": "descartar",
+        "reason": "-4.1% con vol. relativo 0.6x: caída sin volumen ni nivel definido."
+       }
+      ]
+     },
+     "result": "Registrado: ORKA, USAR, BMY, ORCL, NFLX. Pantalla evaluada."
+    },
+    {
+     "name": "note",
+     "args": {
+      "text": "14-dic 10:38 regular. Cuenta: solo TSLA +39 @368.93, stop GTC 352 (d1c5843d) activo. Orden viva: BUY 95 MRVL lim 152 (dd85b89b), sin fill; último 155.96 (~0.2 ATR sobre el límite). Al llenarse: VERIFICAR stop 146.5 en cuenta; si no está, set_stop 146.5. MRVL 30m: rebote 157 -> 155.96, sin cierre bajo 151 aún. BMY 54.98: rebote desde 52.99, sin recuperar 55.5-56; solo entrada con nivel y stop. ORCL 102.7: gap con volumen, bajo SMA50; vigilar sin entrada. Pantalla evaluada: ORKA/USAR/NFLX descartar, BMY/ORCL vigilar. Pendiente: reconciliar SPCX/CMCSA/AVAV (sin herramienta de historial; no confirmados, sin posición visible hoy). NVDA: cierre 30m >141 con volumen (stop adjunto). Si SPY < -1.5% no largos sin nivel."
+     },
+     "result": "Anotado."
+    }
+   ],
+   "orders": [],
+   "notes": [
+    "14-dic 10:38 regular. Cuenta: solo TSLA +39 @368.93, stop GTC 352 (d1c5843d) activo. Orden viva: BUY 95 MRVL lim 152 (dd85b89b), sin fill; último 155.96 (~0.2 ATR sobre el límite). Al llenarse: VERIFICAR stop 146.5 en cuenta; si no está, set_stop 146.5. MRVL 30m: rebote 157 -> 155.96, sin cierre bajo 151 aún. BMY 54.98: rebote desde 52.99, sin recuperar 55.5-56; solo entrada con nivel y stop. ORCL 102.7: gap con volumen, bajo SMA50; vigilar sin entrada. Pantalla evaluada: ORKA/USAR/NFLX descartar, BMY/ORCL vigilar. Pendiente: reconciliar SPCX/CMCSA/AVAV (sin herramienta de historial; no confir"
+   ],
+   "research": [],
+   "cost": {
+    "usd": 0.005622,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.005622,
+      "calls": 3,
+      "tokens": 46674
+     }
+    }
+   },
+   "account": {
+    "equity": 97798.14,
+    "cash": 83613.06,
+    "buying_power": 348382.39,
+    "last_equity": 98001.19
+   },
+   "positions": 1
   }
  ],
- "spent_usd": 0.058548
+ "spent_usd": 0.06417
 }
