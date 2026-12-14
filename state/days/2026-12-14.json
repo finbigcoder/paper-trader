@@ -2061,7 +2061,269 @@
     "last_equity": 98001.19
    },
    "positions": 0
+  },
+  {
+   "at": "2026-12-14T04:38:18-05:00",
+   "time": "04:38",
+   "session": "pre",
+   "last": false,
+   "budget": {
+    "allowance_today": 1.2636,
+    "limit": 1.0565,
+    "ticks_left": 31,
+    "est_tick": 0.0069,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 19,
+    "shown": [
+     "ANT",
+     "CIFR",
+     "IREN",
+     "WULF",
+     "TEVA",
+     "NOK",
+     "SOFI",
+     "NU",
+     "NFLX",
+     "CRWV",
+     "F",
+     "NVDA",
+     "AAL",
+     "VALE",
+     "AVGO",
+     "SPCX",
+     "SHOP",
+     "SNDK"
+    ],
+    "reviews": [
+     {
+      "symbol": "ANT",
+      "verdict": "descartar",
+      "reason": "Cae -2.8% en pre-market sin nivel técnico claro ni setup con stop lógico."
+     },
+     {
+      "symbol": "CIFR",
+      "verdict": "vigilar",
+      "reason": "+2.7% con ATR alto y spread probable ancho en pre-market; sin nivel cercano definido, espero apertura."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "vigilar",
+      "reason": "+2.3% con liquidez suficiente; quiero ver si el movimiento se sostiene en regular antes de cualquier nivel."
+     },
+     {
+      "symbol": "WULF",
+      "verdict": "vigilar",
+      "reason": "+2.1%, volátil y de liquidez media; sin nivel técnico definido todavía."
+     },
+     {
+      "symbol": "TEVA",
+      "verdict": "descartar",
+      "reason": "+1.7% sin catalizador visible ni nivel claro; movimiento chico para esta pantalla."
+     },
+     {
+      "symbol": "NOK",
+      "verdict": "descartar",
+      "reason": "+1.6% de movimiento menor, sin setup ni nivel cercano."
+     },
+     {
+      "symbol": "SOFI",
+      "verdict": "descartar",
+      "reason": "+1.2% sin nivel; no hay setup en pre-market."
+     },
+     {
+      "symbol": "NU",
+      "verdict": "descartar",
+      "reason": "+1.2% sin nivel ni catalizador; descarto por movimiento chico."
+     },
+     {
+      "symbol": "NFLX",
+      "verdict": "vigilar",
+      "reason": "+0.9% en acción grande y líquida; vigilar si aparece ruptura con volumen en regular."
+     },
+     {
+      "symbol": "CRWV",
+      "verdict": "vigilar",
+      "reason": "+0.9% con volatilidad alta; vigilar nivel en apertura, sin orden en pre-market."
+     },
+     {
+      "symbol": "F",
+      "verdict": "descartar",
+      "reason": "+0.8% sin nivel ni setup."
+     },
+     {
+      "symbol": "NVDA",
+      "verdict": "vigilar",
+      "reason": "Nivel de trabajo 141: entrada solo con cierre 30m >141 con volumen, stop adjunto en regular."
+     },
+     {
+      "symbol": "AAL",
+      "verdict": "descartar",
+      "reason": "+0.7% sin setup claro; descarto."
+     },
+     {
+      "symbol": "VALE",
+      "verdict": "descartar",
+      "reason": "-0.7% sin nivel ni setup."
+     },
+     {
+      "symbol": "AVGO",
+      "verdict": "vigilar",
+      "reason": "+0.2%, sin nivel definido en pre-market; vigilar en apertura si hay ruptura confirmada."
+     },
+     {
+      "symbol": "SPCX",
+      "verdict": "vigilar",
+      "reason": "-0.2%, liquidez alta; vigilar en apertura, sin orden viva."
+     },
+     {
+      "symbol": "SHOP",
+      "verdict": "descartar",
+      "reason": "+0.1%, sin movimiento ni nivel relevante."
+     },
+     {
+      "symbol": "SNDK",
+      "verdict": "descartar",
+      "reason": "Plano (-0.0%), sin setup."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "Vi la cuenta limpia: sin posiciones ni órdenes, valor $98,001 y buying power $392,005. SPY +0.6% y la pantalla sin niveles cercanos.\nHice: evalué los 18 nombres de la pantalla. Vigilo CIFR, IREN, WULF, NFLX, CRWV, NVDA, AVGO y SPCX; descarto el resto por movimiento chico o sin nivel. No envié órdenes porque en pre-market no puedo adjuntar stop.\nVigilo en apertura: NVDA con cierre 30m >141 y volumen (entrada con stop), TSLA con cierre 30m >362 y volumen (stop 352), y rupturas confirmadas en regular de IREN, CIFR, WULF o CRWV. Si SPY cae más de 1.5%, no abro largos sin setup con nivel.",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "ANT",
+        "verdict": "descartar",
+        "reason": "Cae -2.8% en pre-market sin nivel técnico claro ni setup con stop lógico."
+       },
+       {
+        "symbol": "CIFR",
+        "verdict": "vigilar",
+        "reason": "+2.7% con ATR alto y spread probable ancho en pre-market; sin nivel cercano definido, espero apertura."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "vigilar",
+        "reason": "+2.3% con liquidez suficiente; quiero ver si el movimiento se sostiene en regular antes de cualquier nivel."
+       },
+       {
+        "symbol": "WULF",
+        "verdict": "vigilar",
+        "reason": "+2.1%, volátil y de liquidez media; sin nivel técnico definido todavía."
+       },
+       {
+        "symbol": "TEVA",
+        "verdict": "descartar",
+        "reason": "+1.7% sin catalizador visible ni nivel claro; movimiento chico para esta pantalla."
+       },
+       {
+        "symbol": "NOK",
+        "verdict": "descartar",
+        "reason": "+1.6% de movimiento menor, sin setup ni nivel cercano."
+       },
+       {
+        "symbol": "SOFI",
+        "verdict": "descartar",
+        "reason": "+1.2% sin nivel; no hay setup en pre-market."
+       },
+       {
+        "symbol": "NU",
+        "verdict": "descartar",
+        "reason": "+1.2% sin nivel ni catalizador; descarto por movimiento chico."
+       },
+       {
+        "symbol": "NFLX",
+        "verdict": "vigilar",
+        "reason": "+0.9% en acción grande y líquida; vigilar si aparece ruptura con volumen en regular."
+       },
+       {
+        "symbol": "CRWV",
+        "verdict": "vigilar",
+        "reason": "+0.9% con volatilidad alta; vigilar nivel en apertura, sin orden en pre-market."
+       },
+       {
+        "symbol": "F",
+        "verdict": "descartar",
+        "reason": "+0.8% sin nivel ni setup."
+       },
+       {
+        "symbol": "NVDA",
+        "verdict": "vigilar",
+        "reason": "Nivel de trabajo 141: entrada solo con cierre 30m >141 con volumen, stop adjunto en regular."
+       },
+       {
+        "symbol": "AAL",
+        "verdict": "descartar",
+        "reason": "+0.7% sin setup claro; descarto."
+       },
+       {
+        "symbol": "VALE",
+        "verdict": "descartar",
+        "reason": "-0.7% sin nivel ni setup."
+       },
+       {
+        "symbol": "AVGO",
+        "verdict": "vigilar",
+        "reason": "+0.2%, sin nivel definido en pre-market; vigilar en apertura si hay ruptura confirmada."
+       },
+       {
+        "symbol": "SPCX",
+        "verdict": "vigilar",
+        "reason": "-0.2%, liquidez alta; vigilar en apertura, sin orden viva."
+       },
+       {
+        "symbol": "SHOP",
+        "verdict": "descartar",
+        "reason": "+0.1%, sin movimiento ni nivel relevante."
+       },
+       {
+        "symbol": "SNDK",
+        "verdict": "descartar",
+        "reason": "Plano (-0.0%), sin setup."
+       }
+      ]
+     },
+     "result": "Registrado: ANT, CIFR, IREN, WULF, TEVA, NOK, SOFI, NU, NFLX, CRWV, F, NVDA, AAL, VALE, AVGO, SPCX, SHOP, SNDK. Pantalla evaluada."
+    },
+    {
+     "name": "note",
+     "args": {
+      "text": "14-dic 04:38 pre-market. Cuenta limpia: sin posiciones ni órdenes, valor 98,001, BP 392,005. Pantalla evaluada: vigilar CIFR, IREN, WULF, NFLX, CRWV, NVDA, AVGO, SPCX; descartar ANT, TEVA, NOK, SOFI, NU, F, AAL, VALE, SHOP, SNDK. Sin órdenes: en pre-market no puedo adjuntar stop. Plan apertura: 1) confirmar cuenta y SPY (si < -1.5%, no largos sin setup con nivel); 2) NVDA solo con cierre 30m >141 con volumen, entrada con stop adjunto; 3) TSLA solo con cierre 30m >362 con volumen, stop 352; 4) ruptura de IREN/CIFR/WULF/CRWV solo si confirma en regular con volumen. Riesgo 0.5-1% por operación."
+     },
+     "result": "Anotado."
+    }
+   ],
+   "orders": [],
+   "notes": [
+    "14-dic 04:38 pre-market. Cuenta limpia: sin posiciones ni órdenes, valor 98,001, BP 392,005. Pantalla evaluada: vigilar CIFR, IREN, WULF, NFLX, CRWV, NVDA, AVGO, SPCX; descartar ANT, TEVA, NOK, SOFI, NU, F, AAL, VALE, SHOP, SNDK. Sin órdenes: en pre-market no puedo adjuntar stop. Plan apertura: 1) confirmar cuenta y SPY (si < -1.5%, no largos sin setup con nivel); 2) NVDA solo con cierre 30m >141 con volumen, entrada con stop adjunto; 3) TSLA solo con cierre 30m >362 con volumen, stop 352; 4) ruptura de IREN/CIFR/WULF/CRWV solo si confirma en regular con volumen. Riesgo 0.5-1% por operación."
+   ],
+   "research": [],
+   "cost": {
+    "usd": 0.002923,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.002923,
+      "calls": 2,
+      "tokens": 20593
+     }
+    }
+   },
+   "account": {
+    "equity": 98001.19,
+    "cash": 98001.19,
+    "buying_power": 392004.76,
+    "last_equity": 98001.19
+   },
+   "positions": 0
   }
  ],
- "spent_usd": 0.002927
+ "spent_usd": 0.00585
 }
