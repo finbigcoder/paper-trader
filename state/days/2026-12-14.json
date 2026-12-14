@@ -3013,7 +3013,139 @@
     "last_equity": 98001.19
    },
    "positions": 0
+  },
+  {
+   "at": "2026-12-14T06:38:28-05:00",
+   "time": "06:38",
+   "session": "pre",
+   "last": false,
+   "budget": {
+    "allowance_today": 1.2486,
+    "limit": 1.1021,
+    "ticks_left": 27,
+    "est_tick": 0.0056,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 19,
+    "shown": [
+     "ANT",
+     "WULF",
+     "NOK",
+     "IREN",
+     "TEVA",
+     "VALE",
+     "SOFI",
+     "CIFR",
+     "F",
+     "NU",
+     "NFLX",
+     "SPCX",
+     "NVDA",
+     "AAL",
+     "CRWV",
+     "AVGO",
+     "SNDK",
+     "SHOP"
+    ],
+    "reviews": [
+     {
+      "symbol": "ANT",
+      "verdict": "descartar",
+      "reason": "-3.3% en pre-market sin nivel cercano ni volumen relativo confirmado; no hay setup con stop lógico."
+     },
+     {
+      "symbol": "WULF",
+      "verdict": "vigilar",
+      "reason": "+1.6% a 9.39; solo ruptura confirmada en regular con volumen. Sin orden en pre-market porque no puedo adjuntar stop."
+     },
+     {
+      "symbol": "NOK",
+      "verdict": "descartar",
+      "reason": "+1.6% a 7.59 sin estructura clara ni nivel cercano a 1 ATR."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "descartar",
+      "reason": "Cayó 12% ayer con tendencia bajista; no compro un rebote sin base."
+     },
+     {
+      "symbol": "TEVA",
+      "verdict": "descartar",
+      "reason": "+1.1% en pre-market sin nivel ni catalizador; movimiento chico."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "Resumen 06:38 (pre-market): cuenta limpia, sin posiciones ni órdenes, valor $98,001, SPY +0.4%.\nEvalué las 5 primeras de la pantalla: descarto ANT, NOK, IREN y TEVA por falta de nivel o tendencia; vigilo WULF para ruptura confirmada en regular. No envié órdenes porque en pre-market no puedo adjuntar stop.\nVigilo en regular: NVDA con cierre 30m >141 y volumen (con stop), TSLA con cierre 30m >362 y volumen (stop 352), y rupturas confirmadas de WULF, CRWV o CIFR. Si SPY cae más de 1.5%, no abro largos sin setup con nivel.",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "ANT",
+        "verdict": "descartar",
+        "reason": "-3.3% en pre-market sin nivel cercano ni volumen relativo confirmado; no hay setup con stop lógico."
+       },
+       {
+        "symbol": "WULF",
+        "verdict": "vigilar",
+        "reason": "+1.6% a 9.39; solo ruptura confirmada en regular con volumen. Sin orden en pre-market porque no puedo adjuntar stop."
+       },
+       {
+        "symbol": "NOK",
+        "verdict": "descartar",
+        "reason": "+1.6% a 7.59 sin estructura clara ni nivel cercano a 1 ATR."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "descartar",
+        "reason": "Cayó 12% ayer con tendencia bajista; no compro un rebote sin base."
+       },
+       {
+        "symbol": "TEVA",
+        "verdict": "descartar",
+        "reason": "+1.1% en pre-market sin nivel ni catalizador; movimiento chico."
+       }
+      ]
+     },
+     "result": "Registrado: ANT, WULF, NOK, IREN, TEVA. Pantalla evaluada."
+    },
+    {
+     "name": "note",
+     "args": {
+      "text": "14-dic 06:38 pre-market. Cuenta limpia: sin posiciones ni órdenes, valor 98,001, BP 392,005. Pantalla (primeras 5): descartar ANT, NOK, IREN, TEVA; vigilar WULF. Sin órdenes: en pre-market no puedo adjuntar stop y no hay nivel cercano. Plan regular sin cambios: 1) confirmar SPY (si < -1.5%, no largos sin setup con nivel); 2) NVDA solo con cierre 30m >141 con volumen, entrada con stop adjunto; 3) TSLA solo con cierre 30m >362 con volumen, stop 352; 4) rupturas confirmadas en regular de WULF/CRWV/CIFR con volumen. Riesgo 0.5-1% por operación. Próximo despertar: solo cambios de nivel, no repetir la evaluación completa."
+     },
+     "result": "Anotado."
+    }
+   ],
+   "orders": [],
+   "notes": [
+    "14-dic 06:38 pre-market. Cuenta limpia: sin posiciones ni órdenes, valor 98,001, BP 392,005. Pantalla (primeras 5): descartar ANT, NOK, IREN, TEVA; vigilar WULF. Sin órdenes: en pre-market no puedo adjuntar stop y no hay nivel cercano. Plan regular sin cambios: 1) confirmar SPY (si < -1.5%, no largos sin setup con nivel); 2) NVDA solo con cierre 30m >141 con volumen, entrada con stop adjunto; 3) TSLA solo con cierre 30m >362 con volumen, stop 352; 4) rupturas confirmadas en regular de WULF/CRWV/CIFR con volumen. Riesgo 0.5-1% por operación. Próximo despertar: solo cambios de nivel, no repetir "
+   ],
+   "research": [],
+   "cost": {
+    "usd": 0.003047,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.003047,
+      "calls": 2,
+      "tokens": 24307
+     }
+    }
+   },
+   "account": {
+    "equity": 98001.19,
+    "cash": 98001.19,
+    "buying_power": 392004.76,
+    "last_equity": 98001.19
+   },
+   "positions": 0
   }
  ],
- "spent_usd": 0.017017
+ "spent_usd": 0.020064
 }
