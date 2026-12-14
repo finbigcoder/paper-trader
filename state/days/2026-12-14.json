@@ -2847,7 +2847,173 @@
     "last_equity": 98001.19
    },
    "positions": 0
+  },
+  {
+   "at": "2026-12-14T06:08:24-05:00",
+   "time": "06:08",
+   "session": "pre",
+   "last": false,
+   "budget": {
+    "allowance_today": 1.2538,
+    "limit": 1.1009,
+    "ticks_left": 28,
+    "est_tick": 0.0057,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 19,
+    "shown": [
+     "ANT",
+     "IREN",
+     "NOK",
+     "WULF",
+     "TEVA",
+     "VALE",
+     "CIFR",
+     "SOFI",
+     "F",
+     "NFLX",
+     "CRWV",
+     "NVDA",
+     "SPCX",
+     "SHOP",
+     "SNDK",
+     "NU",
+     "AAL",
+     "AVGO"
+    ],
+    "reviews": [
+     {
+      "symbol": "ANT",
+      "verdict": "descartar",
+      "reason": "-3.2% en pre-market sin nivel cercano ni volumen relativo confirmado; movimiento sin estructura clara."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "descartar",
+      "reason": "-12.2% ayer, -42% en 21d, bajo SMA50 -47%, ATR 14.8%. Tendencia bajista sin base; no largo. Sin nivel de ruptura útil."
+     },
+     {
+      "symbol": "NOK",
+      "verdict": "descartar",
+      "reason": "+1.7% pre-market, movimiento chico sin nivel ni setup."
+     },
+     {
+      "symbol": "WULF",
+      "verdict": "vigilar",
+      "reason": "+1.4%, volumen de pre-market sin datos; solo ruptura confirmada en regular con volumen."
+     },
+     {
+      "symbol": "TEVA",
+      "verdict": "descartar",
+      "reason": "+1.1% pre-market, sin nivel cercano ni setup."
+     },
+     {
+      "symbol": "NVDA",
+      "verdict": "vigilar",
+      "reason": "127.99, ATR 8.8%, nivel 141 a ~10% (más de 1 ATR). Solo entrada si hay cierre 30m >141 con volumen en regular, con stop adjunto. Tendencia bajista (vs SMA50 -31%)."
+     },
+     {
+      "symbol": "CRWV",
+      "verdict": "vigilar",
+      "reason": "+0.5% pre-market; solo ruptura confirmada en regular con volumen."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "Vi la cuenta limpia: sin posiciones, sin órdenes, valor $98,001. Revisé NVDA e IREN y evalué la pantalla (ANT, IREN, NOK, TEVA en descartar; WULF, NVDA y CRWV en vigilar).\nNo envié órdenes: NVDA está a ~10% de su nivel de 141 (más de 1 ATR) e IREN cayó 12% ayer con tendencia bajista.\nVigilo en regular: NVDA con cierre 30m >141 y volumen (con stop), TSLA con cierre 30m >362 y volumen (stop 352), y rupturas confirmadas de WULF, CRWV o CIFR. Si SPY cae más de 1.5%, no abro largos sin setup con nivel.",
+   "steps": 3,
+   "error": null,
+   "tools": [
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "NVDA"
+     },
+     "result": "NVDA: cierre previo 127.53 | hoy 127.99 (+0.4%) | 1d +1.6% | 5d -8.1% | 21d -26.5% | 63d -39.5% | vs SMA20 -12.4% | vs SMA50 -30.9% | ATR 8.8% | volumen ayer 0.74x | momentum 12-1 -5.2% (#89)\nBarras de 30 min de hoy:\n04:00 O128.22 H128.82 L128.03 C128.50 V0\n04:30 O128.48 H128.55 L128.26 C128.49 V0\n05:00 O128.42 H128.63 L127.04 C127.05 V0\n05:30 O127.07 H127.65 L126.91 C127.50 V0\n06:00 O127.43 H128.12 L127.41 C127.99 V0"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "IREN"
+     },
+     "result": "IREN: cierre previo 12.06 | hoy 12.28 (+1.8%) | 1d -12.2% | 5d -16.7% | 21d -42.1% | 63d -72.1% | vs SMA20 -16.9% | vs SMA50 -46.9% | ATR 14.8% | volumen ayer 1.05x | momentum 12-1 — (#None)\nBarras de 30 min de hoy:\n04:00 O12.31 H12.41 L12.22 C12.36 V0\n04:30 O12.34 H12.38 L12.26 C12.31 V0\n05:00 O12.30 H12.34 L12.08 C12.08 V0\n05:30 O12.11 H12.15 L12.10 C12.14 V0\n06:00 O12.15 H12.28 L12.14 C12.28 V0"
+    },
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "ANT",
+        "verdict": "descartar",
+        "reason": "-3.2% en pre-market sin nivel cercano ni volumen relativo confirmado; movimiento sin estructura clara."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "descartar",
+        "reason": "-12.2% ayer, -42% en 21d, bajo SMA50 -47%, ATR 14.8%. Tendencia bajista sin base; no largo. Sin nivel de ruptura útil."
+       },
+       {
+        "symbol": "NOK",
+        "verdict": "descartar",
+        "reason": "+1.7% pre-market, movimiento chico sin nivel ni setup."
+       },
+       {
+        "symbol": "WULF",
+        "verdict": "vigilar",
+        "reason": "+1.4%, volumen de pre-market sin datos; solo ruptura confirmada en regular con volumen."
+       },
+       {
+        "symbol": "TEVA",
+        "verdict": "descartar",
+        "reason": "+1.1% pre-market, sin nivel cercano ni setup."
+       },
+       {
+        "symbol": "NVDA",
+        "verdict": "vigilar",
+        "reason": "127.99, ATR 8.8%, nivel 141 a ~10% (más de 1 ATR). Solo entrada si hay cierre 30m >141 con volumen en regular, con stop adjunto. Tendencia bajista (vs SMA50 -31%)."
+       },
+       {
+        "symbol": "CRWV",
+        "verdict": "vigilar",
+        "reason": "+0.5% pre-market; solo ruptura confirmada en regular con volumen."
+       }
+      ]
+     },
+     "result": "Registrado: ANT, IREN, NOK, WULF, TEVA, NVDA, CRWV. Pantalla evaluada."
+    },
+    {
+     "name": "note",
+     "args": {
+      "text": "14-dic 06:08 pre-market. Cuenta limpia: sin posiciones ni órdenes, valor 98,001. Charts: NVDA 127.99 (ATR 8.8%, vs SMA50 -31%, nivel 141 fuera de 1 ATR, mantener solo condicionado a cierre 30m >141 con volumen en regular, stop adjunto). IREN 12.28 tras -12% ayer, tendencia bajista: descartada para largos. Pantalla (primeras 7): descartar ANT, IREN, NOK, TEVA; vigilar WULF, NVDA, CRWV. Sin órdenes: no hay nivel ejecutable cercano. Plan apertura: 1) confirmar SPY (si < -1.5%, no largos sin setup con nivel); 2) NVDA solo con cierre 30m >141 con volumen; 3) TSLA solo con cierre 30m >362 con volumen, stop 352; 4) rupturas confirmadas en regular de WULF/CRWV/CIFR con volumen."
+     },
+     "result": "Anotado."
+    }
+   ],
+   "orders": [],
+   "notes": [
+    "14-dic 06:08 pre-market. Cuenta limpia: sin posiciones ni órdenes, valor 98,001. Charts: NVDA 127.99 (ATR 8.8%, vs SMA50 -31%, nivel 141 fuera de 1 ATR, mantener solo condicionado a cierre 30m >141 con volumen en regular, stop adjunto). IREN 12.28 tras -12% ayer, tendencia bajista: descartada para largos. Pantalla (primeras 7): descartar ANT, IREN, NOK, TEVA; vigilar WULF, NVDA, CRWV. Sin órdenes: no hay nivel ejecutable cercano. Plan apertura: 1) confirmar SPY (si < -1.5%, no largos sin setup con nivel); 2) NVDA solo con cierre 30m >141 con volumen; 3) TSLA solo con cierre 30m >362 con volume"
+   ],
+   "research": [],
+   "cost": {
+    "usd": 0.004859,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.004859,
+      "calls": 3,
+      "tokens": 37734
+     }
+    }
+   },
+   "account": {
+    "equity": 98001.19,
+    "cash": 98001.19,
+    "buying_power": 392004.76,
+    "last_equity": 98001.19
+   },
+   "positions": 0
   }
  ],
- "spent_usd": 0.012158
+ "spent_usd": 0.017017
 }
