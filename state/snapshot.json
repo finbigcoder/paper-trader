@@ -1,29 +1,57 @@
 {
- "updated_at": "2026-12-15T09:08:18-05:00",
+ "updated_at": "2026-12-15T09:38:27-05:00",
  "broker": "Alpaca paper",
  "account": {
-  "equity": 97947.92,
+  "equity": 98261.76,
   "cash": 69175.28,
-  "buying_power": 345657.8,
+  "buying_power": 333879.23,
   "last_equity": 97328.96
  },
  "positions": {
   "MRVL": {
    "qty": 95.0,
    "avg_price": 151.976526,
-   "price": 150.15,
-   "market_value": 14264.25,
-   "unrealized_pl": -173.51997
+   "price": 152.0106,
+   "market_value": 14441.007,
+   "unrealized_pl": 3.23703
   },
   "TSLA": {
    "qty": 39.0,
    "avg_price": 368.92641,
-   "price": 372.01,
-   "market_value": 14508.39,
-   "unrealized_pl": 120.26001
+   "price": 375.805,
+   "market_value": 14656.395,
+   "unrealized_pl": 268.26501
   }
  },
  "orders": [
+  {
+   "id": "4e6e51dc-ef74-4c84-9c7c-8ebbd0f3f58e",
+   "submitted_at": "2026-12-15T14:38:56.252122+00:00",
+   "symbol": "ORCL",
+   "limit_price": 104.5,
+   "stop_price": null,
+   "extended_hours": false,
+   "side": "buy",
+   "type": "limit",
+   "qty": 120.0,
+   "filled_qty": 0.0,
+   "filled_avg_price": null,
+   "status": "new"
+  },
+  {
+   "id": "c0c82308-9c13-45fb-b1d0-a5fe102de899",
+   "submitted_at": "2026-12-15T14:38:56.245728+00:00",
+   "symbol": "ORCL",
+   "limit_price": null,
+   "stop_price": 100.5,
+   "extended_hours": false,
+   "side": "sell",
+   "type": "stop",
+   "qty": 120.0,
+   "filled_qty": 0.0,
+   "filled_avg_price": null,
+   "status": "held"
+  },
   {
    "id": "dd85b89b-51fd-4d9a-a919-607e53d3dd41",
    "submitted_at": "2026-12-14T14:38:52.536238+00:00",
