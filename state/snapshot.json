@@ -1,29 +1,57 @@
 {
- "updated_at": "2026-12-15T20:19:33+00:00",
+ "updated_at": "2026-12-15T15:38:33-05:00",
  "broker": "Alpaca paper",
  "account": {
-  "equity": 97832.4,
+  "equity": 97905.26,
   "cash": 69175.28,
-  "buying_power": 332945.64,
+  "buying_power": 339425.6,
   "last_equity": 97328.96
  },
  "positions": {
   "MRVL": {
    "qty": 95.0,
    "avg_price": 151.976526,
-   "price": 150.925,
-   "market_value": 14337.875,
-   "unrealized_pl": -99.89497
+   "price": 151.77,
+   "market_value": 14418.15,
+   "unrealized_pl": -19.61997
   },
   "TSLA": {
    "qty": 39.0,
    "avg_price": 368.92641,
-   "price": 367.135,
-   "market_value": 14318.265,
-   "unrealized_pl": -69.86499
+   "price": 366.9701,
+   "market_value": 14311.8339,
+   "unrealized_pl": -76.29609
   }
  },
  "orders": [
+  {
+   "id": "3b6c6734-e19a-49fd-8f9b-c98c082f525b",
+   "submitted_at": "2026-12-15T20:39:00.562194+00:00",
+   "symbol": "ORCL",
+   "limit_price": 104.5,
+   "stop_price": null,
+   "extended_hours": false,
+   "side": "buy",
+   "type": "limit",
+   "qty": 60.0,
+   "filled_qty": 0.0,
+   "filled_avg_price": null,
+   "status": "new"
+  },
+  {
+   "id": "a14bde7a-57d8-4733-b471-d849fc8c5e34",
+   "submitted_at": "2026-12-15T20:39:00.557184+00:00",
+   "symbol": "ORCL",
+   "limit_price": null,
+   "stop_price": 100.5,
+   "extended_hours": false,
+   "side": "sell",
+   "type": "stop",
+   "qty": 60.0,
+   "filled_qty": 0.0,
+   "filled_avg_price": null,
+   "status": "held"
+  },
   {
    "id": "fd1293bb-e8d5-4d7f-8edc-e94c4a9b4540",
    "submitted_at": "2026-12-15T19:08:47.113006+00:00",
@@ -36,11 +64,11 @@
    "qty": 120.0,
    "filled_qty": 0.0,
    "filled_avg_price": null,
-   "status": "new"
+   "status": "canceled"
   },
   {
    "id": "e7c5ac6f-489b-40ba-ae1e-acfd6bc3b80e",
-   "submitted_at": "2026-12-15T19:08:47.100928+00:00",
+   "submitted_at": "2026-12-15T19:08:47.100929+00:00",
    "symbol": "ORCL",
    "limit_price": null,
    "stop_price": 100.5,
@@ -50,7 +78,7 @@
    "qty": 120.0,
    "filled_qty": 0.0,
    "filled_avg_price": null,
-   "status": "held"
+   "status": "canceled"
   },
   {
    "id": "4e6e51dc-ef74-4c84-9c7c-8ebbd0f3f58e",
