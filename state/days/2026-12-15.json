@@ -2999,7 +2999,131 @@
     "last_equity": 97328.96
    },
    "positions": 2
+  },
+  {
+   "at": "2026-12-15T08:38:34-05:00",
+   "time": "08:38",
+   "session": "pre",
+   "last": false,
+   "budget": {
+    "allowance_today": 1.3207,
+    "limit": 1.2136,
+    "ticks_left": 23,
+    "est_tick": 0.0049,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 19,
+    "shown": [
+     "CDE",
+     "HL",
+     "CRWV",
+     "WULF",
+     "SNDK",
+     "IREN",
+     "AAL",
+     "HBAN",
+     "USAR",
+     "ANT",
+     "F",
+     "BAC",
+     "SOFI",
+     "AAPL",
+     "BMY",
+     "SPCX",
+     "T",
+     "NVDA",
+     "NFLX"
+    ],
+    "reviews": [
+     {
+      "symbol": "CDE",
+      "verdict": "vigilar",
+      "reason": "Sube +2.2% en pre sin volumen relativo confirmado (0.0x) y sin nivel cercano con stop lógico. Sin setup."
+     },
+     {
+      "symbol": "HL",
+      "verdict": "vigilar",
+      "reason": "+2.1% en pre sin volumen relativo confirmado y sin nivel claro. Sin setup."
+     },
+     {
+      "symbol": "CRWV",
+      "verdict": "vigilar",
+      "reason": "+1.7% en pre, liquidez alta pero volatilidad grande y sin estructura de nivel. Sin setup."
+     },
+     {
+      "symbol": "WULF",
+      "verdict": "descartar",
+      "reason": "Movimiento de +1.6% pequeño, volatilidad alta y sin nivel técnico definido."
+     },
+     {
+      "symbol": "SNDK",
+      "verdict": "descartar",
+      "reason": "+1.5% sin estructura clara y muy volátil; no hay nivel con stop lógico."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "Despertar 08:38 (pre-market, 15-dic). La cuenta sigue como esperaba: MRVL (95 @151.98, último 150.0) y TSLA (39 @368.93, último 370.12), ambas con stop GTC activo en 146.5 y 352 y cantidades que coinciden con las órdenes. P&L de hoy +$535, SPY +0.6%.\nHice: registré veredictos sobre la pantalla (CDE, HL y CRWV en vigilar; WULF y SNDK en descartar). No envié órdenes: en pre-market no puedo adjuntar stop y ningún nivel es ejecutable.\nVigilo en la apertura: confirmar los stops de MRVL (146.5) y TSLA (352) antes de cualquier otra acción, sin añadir a ninguna. Después BMY (ruptura de 55.9 con volumen, stop 54.4), ORCL (cierre 30m sobre 101) y NVDA (cierre 30m sobre 141).",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "CDE",
+        "verdict": "vigilar",
+        "reason": "Sube +2.2% en pre sin volumen relativo confirmado (0.0x) y sin nivel cercano con stop lógico. Sin setup."
+       },
+       {
+        "symbol": "HL",
+        "verdict": "vigilar",
+        "reason": "+2.1% en pre sin volumen relativo confirmado y sin nivel claro. Sin setup."
+       },
+       {
+        "symbol": "CRWV",
+        "verdict": "vigilar",
+        "reason": "+1.7% en pre, liquidez alta pero volatilidad grande y sin estructura de nivel. Sin setup."
+       },
+       {
+        "symbol": "WULF",
+        "verdict": "descartar",
+        "reason": "Movimiento de +1.6% pequeño, volatilidad alta y sin nivel técnico definido."
+       },
+       {
+        "symbol": "SNDK",
+        "verdict": "descartar",
+        "reason": "+1.5% sin estructura clara y muy volátil; no hay nivel con stop lógico."
+       }
+      ]
+     },
+     "result": "Registrado: CDE, HL, CRWV, WULF, SNDK. Pantalla evaluada."
+    }
+   ],
+   "orders": [],
+   "notes": [],
+   "research": [],
+   "cost": {
+    "usd": 0.003301,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.003301,
+      "calls": 2,
+      "tokens": 27773
+     }
+    }
+   },
+   "account": {
+    "equity": 97860.56,
+    "cash": 69175.28,
+    "buying_power": 345468.09,
+    "last_equity": 97328.96
+   },
+   "positions": 2
   }
  ],
- "spent_usd": 0.029847
+ "spent_usd": 0.033148
 }
