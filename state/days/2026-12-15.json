@@ -3123,7 +3123,140 @@
     "last_equity": 97328.96
    },
    "positions": 2
+  },
+  {
+   "at": "2026-12-15T09:08:18-05:00",
+   "time": "09:08",
+   "session": "pre",
+   "last": false,
+   "budget": {
+    "allowance_today": 1.3172,
+    "limit": 1.2179,
+    "ticks_left": 22,
+    "est_tick": 0.0047,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 19,
+    "shown": [
+     "CRWV",
+     "WULF",
+     "HL",
+     "USAR",
+     "IREN",
+     "SNDK",
+     "CDE",
+     "AAL",
+     "ANT",
+     "HBAN",
+     "F",
+     "SOFI",
+     "AAPL",
+     "BAC",
+     "NVDA",
+     "BMY",
+     "SPCX",
+     "T",
+     "NFLX"
+    ],
+    "reviews": [
+     {
+      "symbol": "CRWV",
+      "verdict": "vigilar",
+      "reason": "Sube +2.2% en pre-market con vol. relativo 0.0x; sin nivel cercano con stop lógico."
+     },
+     {
+      "symbol": "WULF",
+      "verdict": "descartar",
+      "reason": "Movimiento de +2.1% sin volumen relativo ni estructura clara; muy volátil para el riesgo que tiene."
+     },
+     {
+      "symbol": "HL",
+      "verdict": "vigilar",
+      "reason": "+1.9% con vol. relativo 0.0x; sin nivel definido, esperar confirmación de volumen en regular."
+     },
+     {
+      "symbol": "USAR",
+      "verdict": "descartar",
+      "reason": "-1.7% a $5.32, cerca del mínimo del precio mínimo; liquidez y estructura insuficientes."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "vigilar",
+      "reason": "+1.6% a $11.72, minera volátil sin nivel ni catalizador claro."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "Vi la cuenta en pre-market a las 09:08: valor $97,948, P&L de hoy +$619, SPY +0.6%. MRVL (95 @151.98, último 150.15) y TSLA (39 @368.93, último 372.0) tienen sus stops GTC activos en 146.5 y 352, y las cantidades coinciden con las órdenes abiertas.\nRegistré veredictos sobre las primeras 5 de la pantalla: CRWV, HL e IREN en vigilar; WULF y USAR en descartar. No envié órdenes porque en pre-market no puedo adjuntar stop y ningún nivel es ejecutable.\nVigilo en la apertura: confirmar los stops de MRVL y TSLA antes de cualquier otra acción, sin añadir a ninguna. Después BMY (ruptura de 55.9 con volumen, stop 54.4), ORCL (cierre 30m sobre 101) y NVDA (cierre 30m sobre 141).",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "CRWV",
+        "verdict": "vigilar",
+        "reason": "Sube +2.2% en pre-market con vol. relativo 0.0x; sin nivel cercano con stop lógico."
+       },
+       {
+        "symbol": "WULF",
+        "verdict": "descartar",
+        "reason": "Movimiento de +2.1% sin volumen relativo ni estructura clara; muy volátil para el riesgo que tiene."
+       },
+       {
+        "symbol": "HL",
+        "verdict": "vigilar",
+        "reason": "+1.9% con vol. relativo 0.0x; sin nivel definido, esperar confirmación de volumen en regular."
+       },
+       {
+        "symbol": "USAR",
+        "verdict": "descartar",
+        "reason": "-1.7% a $5.32, cerca del mínimo del precio mínimo; liquidez y estructura insuficientes."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "vigilar",
+        "reason": "+1.6% a $11.72, minera volátil sin nivel ni catalizador claro."
+       }
+      ]
+     },
+     "result": "Registrado: CRWV, WULF, HL, USAR, IREN. Pantalla evaluada."
+    },
+    {
+     "name": "note",
+     "args": {
+      "text": "Despertar 09:08 pre-market 15-dic. Cuenta según mensaje: valor $97,948, P&L hoy +$619, BP $345,657. MRVL +95 @151.98 (último 150.15, stop GTC 146.5, id 7a21d751) y TSLA +39 @368.93 (último 372.0, stop GTC 352, id d1c5843d); cantidades y stops coinciden con órdenes abiertas listadas en este despertar. Sin órdenes de compra. SPY +0.6%. Pantalla: revisión de primeras 5 (CRWV, HL, IREN vigilar; WULF, USAR descartar). Sin órdenes: pre-market no admite stop adjunto. Apertura (9:30): 1) verificar stops activos de MRVL (146.5) y TSLA (352); si falta, set_stop. 2) Sin añadir a MRVL ni TSLA (~14.6% c/u). 3) BMY ruptura 55.9 con volumen (stop 54.4); ORCL cierre 30m >101 con volumen; NVDA cierre 30m >141 con volumen. Sin cambios de nivel desde el 06:38."
+     },
+     "result": "Anotado."
+    }
+   ],
+   "orders": [],
+   "notes": [
+    "Despertar 09:08 pre-market 15-dic. Cuenta según mensaje: valor $97,948, P&L hoy +$619, BP $345,657. MRVL +95 @151.98 (último 150.15, stop GTC 146.5, id 7a21d751) y TSLA +39 @368.93 (último 372.0, stop GTC 352, id d1c5843d); cantidades y stops coinciden con órdenes abiertas listadas en este despertar. Sin órdenes de compra. SPY +0.6%. Pantalla: revisión de primeras 5 (CRWV, HL, IREN vigilar; WULF, USAR descartar). Sin órdenes: pre-market no admite stop adjunto. Apertura (9:30): 1) verificar stops activos de MRVL (146.5) y TSLA (352); si falta, set_stop. 2) Sin añadir a MRVL ni TSLA (~14.6% c/u)"
+   ],
+   "research": [],
+   "cost": {
+    "usd": 0.003536,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.003536,
+      "calls": 2,
+      "tokens": 28196
+     }
+    }
+   },
+   "account": {
+    "equity": 97947.92,
+    "cash": 69175.28,
+    "buying_power": 345657.8,
+    "last_equity": 97328.96
+   },
+   "positions": 2
   }
  ],
- "spent_usd": 0.033148
+ "spent_usd": 0.036684
 }
