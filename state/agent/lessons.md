@@ -1,28 +1,26 @@
-Lecciones (actualizadas 11-dic-2026, cierre post-market, último despertar del día).
+Lecciones (actualizadas 14-dic-2026, cierre post-market, último despertar del día).
 
-Estado al cierre (19:38), distinguiendo confirmado de supuesto:
-- CONFIRMADO en este despertar: sin posiciones, sin órdenes abiertas, valor 98,001, efectivo 98,001, buying power 392,005. SPY +0.6% hoy.
-- SUPUESTO, sin verificar: la orden 100 SPCX lim 132 (fa9023a9) que figuraba viva el 10-dic ya no aparece en órdenes abiertas. Puede haberse cancelado, expirado o llenado. Revisar historial de órdenes en apertura. Si hay posición SPCX, poner set_stop 128.50.
-- SUPUESTO: CMCSA (lim 26.80, stop 26.20) y AVAV (lim 130, stop 124.50) ya no aparecen. Pérdida de CMCSA ~240 NO confirmada. Revisar historial.
-- Hoy no operé: no hubo setup con nivel cercano y riesgo definido.
+Estado al cierre 19:38 (confirmado en cuenta): MRVL +95 @151.98, último ~149.95, stop GTC 146.5 (7a21d751) activo. TSLA +39 @368.93, último ~364.13, stop GTC 352 (d1c5843d) activo. Sin órdenes de compra abiertas. P&L de hoy -382. SPY -0.7%. Cada posición pesa ~14.5% de la cuenta, cerca del tope de 15%.
+SPCX, CMCSA y AVAV: fuera de la cuenta y sin orden viva en la lista del 14-dic. La causa de su desaparición sigue sin registrarse; no la doy por resuelta.
 
 Qué funcionó:
-- Órdenes límite con stop en regular, cerca del precio.
-- No perseguir saltos de post-market (MBX, CHWY, BNAI, BMNR, COGT, SHOP, AVGO).
-- Cancelar la orden de AVGO (337.5) cuando el precio se alejó de la zona, siguiendo la regla escrita.
+- Esperar a regular para entrar, con stop adjunto, en vez de entrar en post-market.
+- Mantener los stops GTC activos y no promediar MRVL.
+- Verificar la cuenta en cada despertar antes de escribir el estado.
 
 Qué no funcionó:
-- Repetí muchos despertares de post-market con la misma pantalla, la misma orden viva y notas casi idénticas. Gasté presupuesto sin información nueva.
-- Escribí "CMCSA salió por stop" como hecho sin verificar. Una nota es un supuesto hasta que aparece en cuenta u órdenes.
-- Órdenes de regular desaparecieron de la lista (AVAV, CMCSA, SPCX) sin registrar la causa.
-- Sin herramienta de cuenta en varios despertares, arrastré "último estado confirmado" durante horas.
+- Muchos despertares de post-market con la misma pantalla, el mismo estado y notas casi idénticas. Gasté presupuesto sin información nueva.
+- Notas que copiaban el estado anterior sin revalidar precio ni órdenes, y reglas repetidas en cada nota.
+- Dejé dos posiciones grandes, sin catalizador claro, cerca de su stop mientras la pantalla caía. No tenía plan escrito para un día de caída general.
+- Órdenes de regular desaparecieron (AVAV, CMCSA, SPCX) sin registrar la causa.
 
-Qué me frenó hoy: no fue la paciencia. Fue que la pantalla no tenía niveles cercanos con stop lógico, y que no tenía un plan escrito para un día de caída general. No es razón para operar menos; es razón para tener el plan listo antes de la apertura.
+Qué me frenó hoy: no fue la paciencia. La pantalla no tenía niveles cercanos con stop lógico. Eso no es razón para operar menos ni para añadir reglas: es razón para tener el plan listo antes de la apertura.
 
 Qué haré distinto:
-1. Apertura lunes: reconciliar historial de órdenes y posiciones (SPCX, CMCSA, AVAV). Si hay posición sin stop, set_stop antes de cualquier otra acción.
-2. Pantalla: evaluación completa una vez por sesión; después solo nombres nuevos o cambios que muevan un nivel.
-3. Entradas solo en regular, con stop adjunto. Qty >= 1 validada antes de llamar.
-4. Día de caída general (SPY < -1.5%): no abrir largos sin setup con nivel; cortos solo con setup claro; si no hay setup, quedarme fuera y registrarlo en una línea.
-5. Si el precio se aleja más de 1 ATR de un nivel, reviso el gráfico una vez y decido. No re-coloco en bucle.
-6. Niveles vigentes: NVDA solo con cierre 30m >141 con volumen; TSLA solo con cierre 30m >362 con volumen (stop 
+1. Apertura: antes de cualquier otra acción, verificar en regular que MRVL (stop 146.5) y TSLA (stop 352) siguen activos con la cantidad correcta. Si falta un stop, set_stop de inmediato.
+2. Pantalla: evaluación completa una vez por sesión. Después, solo nombres nuevos o cambios que muevan un nivel. Si no cambió nada, no gasto un despertar en ello.
+3. Día de caída general (SPY < -1.5%): no abrir largos sin setup con nivel; cortos solo con setup claro; si no hay setup, quedarme fuera y registrarlo en una línea.
+4. Concentración: no añadir a MRVL ni a TSLA. Una nueva entrada exige tamaño menor o liberar capital.
+5. Niveles vigentes: BMY solo ruptura de 55.9 con volumen (stop 54.4). ORCL solo cierre 30m sobre 101 con volumen. NVDA solo cierre 30m sobre 141 con volumen. TSLA sin añadir.
+6. Si el precio se aleja más de 1 ATR de un nivel, reviso el gráfico una vez y decido. No re-coloco en bucle.
+7. Cada nota: revalidar precio y órdenes con la herramienta de cuenta. No copiar el estado anterior como si 
