@@ -6680,7 +6680,161 @@
     "last_equity": 98001.19
    },
    "positions": 2
+  },
+  {
+   "at": "2026-12-14T19:08:40-05:00",
+   "time": "19:08",
+   "session": "post",
+   "last": false,
+   "budget": {
+    "allowance_today": 1.1181,
+    "limit": 1.1119,
+    "ticks_left": 2,
+    "est_tick": 0.0063,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 20,
+    "shown": [
+     "USAR",
+     "BMY",
+     "ORCL",
+     "NVDA",
+     "NFLX",
+     "HL",
+     "WULF",
+     "HBAN",
+     "AAPL",
+     "IREN",
+     "ANT",
+     "BAC",
+     "CDE",
+     "SPCX",
+     "SOFI",
+     "CRWV",
+     "AAL",
+     "SNDK",
+     "F",
+     "T"
+    ],
+    "reviews": [
+     {
+      "symbol": "USAR",
+      "verdict": "descartar",
+      "reason": "Cae -14.7% con volumen 2.8x en $5.44; caída de penny stock sin nivel técnico definido ni stop lógico. Sin setup."
+     },
+     {
+      "symbol": "BMY",
+      "verdict": "vigilar",
+      "reason": "Cae -8% por fracaso de Fase 3 de milvexian, noticia estructural. Solo ruptura de 55.9 con volumen y stop 54.4, con reservas."
+     },
+     {
+      "symbol": "ORCL",
+      "verdict": "vigilar",
+      "reason": "En 99.51 (+2.4%), volumen 4.7x. Solo entrada si recupera 101 con cierre 30m y volumen; sigue bajo SMA50 con -20%."
+     },
+     {
+      "symbol": "NVDA",
+      "verdict": "vigilar",
+      "reason": "En 123.84 (-2.9%), nivel 141 a ~14% de distancia, fuera de 1 ATR. Solo cierre 30m sobre 141 con volumen."
+     },
+     {
+      "symbol": "NFLX",
+      "verdict": "descartar",
+      "reason": "Cae -4.2% con volumen 2.2x sin nivel de entrada cercano ni setup claro en el día de caída de SPY."
+     },
+     {
+      "symbol": "HL",
+      "verdict": "descartar",
+      "reason": "Cae -3.4% en $11.73 sin nivel técnico cercano; ya descartada en despertares previos."
+     },
+     {
+      "symbol": "ANT",
+      "verdict": "vigilar",
+      "reason": "+2.9% en $125 con volumen 1.2x, líquido. Sin nivel definido; revisar gráfico en regular si gana fuerza relativa."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "Resumen 19:08 (post-market):\n- **Vi:** MRVL (95 @ 151.98, último 149.17) y TSLA (39 @ 368.93, último 363.01), ambas con stop GTC activo en 146.5 y 352. Sin órdenes de compra abiertas. SPY -0.7%.\n- **Hice:** evalué la pantalla (USAR, NFLX, HL descartadas; BMY, ORCL, NVDA y ANT en vigilar). No envié órdenes: en post-market no puedo adjuntar stop y ningún nivel es ejecutable.\n- **Vigilo para la apertura:** que los stops de MRVL y TSLA sigan activos (sin promediar ninguna), BMY con ruptura de 55.9 y volumen (stop 54.4), ORCL con cierre 30m sobre 101 y NVDA con cierre 30m sobre 141. El stop de MRVL queda a ~1.8% del precio, así que lo reviso en regular.",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "USAR",
+        "verdict": "descartar",
+        "reason": "Cae -14.7% con volumen 2.8x en $5.44; caída de penny stock sin nivel técnico definido ni stop lógico. Sin setup."
+       },
+       {
+        "symbol": "BMY",
+        "verdict": "vigilar",
+        "reason": "Cae -8% por fracaso de Fase 3 de milvexian, noticia estructural. Solo ruptura de 55.9 con volumen y stop 54.4, con reservas."
+       },
+       {
+        "symbol": "ORCL",
+        "verdict": "vigilar",
+        "reason": "En 99.51 (+2.4%), volumen 4.7x. Solo entrada si recupera 101 con cierre 30m y volumen; sigue bajo SMA50 con -20%."
+       },
+       {
+        "symbol": "NVDA",
+        "verdict": "vigilar",
+        "reason": "En 123.84 (-2.9%), nivel 141 a ~14% de distancia, fuera de 1 ATR. Solo cierre 30m sobre 141 con volumen."
+       },
+       {
+        "symbol": "NFLX",
+        "verdict": "descartar",
+        "reason": "Cae -4.2% con volumen 2.2x sin nivel de entrada cercano ni setup claro en el día de caída de SPY."
+       },
+       {
+        "symbol": "HL",
+        "verdict": "descartar",
+        "reason": "Cae -3.4% en $11.73 sin nivel técnico cercano; ya descartada en despertares previos."
+       },
+       {
+        "symbol": "ANT",
+        "verdict": "vigilar",
+        "reason": "+2.9% en $125 con volumen 1.2x, líquido. Sin nivel definido; revisar gráfico en regular si gana fuerza relativa."
+       }
+      ]
+     },
+     "result": "Registrado: USAR, BMY, ORCL, NVDA, NFLX, HL, ANT. Pantalla evaluada."
+    },
+    {
+     "name": "note",
+     "args": {
+      "text": "14-dic 19:08 post-market. Cuenta: MRVL +95 @151.98 (último 149.17), stop GTC 146.5 (7a21d751) activo; TSLA +39 @368.93 (último 363.01), stop GTC 352 (d1c5843d) activo. Sin órdenes de compra abiertas. SPY -0.7%. Sin órdenes nuevas (post-market no admite stop adjunto y no hay nivel ejecutable). Pantalla: USAR y NFLX/HL descartar; BMY (55.9 con volumen, stop 54.4), ORCL (101 con cierre 30m y volumen), NVDA (141 con cierre 30m), ANT vigilar. Plan apertura: confirmar stops de MRVL (146.5, sin promediar; si cierra bajo sale por stop) y TSLA (352, sin añadir). Revisar MRVL en regular: stop está a ~1.8% del precio, tolerancia ajustada. Calendario de resultados no respondió (timeout); no lo uso para decidir hoy."
+     },
+     "result": "Anotado."
+    }
+   ],
+   "orders": [],
+   "notes": [
+    "14-dic 19:08 post-market. Cuenta: MRVL +95 @151.98 (último 149.17), stop GTC 146.5 (7a21d751) activo; TSLA +39 @368.93 (último 363.01), stop GTC 352 (d1c5843d) activo. Sin órdenes de compra abiertas. SPY -0.7%. Sin órdenes nuevas (post-market no admite stop adjunto y no hay nivel ejecutable). Pantalla: USAR y NFLX/HL descartar; BMY (55.9 con volumen, stop 54.4), ORCL (101 con cierre 30m y volumen), NVDA (141 con cierre 30m), ANT vigilar. Plan apertura: confirmar stops de MRVL (146.5, sin promediar; si cierra bajo sale por stop) y TSLA (352, sin añadir). Revisar MRVL en regular: stop está a ~1."
+   ],
+   "research": [],
+   "cost": {
+    "usd": 0.003788,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.003788,
+      "calls": 2,
+      "tokens": 29579
+     }
+    }
+   },
+   "account": {
+    "equity": 97503.83,
+    "cash": 69175.29,
+    "buying_power": 344695.16,
+    "last_equity": 98001.19
+   },
+   "positions": 2
   }
  ],
- "spent_usd": 0.138754
+ "spent_usd": 0.142542
 }
