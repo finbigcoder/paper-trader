@@ -1,53 +1,53 @@
 {
- "updated_at": "2026-12-16T11:38:26-05:00",
+ "updated_at": "2026-12-16T12:08:31-05:00",
  "broker": "Alpaca paper",
  "account": {
-  "equity": 97412.59,
+  "equity": 97812.04,
   "cash": 52455.68,
-  "buying_power": 316697.61,
+  "buying_power": 317755.06,
   "last_equity": 97626.5
  },
  "positions": {
   "MRVL": {
    "qty": 95.0,
    "avg_price": 151.976526,
-   "price": 153.07,
-   "market_value": 14541.65,
-   "unrealized_pl": 103.88003
+   "price": 155.03,
+   "market_value": 14727.85,
+   "unrealized_pl": 290.08003
   },
   "NET": {
    "qty": 20.0,
    "avg_price": 347.0,
-   "price": 341.65,
-   "market_value": 6833.0,
-   "unrealized_pl": -107.0
+   "price": 345.0,
+   "market_value": 6900.0,
+   "unrealized_pl": -40.0
   },
   "ORCL": {
    "qty": 40.0,
    "avg_price": 112.49,
-   "price": 107.1858,
-   "market_value": 4287.432,
-   "unrealized_pl": -212.168
+   "price": 108.42,
+   "market_value": 4336.8,
+   "unrealized_pl": -162.8
   },
   "TSLA": {
    "qty": 39.0,
    "avg_price": 368.92641,
-   "price": 361.04,
-   "market_value": 14080.56,
-   "unrealized_pl": -307.56999
+   "price": 363.0483,
+   "market_value": 14158.8837,
+   "unrealized_pl": -229.24629
   },
   "XENE": {
    "qty": 100.0,
    "avg_price": 52.8,
-   "price": 52.215,
-   "market_value": 5221.5,
-   "unrealized_pl": -58.5
+   "price": 52.349,
+   "market_value": 5234.9,
+   "unrealized_pl": -45.1
   }
  },
  "orders": [
   {
-   "id": "30b5c51c-9974-417e-b2e2-165834657ab4",
-   "submitted_at": "2026-12-16T16:38:59.958361+00:00",
+   "id": "d00c63b7-ce57-4dfb-98e7-4f3a8b7f3525",
+   "submitted_at": "2026-12-16T17:09:05.283857+00:00",
    "symbol": "ALKS",
    "limit_price": 64.5,
    "stop_price": null,
@@ -58,6 +58,34 @@
    "filled_qty": 0.0,
    "filled_avg_price": null,
    "status": "new"
+  },
+  {
+   "id": "16df5bb7-fd41-4c12-8f9b-0856d93a343e",
+   "submitted_at": "2026-12-16T17:09:05.278990+00:00",
+   "symbol": "ALKS",
+   "limit_price": null,
+   "stop_price": 62.0,
+   "extended_hours": false,
+   "side": "sell",
+   "type": "stop",
+   "qty": 120.0,
+   "filled_qty": 0.0,
+   "filled_avg_price": null,
+   "status": "held"
+  },
+  {
+   "id": "30b5c51c-9974-417e-b2e2-165834657ab4",
+   "submitted_at": "2026-12-16T16:38:59.958362+00:00",
+   "symbol": "ALKS",
+   "limit_price": 64.5,
+   "stop_price": null,
+   "extended_hours": false,
+   "side": "buy",
+   "type": "limit",
+   "qty": 120.0,
+   "filled_qty": 0.0,
+   "filled_avg_price": null,
+   "status": "canceled"
   },
   {
    "id": "c71634ac-4a23-4397-8130-9befa8a84867",
@@ -71,7 +99,7 @@
    "qty": 120.0,
    "filled_qty": 0.0,
    "filled_avg_price": null,
-   "status": "held"
+   "status": "canceled"
   },
   {
    "id": "2506c034-5e91-4a2b-bea7-cf0280bdb83d",
