@@ -1,29 +1,64 @@
 {
- "updated_at": "2026-12-16T09:38:24-05:00",
+ "updated_at": "2026-12-16T10:08:24-05:00",
  "broker": "Alpaca paper",
  "account": {
-  "equity": 98415.44,
-  "cash": 69175.28,
-  "buying_power": 342652.94,
+  "equity": 98248.41,
+  "cash": 64675.68,
+  "buying_power": 334385.36,
   "last_equity": 97626.5
  },
  "positions": {
   "MRVL": {
    "qty": 95.0,
    "avg_price": 151.976526,
-   "price": 157.4,
-   "market_value": 14953.0,
-   "unrealized_pl": 515.23003
+   "price": 156.3,
+   "market_value": 14848.5,
+   "unrealized_pl": 410.73003
+  },
+  "ORCL": {
+   "qty": 40.0,
+   "avg_price": 112.49,
+   "price": 112.45,
+   "market_value": 4498.0,
+   "unrealized_pl": -1.6
   },
   "TSLA": {
    "qty": 39.0,
    "avg_price": 368.92641,
-   "price": 366.045,
-   "market_value": 14275.755,
-   "unrealized_pl": -112.37499
+   "price": 364.775,
+   "market_value": 14226.225,
+   "unrealized_pl": -161.90499
   }
  },
  "orders": [
+  {
+   "id": "2c464857-314e-4dc0-a7ac-96be2b706ace",
+   "submitted_at": "2026-12-16T15:09:04.093429+00:00",
+   "symbol": "NET",
+   "limit_price": 347.0,
+   "stop_price": null,
+   "extended_hours": false,
+   "side": "buy",
+   "type": "limit",
+   "qty": 20.0,
+   "filled_qty": 0.0,
+   "filled_avg_price": null,
+   "status": "new"
+  },
+  {
+   "id": "8ff8541c-573d-48bd-b09d-b773a9f011a9",
+   "submitted_at": "2026-12-16T15:09:04.075840+00:00",
+   "symbol": "NET",
+   "limit_price": null,
+   "stop_price": 338.0,
+   "extended_hours": false,
+   "side": "sell",
+   "type": "stop",
+   "qty": 20.0,
+   "filled_qty": 0.0,
+   "filled_avg_price": null,
+   "status": "held"
+  },
   {
    "id": "8ba3fa72-895c-45fc-a289-f26db42f52f0",
    "submitted_at": "2026-12-16T14:38:55.903556+00:00",
@@ -34,13 +69,13 @@
    "side": "buy",
    "type": "limit",
    "qty": 40.0,
-   "filled_qty": 0.0,
-   "filled_avg_price": null,
-   "status": "new"
+   "filled_qty": 40.0,
+   "filled_avg_price": 112.49,
+   "status": "filled"
   },
   {
    "id": "7e76d954-f5f6-4fe3-91ae-09b80a243a3c",
-   "submitted_at": "2026-12-16T14:38:55.891695+00:00",
+   "submitted_at": "2026-12-16T14:55:10.278421+00:00",
    "symbol": "ORCL",
    "limit_price": null,
    "stop_price": 104.0,
@@ -50,7 +85,7 @@
    "qty": 40.0,
    "filled_qty": 0.0,
    "filled_avg_price": null,
-   "status": "held"
+   "status": "new"
   },
   {
    "id": "3b6c6734-e19a-49fd-8f9b-c98c082f525b",
