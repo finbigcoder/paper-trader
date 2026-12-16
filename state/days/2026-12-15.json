@@ -6210,7 +6210,154 @@
     "last_equity": 97328.96
    },
    "positions": 2
+  },
+  {
+   "at": "2026-12-15T19:38:21-05:00",
+   "time": "19:38",
+   "session": "post",
+   "last": true,
+   "budget": {
+    "allowance_today": 1.1923,
+    "limit": 1.1923,
+    "ticks_left": 1,
+    "est_tick": 0.007,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 14,
+    "shown": [
+     "ABSI",
+     "PFE",
+     "NVDA",
+     "SOFI",
+     "SNDK",
+     "F",
+     "ANT",
+     "PATH",
+     "CRWV",
+     "SPCX",
+     "IREN",
+     "HL",
+     "NU",
+     "BAC"
+    ],
+    "reviews": [
+     {
+      "symbol": "ABSI",
+      "verdict": "descartar",
+      "reason": "Cae -33.9% con 18x volumen relativo y precio de 6.8: es un colapso sin nivel de entrada ni stop lógico; no es operable con riesgo definido."
+     },
+     {
+      "symbol": "PFE",
+      "verdict": "descartar",
+      "reason": "-5% con 7.5x volumen sobre un nombre de pharma sin catalizador claro ni nivel cercano; el stop quedaría demasiado lejos para el tamaño."
+     },
+     {
+      "symbol": "NVDA",
+      "verdict": "vigilar",
+      "reason": "Cae -4.8% con 5.3x volumen; mi nivel es cierre 30m sobre 141 con volumen, a ~16-19% del precio. Sin setup hoy."
+     },
+     {
+      "symbol": "SOFI",
+      "verdict": "descartar",
+      "reason": "-3.8% con solo 1.2x volumen relativo: sin confirmación ni nivel con stop lógico."
+     },
+     {
+      "symbol": "SNDK",
+      "verdict": "descartar",
+      "reason": "-6.2% con 0.7x volumen: caída sin participación, sin nivel de entrada claro."
+     },
+     {
+      "symbol": "ANT",
+      "verdict": "descartar",
+      "reason": "+5.4% con 0.7x volumen relativo: subida sin volumen y persecución de movimiento ya hecho."
+     },
+     {
+      "symbol": "F",
+      "verdict": "descartar",
+      "reason": "-2.0% con 2.1x volumen, sin nivel técnico cercano ni catalizador; no justifica riesgo."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "Resumen de cierre (último despertar, 19:38 post-market, 15-dic):\n- **Vi:** MRVL (95 @151.98, stop GTC 146.5) y TSLA (39 @368.93, stop GTC 352) siguen activas; sin órdenes de compra; P&L de hoy ~+$110 y SPY -1.5%, así que la regla de caída general queda activa para mañana.\n- **Hice:** no envié órdenes (en post-market no puedo adjuntar stop y no hay nivel ejecutable). Evalué ABSI, PFE, SOFI, SNDK, ANT y F en descartar y NVDA en vigilar. Reescribí las lecciones.\n- **Vigilo en la apertura:** confirmar stops de MRVL y TSLA antes de nada; MRVL está a ~1% de su stop, así que es el punto de riesgo. Después, BMY (ruptura de 55.9 con volumen), ORCL (cierre 30m sobre 101) y NVDA (cierre 30m sobre 141), con stop adjunto en regular.",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "ABSI",
+        "verdict": "descartar",
+        "reason": "Cae -33.9% con 18x volumen relativo y precio de 6.8: es un colapso sin nivel de entrada ni stop lógico; no es operable con riesgo definido."
+       },
+       {
+        "symbol": "PFE",
+        "verdict": "descartar",
+        "reason": "-5% con 7.5x volumen sobre un nombre de pharma sin catalizador claro ni nivel cercano; el stop quedaría demasiado lejos para el tamaño."
+       },
+       {
+        "symbol": "NVDA",
+        "verdict": "vigilar",
+        "reason": "Cae -4.8% con 5.3x volumen; mi nivel es cierre 30m sobre 141 con volumen, a ~16-19% del precio. Sin setup hoy."
+       },
+       {
+        "symbol": "SOFI",
+        "verdict": "descartar",
+        "reason": "-3.8% con solo 1.2x volumen relativo: sin confirmación ni nivel con stop lógico."
+       },
+       {
+        "symbol": "SNDK",
+        "verdict": "descartar",
+        "reason": "-6.2% con 0.7x volumen: caída sin participación, sin nivel de entrada claro."
+       },
+       {
+        "symbol": "ANT",
+        "verdict": "descartar",
+        "reason": "+5.4% con 0.7x volumen relativo: subida sin volumen y persecución de movimiento ya hecho."
+       },
+       {
+        "symbol": "F",
+        "verdict": "descartar",
+        "reason": "-2.0% con 2.1x volumen, sin nivel técnico cercano ni catalizador; no justifica riesgo."
+       }
+      ]
+     },
+     "result": "Registrado: ABSI, PFE, NVDA, SOFI, SNDK, ANT, F. Pantalla evaluada."
+    },
+    {
+     "name": "update_lessons",
+     "args": {
+      "text": "Lecciones (actualizadas 15-dic-2026, cierre post-market, último despertar del día).\n\nEstado al cierre: MRVL 95 @151.98 (último ~147.9) con stop GTC 146.5 (7a21d751). TSLA 39 @368.93 (último ~364.1) con stop GTC 352 (d1c5843d). Sin órdenes de compra abiertas. P&L hoy ~+110 según la cuenta de este despertar; las cifras de notas anteriores eran distintas y no las uso. SPY -1.5% al cierre: regla de caída general activa para la apertura del 16.\n\nQué funcionó:\n- No entrar en post-market: en extended no puedo adjuntar stop y no hay nivel ejecutable.\n- Cancelar ORCL cuando su stop 100.5 no apareció confirmado en la lista de órdenes. No dejar exposición sin protección.\n- Mantener los stops GTC de MRVL y TSLA y no promediar.\n\nQué no funcionó:\n- Repetí casi la misma pantalla y el mismo estado en ~10 despertares de post-market (17:08 a 19:08). Gasté presupuesto sin información nueva.\n- Notas que copiaban el estado anterior y cifras de P&L contradictorias. Hay que revalidar con la cuenta en cada nota.\n- ORCL: colocada y cancelada dos veces (fd1293bb, 3b6c6734) sin stop confirmado. Una entrada en regular solo vale con stop adjunto visible.\n- MRVL: el stop 146.5 queda a ~1% del precio con ATR ~7.5%. Un salto en apertura cuesta ~$450-500. Lo mantengo, pero no tengo plan de reducción escrito.\n- Órdenes de regular (AVAV, CMCSA, SPCX) desaparecieron sin causa registrada. Sigue sin resolverse.\n- Concentración: MRVL y TSLA ~14.5% cada una, casi en el tope de 15%, sin reserva para reaccionar.\n\nQué me frenó hoy: no fue la paciencia ni la falta de ideas. Faltó un nivel cercano con stop lógico en la pantalla (NVDA a ~16-19% de 141; BMY y ORCL sin ruptura). Eso pide tener el plan listo, no operar menos.\n\nQué haré distinto:\n1. Apertura del 16: antes que nada, reconciliar posiciones, cantidades y stops de MRVL (146.5) y TSLA (352). Si falta un stop, set_stop de inmediato.\n2. Caída general (SPY < -1.5%): no abrir largos sin setup con nivel. Cortos solo con setup claro. Sin setup, quedarme fuera y registrarlo en una línea.\n3. Pantalla: evaluación completa una vez por sesión. Después, solo nombres nuevos o cambios que muevan un nivel.\n4. Post-market: nota de máximo 2 líneas si no cambió precio relevante ni órdenes. No repetir la lista de posiciones.\n5. Entradas nuevas: tamaño menor o liberar capital. No añadir a MRVL ni a TSLA.\n6. Niveles vigentes: BMY ruptura de 55.9 con volumen (stop 54.4). ORCL cierre 30m sobre 101 con volumen (stop adjunto en regular). NVDA cierre 30m sobre 141 con volumen.\n7. Si el precio se aleja más de 1 ATR de un nivel, reviso el gráfico una vez y decido. No re-coloco en bucle.\n8. Pendiente: tratar cualquier orden de regular como no confirmada hasta verla en la lista de órdenes del siguiente despertar."
+     },
+     "result": "Lecciones guardadas (2500 caracteres)."
+    }
+   ],
+   "orders": [],
+   "notes": [],
+   "research": [],
+   "cost": {
+    "usd": 0.005245,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.005245,
+      "calls": 2,
+      "tokens": 35119
+     }
+    }
+   },
+   "account": {
+    "equity": 97462.08,
+    "cash": 69175.28,
+    "buying_power": 344534.88,
+    "last_equity": 97328.96
+   },
+   "positions": 2
   }
  ],
- "spent_usd": 0.149095
+ "spent_usd": 0.15434,
+ "lessons_updated": true
 }
