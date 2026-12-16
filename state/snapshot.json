@@ -1,26 +1,26 @@
 {
- "updated_at": "2026-12-16T01:17:36+00:00",
+ "updated_at": "2026-12-16T04:08:29-05:00",
  "broker": "Alpaca paper",
  "account": {
-  "equity": 97363.62,
+  "equity": 98295.39,
   "cash": 69175.28,
-  "buying_power": 344290.08,
-  "last_equity": 97328.96
+  "buying_power": 346614.18,
+  "last_equity": 97626.5
  },
  "positions": {
   "MRVL": {
    "qty": 95.0,
    "avg_price": 151.976526,
-   "price": 147.53,
-   "market_value": 14015.35,
-   "unrealized_pl": -422.41997
+   "price": 153.59,
+   "market_value": 14591.05,
+   "unrealized_pl": 153.28003
   },
   "TSLA": {
    "qty": 39.0,
    "avg_price": 368.92641,
-   "price": 363.41,
-   "market_value": 14172.99,
-   "unrealized_pl": -215.13999
+   "price": 372.54,
+   "market_value": 14529.06,
+   "unrealized_pl": 140.93001
   }
  },
  "orders": [
@@ -1275,6 +1275,10 @@
   {
    "date": "2026-12-15",
    "equity": 97328.96
+  },
+  {
+   "date": "2026-12-16",
+   "equity": 97626.5
   }
  ]
 }
