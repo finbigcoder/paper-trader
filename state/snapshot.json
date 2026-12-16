@@ -1,47 +1,40 @@
 {
- "updated_at": "2026-12-16T12:38:34-05:00",
+ "updated_at": "2026-12-16T13:08:24-05:00",
  "broker": "Alpaca paper",
  "account": {
-  "equity": 97595.12,
-  "cash": 52455.68,
-  "buying_power": 317195.59,
+  "equity": 97621.96,
+  "cash": 57625.08,
+  "buying_power": 323445.64,
   "last_equity": 97626.5
  },
  "positions": {
   "MRVL": {
    "qty": 95.0,
    "avg_price": 151.976526,
-   "price": 154.38,
-   "market_value": 14666.1,
-   "unrealized_pl": 228.33003
+   "price": 154.71,
+   "market_value": 14697.45,
+   "unrealized_pl": 259.68003
   },
   "NET": {
    "qty": 20.0,
    "avg_price": 347.0,
-   "price": 341.61,
-   "market_value": 6832.2,
-   "unrealized_pl": -107.8
+   "price": 343.0201,
+   "market_value": 6860.402,
+   "unrealized_pl": -79.598
   },
   "ORCL": {
    "qty": 40.0,
    "avg_price": 112.49,
-   "price": 108.08,
-   "market_value": 4323.2,
-   "unrealized_pl": -176.4
+   "price": 107.665,
+   "market_value": 4306.6,
+   "unrealized_pl": -193.0
   },
   "TSLA": {
    "qty": 39.0,
    "avg_price": 368.92641,
-   "price": 361.46,
-   "market_value": 14096.94,
-   "unrealized_pl": -291.18999
-  },
-  "XENE": {
-   "qty": 100.0,
-   "avg_price": 52.8,
-   "price": 52.21,
-   "market_value": 5221.0,
-   "unrealized_pl": -59.0
+   "price": 362.37,
+   "market_value": 14132.43,
+   "unrealized_pl": -255.69999
   }
  },
  "orders": [
@@ -125,9 +118,9 @@
    "side": "sell",
    "type": "stop",
    "qty": 100.0,
-   "filled_qty": 0.0,
-   "filled_avg_price": null,
-   "status": "new"
+   "filled_qty": 100.0,
+   "filled_avg_price": 51.694,
+   "status": "filled"
   },
   {
    "id": "2c464857-314e-4dc0-a7ac-96be2b706ace",
