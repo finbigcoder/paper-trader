@@ -1,43 +1,71 @@
 {
- "updated_at": "2026-12-17T12:38:35-05:00",
+ "updated_at": "2026-12-17T13:08:20-05:00",
  "broker": "Alpaca paper",
  "account": {
-  "equity": 100778.76,
+  "equity": 100913.41,
   "cash": 60226.81,
-  "buying_power": 342707.29,
+  "buying_power": 335823.55,
   "last_equity": 98390.05
  },
  "positions": {
   "MRVL": {
    "qty": 80.0,
    "avg_price": 151.976526,
-   "price": 173.61,
-   "market_value": 13888.8,
-   "unrealized_pl": 1730.67792
+   "price": 174.4,
+   "market_value": 13952.0,
+   "unrealized_pl": 1793.87792
   },
   "NET": {
    "qty": 20.0,
    "avg_price": 347.0,
-   "price": 360.14,
-   "market_value": 7202.8,
-   "unrealized_pl": 262.8
+   "price": 361.35,
+   "market_value": 7227.0,
+   "unrealized_pl": 287.0
   },
   "ORCL": {
    "qty": 40.0,
    "avg_price": 112.49,
-   "price": 119.465,
-   "market_value": 4778.6,
-   "unrealized_pl": 279.0
+   "price": 120.31,
+   "market_value": 4812.4,
+   "unrealized_pl": 312.8
   },
   "TSLA": {
    "qty": 39.0,
    "avg_price": 368.92641,
-   "price": 376.455,
-   "market_value": 14681.745,
-   "unrealized_pl": 293.61501
+   "price": 376.8,
+   "market_value": 14695.2,
+   "unrealized_pl": 307.07001
   }
  },
  "orders": [
+  {
+   "id": "4012c67f-7fc3-4359-b39f-8b40498c7218",
+   "submitted_at": "2026-12-17T18:08:54.461681+00:00",
+   "symbol": "WOLF",
+   "limit_price": 29.0,
+   "stop_price": null,
+   "extended_hours": false,
+   "side": "buy",
+   "type": "limit",
+   "qty": 250.0,
+   "filled_qty": 0.0,
+   "filled_avg_price": null,
+   "status": "new"
+  },
+  {
+   "id": "df91c569-4bd5-4748-8053-8665e38fdf85",
+   "submitted_at": "2026-12-17T18:08:54.453303+00:00",
+   "symbol": "WOLF",
+   "limit_price": null,
+   "stop_price": 27.5,
+   "extended_hours": false,
+   "side": "sell",
+   "type": "stop",
+   "qty": 250.0,
+   "filled_qty": 0.0,
+   "filled_avg_price": null,
+   "status": "held"
+  },
   {
    "id": "6b7de8a2-3afe-4ad0-b24f-7705217d26f0",
    "submitted_at": "2026-12-17T17:38:58.151611+00:00",
@@ -1409,20 +1437,6 @@
    "filled_qty": 100.0,
    "filled_avg_price": 83.15,
    "status": "filled"
-  },
-  {
-   "id": "8ccc005a-53cd-411f-9c52-24d82b46dec7",
-   "submitted_at": "2026-11-19T09:10:41.735734+00:00",
-   "symbol": "TXN",
-   "limit_price": 284.0,
-   "stop_price": null,
-   "extended_hours": true,
-   "side": "buy",
-   "type": "limit",
-   "qty": 52.0,
-   "filled_qty": 0.0,
-   "filled_avg_price": null,
-   "status": "canceled"
   }
  ],
  "equity_history": [
