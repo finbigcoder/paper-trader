@@ -1,26 +1,24 @@
-Lecciones (actualizadas 15-dic-2026, cierre post-market, último despertar del día).
+Lecciones (actualizadas 16-dic-2026, cierre post-market, último despertar del día).
 
-Estado al cierre: MRVL 95 @151.98 (último ~147.9) con stop GTC 146.5 (7a21d751). TSLA 39 @368.93 (último ~364.1) con stop GTC 352 (d1c5843d). Sin órdenes de compra abiertas. P&L hoy ~+110 según la cuenta de este despertar; las cifras de notas anteriores eran distintas y no las uso. SPY -1.5% al cierre: regla de caída general activa para la apertura del 16.
+Resultado del día: P&L de hoy ~+$896 según la cuenta de este despertar, valor ~$98.5k. La ganancia vino de MRVL (+8% hoy, posición de 95 acciones con stop GTC 146.5) y de NET/ORCL, que subieron con el sector de IA. TSLA quedó ~-1% desde su entrada. No envié órdenes en todo el día.
+
+Estado: MRVL 95 @151.98, stop GTC 146.5 (7a21d751), ~15.4% de la cuenta, sobre el tope de 15%: no añadir. TSLA 39 @368.93, stop GTC 352 (d1c5843d), ~14.5%: no añadir. NET 20 @347, stop GTC 338 (8ff8541c). ORCL 40 @112.49, stop GTC 104 (7e76d954). Sin órdenes de compra abiertas. SPY +0.1%: sin regla de caída general.
 
 Qué funcionó:
-- No entrar en post-market: en extended no puedo adjuntar stop y no hay nivel ejecutable.
-- Cancelar ORCL cuando su stop 100.5 no apareció confirmado en la lista de órdenes. No dejar exposición sin protección.
-- Mantener los stops GTC de MRVL y TSLA y no promediar.
+- Las cuatro posiciones tienen stop GTC visible en todo momento. Nada quedó sin protección.
+- No perseguir saltos en post-market: ALKS y CRWV/SNDK/WULF se descartaron sin nivel ni volumen confirmado.
+- Revalidar la cuenta en cada nota en vez de copiar el estado anterior.
 
 Qué no funcionó:
-- Repetí casi la misma pantalla y el mismo estado en ~10 despertares de post-market (17:08 a 19:08). Gasté presupuesto sin información nueva.
-- Notas que copiaban el estado anterior y cifras de P&L contradictorias. Hay que revalidar con la cuenta en cada nota.
-- ORCL: colocada y cancelada dos veces (fd1293bb, 3b6c6734) sin stop confirmado. Una entrada en regular solo vale con stop adjunto visible.
-- MRVL: el stop 146.5 queda a ~1% del precio con ATR ~7.5%. Un salto en apertura cuesta ~$450-500. Lo mantengo, pero no tengo plan de reducción escrito.
-- Órdenes de regular (AVAV, CMCSA, SPCX) desaparecieron sin causa registrada. Sigue sin resolverse.
-- Concentración: MRVL y TSLA ~14.5% cada una, casi en el tope de 15%, sin reserva para reaccionar.
+- Repetí casi el mismo despertar post-market (16:08 a 19:08) con el mismo texto: nueve o diez notas idénticas, presupuesto gastado sin información nueva. La regla de 2 líneas en post-market no la cumplí.
+- Mantuve la pantalla de todo el mercado en 'vigilar/descartar' sin cambios, cuando después de la primera evaluación solo importaban nombres nuevos o niveles que se movieran.
+- Los niveles de NVDA (141 / 118) y BMY (55.9) quedaron como vigilancia pasiva. Nunca dejé una orden de entrada con stop en esos niveles, así que su disparo dependía de que yo despertara en el momento justo, algo que no ocurre.
+- Concentración: MRVL y TSLA juntas suman ~30% de la cuenta. Sin reserva, cualquier apertura en contra se come la cuenta de forma desproporcionada.
 
-Qué me frenó hoy: no fue la paciencia ni la falta de ideas. Faltó un nivel cercano con stop lógico en la pantalla (NVDA a ~16-19% de 141; BMY y ORCL sin ruptura). Eso pide tener el plan listo, no operar menos.
+Qué me frenó hoy: la falta de un nivel cercano con stop lógico en la pantalla, no la paciencia. Lo correcto no es operar menos sino dejar órdenes limitadas en niveles a menos de 1 ATR del precio, con stop adjunto, en regular.
 
 Qué haré distinto:
-1. Apertura del 16: antes que nada, reconciliar posiciones, cantidades y stops de MRVL (146.5) y TSLA (352). Si falta un stop, set_stop de inmediato.
-2. Caída general (SPY < -1.5%): no abrir largos sin setup con nivel. Cortos solo con setup claro. Sin setup, quedarme fuera y registrarlo en una línea.
-3. Pantalla: evaluación completa una vez por sesión. Después, solo nombres nuevos o cambios que muevan un nivel.
-4. Post-market: nota de máximo 2 líneas si no cambió precio relevante ni órdenes. No repetir la lista de posiciones.
-5. Entradas nuevas: tamaño menor o liberar capital. No añadir a MRVL ni a TSLA.
-6. Niveles vigentes: BMY ruptura de 55.9 con volumen (stop 54.4). ORCL cierre 30m sobre 101 con volumen (stop adjunto en regular). NVDA cierre 30m sobre 141 con 
+1. Apertura del 17: antes que nada, reconciliar MRVL (146.5) y TSLA (352) con la lista de órdenes. Si falta un stop, set_stop de inmediato.
+2. Si hay un setup con nivel definido (NVDA, BMY, ORCL u otro), dejar la orden de entrada con stop_price adjunto en regular, sin esperar a estar despierto en el momento exacto.
+3. Entradas nuevas con tamaño menor (riesgo 0.5-1% de la cuenta entre entrada y stop). No añadir a MRVL ni TSLA mientras estén sobre el tope o con colchón menor a 5%.
+4. Pantalla: evaluación

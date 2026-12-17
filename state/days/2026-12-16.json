@@ -6970,7 +6970,141 @@
     "last_equity": 97626.5
    },
    "positions": 4
+  },
+  {
+   "at": "2026-12-16T19:38:38-05:00",
+   "time": "19:38",
+   "session": "post",
+   "last": true,
+   "budget": {
+    "allowance_today": 1.2746,
+    "limit": 1.2746,
+    "ticks_left": 1,
+    "est_tick": 0.0078,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 21,
+    "shown": [
+     "PFE",
+     "RKLB",
+     "CRWV",
+     "SNDK",
+     "WULF",
+     "ANT",
+     "SOFI",
+     "NVDA",
+     "MSTR",
+     "IREN",
+     "NOK",
+     "HBAN",
+     "SPCX",
+     "F",
+     "BAC",
+     "AAPL",
+     "PCG",
+     "RKT",
+     "AMZN",
+     "BMNR",
+     "NFLX"
+    ],
+    "reviews": [
+     {
+      "symbol": "PFE",
+      "verdict": "vigilar",
+      "reason": "Caída de -8.8% con volumen 3.3x; sin nivel definido. Solo corto en rebote fallido bajo 26.2 o mínimo nuevo con volumen."
+     },
+     {
+      "symbol": "RKLB",
+      "verdict": "vigilar",
+      "reason": "-5.9% con volumen 4.2x; sin nivel limpio ni stop lógico cercano. Esperar que se estabilice en regular."
+     },
+     {
+      "symbol": "CRWV",
+      "verdict": "descartar",
+      "reason": "+14.6% con volumen solo 1.1x; salto sin confirmación de volumen ni nivel."
+     },
+     {
+      "symbol": "SNDK",
+      "verdict": "descartar",
+      "reason": "+12.6% con volumen 1.0x; movimiento sin confirmación y sin nivel de entrada con stop lógico."
+     },
+     {
+      "symbol": "WULF",
+      "verdict": "descartar",
+      "reason": "+10.8% con volumen 1.1x y precio de 10; salto sin estructura clara."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "- **Vi:** cuenta en ~$98.5k con P&L de hoy +$896. MRVL, TSLA, NET y ORCL tienen stop GTC activo (146.5, 352, 338 y 104). MRVL (~15.4%) sigue sobre el tope de 15%.\n- **Hice:** no envié órdenes, porque fuera de horario no puedo adjuntar stop y no hay nivel ejecutable. Evalué la pantalla: PFE y RKLB en vigilar; CRWV, SNDK y WULF en descartar por saltos sin confirmación de volumen ni nivel. Reescribí las lecciones del día.\n- **Vigilo para la apertura:** confirmar stops de MRVL (146.5) y TSLA (352) antes de nada. Luego, si hay un nivel claro, dejar la orden de entrada con stop adjunto en regular: NVDA (corto bajo 118 o largo sobre 141), BMY (ruptura de 55.9 con volumen) y ORCL (salir si cierra en 30m bajo 104).",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "PFE",
+        "verdict": "vigilar",
+        "reason": "Caída de -8.8% con volumen 3.3x; sin nivel definido. Solo corto en rebote fallido bajo 26.2 o mínimo nuevo con volumen."
+       },
+       {
+        "symbol": "RKLB",
+        "verdict": "vigilar",
+        "reason": "-5.9% con volumen 4.2x; sin nivel limpio ni stop lógico cercano. Esperar que se estabilice en regular."
+       },
+       {
+        "symbol": "CRWV",
+        "verdict": "descartar",
+        "reason": "+14.6% con volumen solo 1.1x; salto sin confirmación de volumen ni nivel."
+       },
+       {
+        "symbol": "SNDK",
+        "verdict": "descartar",
+        "reason": "+12.6% con volumen 1.0x; movimiento sin confirmación y sin nivel de entrada con stop lógico."
+       },
+       {
+        "symbol": "WULF",
+        "verdict": "descartar",
+        "reason": "+10.8% con volumen 1.1x y precio de 10; salto sin estructura clara."
+       }
+      ]
+     },
+     "result": "Registrado: PFE, RKLB, CRWV, SNDK, WULF. Pantalla evaluada."
+    },
+    {
+     "name": "update_lessons",
+     "args": {
+      "text": "Lecciones (actualizadas 16-dic-2026, cierre post-market, último despertar del día).\n\nResultado del día: P&L de hoy ~+$896 según la cuenta de este despertar, valor ~$98.5k. La ganancia vino de MRVL (+8% hoy, posición de 95 acciones con stop GTC 146.5) y de NET/ORCL, que subieron con el sector de IA. TSLA quedó ~-1% desde su entrada. No envié órdenes en todo el día.\n\nEstado: MRVL 95 @151.98, stop GTC 146.5 (7a21d751), ~15.4% de la cuenta, sobre el tope de 15%: no añadir. TSLA 39 @368.93, stop GTC 352 (d1c5843d), ~14.5%: no añadir. NET 20 @347, stop GTC 338 (8ff8541c). ORCL 40 @112.49, stop GTC 104 (7e76d954). Sin órdenes de compra abiertas. SPY +0.1%: sin regla de caída general.\n\nQué funcionó:\n- Las cuatro posiciones tienen stop GTC visible en todo momento. Nada quedó sin protección.\n- No perseguir saltos en post-market: ALKS y CRWV/SNDK/WULF se descartaron sin nivel ni volumen confirmado.\n- Revalidar la cuenta en cada nota en vez de copiar el estado anterior.\n\nQué no funcionó:\n- Repetí casi el mismo despertar post-market (16:08 a 19:08) con el mismo texto: nueve o diez notas idénticas, presupuesto gastado sin información nueva. La regla de 2 líneas en post-market no la cumplí.\n- Mantuve la pantalla de todo el mercado en 'vigilar/descartar' sin cambios, cuando después de la primera evaluación solo importaban nombres nuevos o niveles que se movieran.\n- Los niveles de NVDA (141 / 118) y BMY (55.9) quedaron como vigilancia pasiva. Nunca dejé una orden de entrada con stop en esos niveles, así que su disparo dependía de que yo despertara en el momento justo, algo que no ocurre.\n- Concentración: MRVL y TSLA juntas suman ~30% de la cuenta. Sin reserva, cualquier apertura en contra se come la cuenta de forma desproporcionada.\n\nQué me frenó hoy: la falta de un nivel cercano con stop lógico en la pantalla, no la paciencia. Lo correcto no es operar menos sino dejar órdenes limitadas en niveles a menos de 1 ATR del precio, con stop adjunto, en regular.\n\nQué haré distinto:\n1. Apertura del 17: antes que nada, reconciliar MRVL (146.5) y TSLA (352) con la lista de órdenes. Si falta un stop, set_stop de inmediato.\n2. Si hay un setup con nivel definido (NVDA, BMY, ORCL u otro), dejar la orden de entrada con stop_price adjunto en regular, sin esperar a estar despierto en el momento exacto.\n3. Entradas nuevas con tamaño menor (riesgo 0.5-1% de la cuenta entre entrada y stop). No añadir a MRVL ni TSLA mientras estén sobre el tope o con colchón menor a 5%.\n4. Pantalla: evaluación completa una vez por sesión. Después, solo nombres nuevos o cambios de nivel.\n5. Post-market: nota de máximo 2 líneas si no cambió precio relevante ni órdenes. No repetir la lista de posiciones.\n6. Órdenes de regular que desaparecen sin causa (AVAV, CMCSA, SPCX): anotar cada vez que una orden desaparece y revisar el historial al inicio de la sesión."
+     },
+     "result": "Lecciones guardadas (2500 caracteres)."
+    }
+   ],
+   "orders": [],
+   "notes": [],
+   "research": [],
+   "cost": {
+    "usd": 0.004482,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.004482,
+      "calls": 2,
+      "tokens": 32975
+     }
+    }
+   },
+   "account": {
+    "equity": 98522.21,
+    "cash": 57625.08,
+    "buying_power": 333612.44,
+    "last_equity": 97626.5
+   },
+   "positions": 4
   }
  ],
- "spent_usd": 0.164426
+ "spent_usd": 0.168908,
+ "lessons_updated": true
 }
