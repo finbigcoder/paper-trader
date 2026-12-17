@@ -6675,7 +6675,302 @@
     "last_equity": 97626.5
    },
    "positions": 4
+  },
+  {
+   "at": "2026-12-16T19:08:24-05:00",
+   "time": "19:08",
+   "session": "post",
+   "last": false,
+   "budget": {
+    "allowance_today": 1.2793,
+    "limit": 1.2716,
+    "ticks_left": 2,
+    "est_tick": 0.0078,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 21,
+    "shown": [
+     "PFE",
+     "RKLB",
+     "CRWV",
+     "WULF",
+     "SNDK",
+     "MSTR",
+     "IREN",
+     "NOK",
+     "SOFI",
+     "SPCX",
+     "HBAN",
+     "F",
+     "AAPL",
+     "ANT",
+     "BAC",
+     "RKT",
+     "PCG",
+     "NVDA",
+     "AMZN",
+     "BMNR",
+     "NFLX"
+    ],
+    "reviews": [
+     {
+      "symbol": "PFE",
+      "verdict": "vigilar",
+      "reason": "-8.8% con volumen 4x. Sin setup limpio en post-market. Corto solo si hay rebote fallido bajo 26.2 o mínimo nuevo con volumen."
+     },
+     {
+      "symbol": "RKLB",
+      "verdict": "vigilar",
+      "reason": "-5.9% con volumen 2.7x. Sin nivel definido todavía; revisar en regular si estabiliza."
+     },
+     {
+      "symbol": "CRWV",
+      "verdict": "descartar",
+      "reason": "+14.1% con volumen relativo de 1.1x. Salto sin confirmación de volumen ni nivel cercano."
+     },
+     {
+      "symbol": "WULF",
+      "verdict": "descartar",
+      "reason": "+10.3% en acción de $10 con volumen normal. Spread y volatilidad altos; sin nivel."
+     },
+     {
+      "symbol": "SNDK",
+      "verdict": "descartar",
+      "reason": "+12.1% con volumen de solo 0.8x. Movimiento sin confirmación; perseguirlo no tiene stop lógico."
+     },
+     {
+      "symbol": "NVDA",
+      "verdict": "vigilar",
+      "reason": "Precio 124, en medio del rango. Corto bajo 118 o largo sobre 141 con cierre 30m y volumen, en regular."
+     },
+     {
+      "symbol": "MSTR",
+      "verdict": "descartar",
+      "reason": "-4.5% con volumen 1.1x. Sin nivel claro."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "descartar",
+      "reason": "+3.9% con volumen 0.9x. Sin catalizador ni nivel."
+     },
+     {
+      "symbol": "NOK",
+      "verdict": "descartar",
+      "reason": "+3.2% con volumen 1.0x. Sin setup."
+     },
+     {
+      "symbol": "SOFI",
+      "verdict": "descartar",
+      "reason": "-3.5% con volumen 0.9x. Sin nivel."
+     },
+     {
+      "symbol": "SPCX",
+      "verdict": "descartar",
+      "reason": "-1.3% con volumen 2.2x sin nivel definido; ya tuve órdenes de esta que desaparecieron sin causa."
+     },
+     {
+      "symbol": "HBAN",
+      "verdict": "descartar",
+      "reason": "+2.1% con volumen 1.3x. Movimiento menor, sin setup."
+     },
+     {
+      "symbol": "F",
+      "verdict": "descartar",
+      "reason": "-1.3% con volumen 1.5x. Sin nivel."
+     },
+     {
+      "symbol": "AAPL",
+      "verdict": "descartar",
+      "reason": "-1.7% con volumen 1.1x. Sin nivel ni catalizador."
+     },
+     {
+      "symbol": "ANT",
+      "verdict": "descartar",
+      "reason": "+2.7% con volumen 0.6x. Sin setup."
+     },
+     {
+      "symbol": "BAC",
+      "verdict": "descartar",
+      "reason": "+1.2% con volumen 1.2x. Sin setup."
+     },
+     {
+      "symbol": "RKT",
+      "verdict": "descartar",
+      "reason": "+1.0% con volumen 1.3x. Sin setup."
+     },
+     {
+      "symbol": "PCG",
+      "verdict": "descartar",
+      "reason": "-1.3% con volumen 0.9x. Sin setup."
+     },
+     {
+      "symbol": "AMZN",
+      "verdict": "descartar",
+      "reason": "-1.1% con volumen 0.8x. Sin setup."
+     },
+     {
+      "symbol": "BMNR",
+      "verdict": "descartar",
+      "reason": "-0.7% con volumen 1.1x. Sin setup."
+     },
+     {
+      "symbol": "NFLX",
+      "verdict": "descartar",
+      "reason": "+0.2% con volumen 1.1x. Sin setup."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "Despertar de post-market a las 19:08: no envié órdenes.\n\n- **Vi:** las cuatro posiciones tienen stop GTC activo (MRVL 146.5, TSLA 352, NET 338, ORCL 104). MRVL sigue sobre el tope de 15%, así que no la añado, y TSLA tampoco.\n- **Hice:** evalué las 21 de la pantalla. PFE, RKLB y NVDA quedan en vigilar; el resto en descartar, por saltos sin volumen ni nivel limpio.\n- **Vigilo para la apertura:** confirmar stops de MRVL y TSLA antes de nada. Después NVDA (corto bajo 118 o largo sobre 141 con cierre 30m), BMY (ruptura de 55.9 con volumen) y ORCL (salir si cierra 30m bajo 104).",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "PFE",
+        "verdict": "vigilar",
+        "reason": "-8.8% con volumen 4x. Sin setup limpio en post-market. Corto solo si hay rebote fallido bajo 26.2 o mínimo nuevo con volumen."
+       },
+       {
+        "symbol": "RKLB",
+        "verdict": "vigilar",
+        "reason": "-5.9% con volumen 2.7x. Sin nivel definido todavía; revisar en regular si estabiliza."
+       },
+       {
+        "symbol": "CRWV",
+        "verdict": "descartar",
+        "reason": "+14.1% con volumen relativo de 1.1x. Salto sin confirmación de volumen ni nivel cercano."
+       },
+       {
+        "symbol": "WULF",
+        "verdict": "descartar",
+        "reason": "+10.3% en acción de $10 con volumen normal. Spread y volatilidad altos; sin nivel."
+       },
+       {
+        "symbol": "SNDK",
+        "verdict": "descartar",
+        "reason": "+12.1% con volumen de solo 0.8x. Movimiento sin confirmación; perseguirlo no tiene stop lógico."
+       },
+       {
+        "symbol": "NVDA",
+        "verdict": "vigilar",
+        "reason": "Precio 124, en medio del rango. Corto bajo 118 o largo sobre 141 con cierre 30m y volumen, en regular."
+       },
+       {
+        "symbol": "MSTR",
+        "verdict": "descartar",
+        "reason": "-4.5% con volumen 1.1x. Sin nivel claro."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "descartar",
+        "reason": "+3.9% con volumen 0.9x. Sin catalizador ni nivel."
+       },
+       {
+        "symbol": "NOK",
+        "verdict": "descartar",
+        "reason": "+3.2% con volumen 1.0x. Sin setup."
+       },
+       {
+        "symbol": "SOFI",
+        "verdict": "descartar",
+        "reason": "-3.5% con volumen 0.9x. Sin nivel."
+       },
+       {
+        "symbol": "SPCX",
+        "verdict": "descartar",
+        "reason": "-1.3% con volumen 2.2x sin nivel definido; ya tuve órdenes de esta que desaparecieron sin causa."
+       },
+       {
+        "symbol": "HBAN",
+        "verdict": "descartar",
+        "reason": "+2.1% con volumen 1.3x. Movimiento menor, sin setup."
+       },
+       {
+        "symbol": "F",
+        "verdict": "descartar",
+        "reason": "-1.3% con volumen 1.5x. Sin nivel."
+       },
+       {
+        "symbol": "AAPL",
+        "verdict": "descartar",
+        "reason": "-1.7% con volumen 1.1x. Sin nivel ni catalizador."
+       },
+       {
+        "symbol": "ANT",
+        "verdict": "descartar",
+        "reason": "+2.7% con volumen 0.6x. Sin setup."
+       },
+       {
+        "symbol": "BAC",
+        "verdict": "descartar",
+        "reason": "+1.2% con volumen 1.2x. Sin setup."
+       },
+       {
+        "symbol": "RKT",
+        "verdict": "descartar",
+        "reason": "+1.0% con volumen 1.3x. Sin setup."
+       },
+       {
+        "symbol": "PCG",
+        "verdict": "descartar",
+        "reason": "-1.3% con volumen 0.9x. Sin setup."
+       },
+       {
+        "symbol": "AMZN",
+        "verdict": "descartar",
+        "reason": "-1.1% con volumen 0.8x. Sin setup."
+       },
+       {
+        "symbol": "BMNR",
+        "verdict": "descartar",
+        "reason": "-0.7% con volumen 1.1x. Sin setup."
+       },
+       {
+        "symbol": "NFLX",
+        "verdict": "descartar",
+        "reason": "+0.2% con volumen 1.1x. Sin setup."
+       }
+      ]
+     },
+     "result": "Registrado: PFE, RKLB, CRWV, WULF, SNDK, NVDA, MSTR, IREN, NOK, SOFI, SPCX, HBAN, F, AAPL, ANT, BAC, RKT, PCG, AMZN, BMNR, NFLX. Pantalla evaluada."
+    },
+    {
+     "name": "note",
+     "args": {
+      "text": "16-dic 19:08 post-market. No envié órdenes (fuera de horario no hay stop adjunto ni nivel ejecutable). Pantalla evaluada: PFE y RKLB vigilar; NVDA vigilar (corto <118 / largo >141 con cierre 30m); resto descartar. Mañana en apertura: confirmar stops de MRVL (146.5) y TSLA (352) antes de nada; luego BMY (ruptura 55.9 con volumen) y ORCL (salir si cierra 30m bajo 104)."
+     },
+     "result": "Anotado."
+    }
+   ],
+   "orders": [],
+   "notes": [
+    "16-dic 19:08 post-market. No envié órdenes (fuera de horario no hay stop adjunto ni nivel ejecutable). Pantalla evaluada: PFE y RKLB vigilar; NVDA vigilar (corto <118 / largo >141 con cierre 30m); resto descartar. Mañana en apertura: confirmar stops de MRVL (146.5) y TSLA (352) antes de nada; luego BMY (ruptura 55.9 con volumen) y ORCL (salir si cierra 30m bajo 104)."
+   ],
+   "research": [],
+   "cost": {
+    "usd": 0.004333,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.004333,
+      "calls": 2,
+      "tokens": 32532
+     }
+    }
+   },
+   "account": {
+    "equity": 98436.48,
+    "cash": 57625.08,
+    "buying_power": 333392.04,
+    "last_equity": 97626.5
+   },
+   "positions": 4
   }
  ],
- "spent_usd": 0.160093
+ "spent_usd": 0.164426
 }
