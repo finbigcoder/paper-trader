@@ -1,46 +1,60 @@
 {
- "updated_at": "2026-12-17T11:38:32-05:00",
+ "updated_at": "2026-12-17T12:08:30-05:00",
  "broker": "Alpaca paper",
  "account": {
-  "equity": 100685.57,
-  "cash": 57624.96,
-  "buying_power": 331321.73,
+  "equity": 100748.82,
+  "cash": 60226.81,
+  "buying_power": 334669.25,
   "last_equity": 98390.05
  },
  "positions": {
   "MRVL": {
-   "qty": 95.0,
+   "qty": 80.0,
    "avg_price": 151.976526,
-   "price": 172.13,
-   "market_value": 16352.35,
-   "unrealized_pl": 1914.58003
+   "price": 173.465,
+   "market_value": 13877.2,
+   "unrealized_pl": 1719.07792
   },
   "NET": {
    "qty": 20.0,
    "avg_price": 347.0,
-   "price": 359.19,
-   "market_value": 7183.8,
-   "unrealized_pl": 243.8
+   "price": 359.91,
+   "market_value": 7198.2,
+   "unrealized_pl": 258.2
   },
   "ORCL": {
    "qty": 40.0,
    "avg_price": 112.49,
-   "price": 119.4299,
-   "market_value": 4777.196,
-   "unrealized_pl": 277.596
+   "price": 118.99,
+   "market_value": 4759.6,
+   "unrealized_pl": 260.0
   },
   "TSLA": {
    "qty": 39.0,
    "avg_price": 368.92641,
-   "price": 378.135,
-   "market_value": 14747.265,
-   "unrealized_pl": 359.13501
+   "price": 376.59,
+   "market_value": 14687.01,
+   "unrealized_pl": 298.88001
   }
  },
  "orders": [
   {
+   "id": "9de507c2-ac2f-44e8-a2fb-5ecc59d821f2",
+   "submitted_at": "2026-12-17T17:08:58.780302+00:00",
+   "symbol": "MRVL",
+   "limit_price": null,
+   "stop_price": null,
+   "extended_hours": false,
+   "side": "sell",
+   "type": "market",
+   "qty": 15.0,
+   "filled_qty": 15.0,
+   "filled_avg_price": 173.456667,
+   "status": "filled"
+  },
+  {
    "id": "7d5818e5-17da-4122-b1b5-7f48748f53ff",
-   "submitted_at": "2026-12-17T16:08:54.389389+00:00",
+   "submitted_at": "2026-12-17T16:08:54.389390+00:00",
    "symbol": "WOLF",
    "limit_price": 26.5,
    "stop_price": null,
@@ -78,7 +92,7 @@
    "qty": 95.0,
    "filled_qty": 0.0,
    "filled_avg_price": null,
-   "status": "new"
+   "status": "canceled"
   },
   {
    "id": "9f06bf89-103e-41db-854a-cb26f88230b3",
