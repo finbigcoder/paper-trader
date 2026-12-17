@@ -3423,7 +3423,152 @@
     "last_equity": 98390.05
    },
    "positions": 4
+  },
+  {
+   "at": "2026-12-17T09:08:25-05:00",
+   "time": "09:08",
+   "session": "pre",
+   "last": false,
+   "budget": {
+    "allowance_today": 1.5142,
+    "limit": 1.3876,
+    "ticks_left": 22,
+    "est_tick": 0.006,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 21,
+    "shown": [
+     "BMNR",
+     "IREN",
+     "MSTR",
+     "NVDA",
+     "WULF",
+     "CRWV",
+     "SNDK",
+     "NOK",
+     "SOFI",
+     "ANT",
+     "RKT",
+     "RKLB",
+     "SPCX",
+     "AMZN",
+     "BAC",
+     "F",
+     "PCG",
+     "HBAN",
+     "NFLX",
+     "AAPL",
+     "PFE"
+    ],
+    "reviews": [
+     {
+      "symbol": "NVDA",
+      "verdict": "vigilar",
+      "reason": "+5.2% a 129.75, pero sigue -30% bajo SMA50 y el rebote está dentro de tendencia bajista. Sin cierre confirmado de 30m; 1 ATR arriba ~137.2 y abajo ~122.2."
+     },
+     {
+      "symbol": "MSTR",
+      "verdict": "descartar",
+      "reason": "+5.6% pre-market sobre rebote sin volumen relativo ni base; tendencia bajista. No persigo fuera de regular."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "descartar",
+      "reason": "+6.9% sin volumen relativo confirmado y ATR alto; rebote dentro de tendencia bajista."
+     },
+     {
+      "symbol": "BMNR",
+      "verdict": "descartar",
+      "reason": "+7.6% sin base ni volumen relativo; movimiento pre-market de baja liquidez y alta volatilidad."
+     },
+     {
+      "symbol": "WULF",
+      "verdict": "descartar",
+      "reason": "+4.9% sin volumen relativo ni nivel; ATR alto y sin stop posible fuera de regular."
+     },
+     {
+      "symbol": "CRWV",
+      "verdict": "descartar",
+      "reason": "+4.8% sin confirmación de volumen; ya descartada en despertares previos."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "**Vi:** cuenta ~$99.6k con stops de venta activos en MRVL (152, breakeven), TSLA (352), NET (338) y ORCL (104). MRVL (~15.7%) y TSLA (~14.6%) siguen sobre el tope, así que no añado a ninguna.\n**Hice:** evalué la pantalla. NVDA queda en vigilar (129.75, +5.2%, pero -30% bajo SMA50). MSTR, IREN, BMNR, WULF y CRWV quedan en descartar por rebotes sin volumen relativo ni base. No envié órdenes.\n**Vigilo:** en la apertura reconcilio los stops de MRVL y TSLA y reviso los reportes de ACN, CTAS, GIS y FDS. Para NVDA, cierre de 30m sobre ~137 o pérdida de ~122 con volumen en regular, con limit y stop adjunto solo si llega a 1 ATR.",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "NVDA",
+        "verdict": "vigilar",
+        "reason": "+5.2% a 129.75, pero sigue -30% bajo SMA50 y el rebote está dentro de tendencia bajista. Sin cierre confirmado de 30m; 1 ATR arriba ~137.2 y abajo ~122.2."
+       },
+       {
+        "symbol": "MSTR",
+        "verdict": "descartar",
+        "reason": "+5.6% pre-market sobre rebote sin volumen relativo ni base; tendencia bajista. No persigo fuera de regular."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "descartar",
+        "reason": "+6.9% sin volumen relativo confirmado y ATR alto; rebote dentro de tendencia bajista."
+       },
+       {
+        "symbol": "BMNR",
+        "verdict": "descartar",
+        "reason": "+7.6% sin base ni volumen relativo; movimiento pre-market de baja liquidez y alta volatilidad."
+       },
+       {
+        "symbol": "WULF",
+        "verdict": "descartar",
+        "reason": "+4.9% sin volumen relativo ni nivel; ATR alto y sin stop posible fuera de regular."
+       },
+       {
+        "symbol": "CRWV",
+        "verdict": "descartar",
+        "reason": "+4.8% sin confirmación de volumen; ya descartada en despertares previos."
+       }
+      ]
+     },
+     "result": "Registrado: NVDA, MSTR, IREN, BMNR, WULF, CRWV. Pantalla evaluada."
+    },
+    {
+     "name": "note",
+     "args": {
+      "text": "17-dic 09:08 pre-market. Cuenta ~$99.6k según despertar previo; BP alto. Stops de venta activos (órdenes abiertas): MRVL 95 stop 152.0 (~15.7%, sobre tope, NO añadir); TSLA 39 stop 352 (~14.6%, NO añadir); NET 20 stop 338; ORCL 40 stop 104. Pantalla evaluada: NVDA vigilar (129.75, 1 ATR ~137.2 / ~122.2, sin orden); MSTR, IREN, BMNR, WULF, CRWV descartadas (rebotes sin volumen ni base). Disparo NVDA: cierre 30m sobre ~137 o pérdida de ~122 con volumen en regular; limit + stop adjunto solo si el precio llega a 1 ATR. Apertura: reconciliar stops MRVL/TSLA; reportes ACN, CTAS, GIS, FDS (gaps de ACN y FDS +5-6% según despertar anterior). Sin órdenes nuevas."
+     },
+     "result": "Anotado."
+    }
+   ],
+   "orders": [],
+   "notes": [
+    "17-dic 09:08 pre-market. Cuenta ~$99.6k según despertar previo; BP alto. Stops de venta activos (órdenes abiertas): MRVL 95 stop 152.0 (~15.7%, sobre tope, NO añadir); TSLA 39 stop 352 (~14.6%, NO añadir); NET 20 stop 338; ORCL 40 stop 104. Pantalla evaluada: NVDA vigilar (129.75, 1 ATR ~137.2 / ~122.2, sin orden); MSTR, IREN, BMNR, WULF, CRWV descartadas (rebotes sin volumen ni base). Disparo NVDA: cierre 30m sobre ~137 o pérdida de ~122 con volumen en regular; limit + stop adjunto solo si el precio llega a 1 ATR. Apertura: reconciliar stops MRVL/TSLA; reportes ACN, CTAS, GIS, FDS (gaps de AC"
+   ],
+   "research": [],
+   "cost": {
+    "usd": 0.00411,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.00411,
+      "calls": 2,
+      "tokens": 32436
+     }
+    }
+   },
+   "account": {
+    "equity": 99573.81,
+    "cash": 57624.96,
+    "buying_power": 336337.75,
+    "last_equity": 98390.05
+   },
+   "positions": 4
   }
  ],
- "spent_usd": 0.050668
+ "spent_usd": 0.054778
 }
