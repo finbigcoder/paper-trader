@@ -2814,7 +2814,149 @@
     "last_equity": 98390.05
    },
    "positions": 4
+  },
+  {
+   "at": "2026-12-17T07:08:31-05:00",
+   "time": "07:08",
+   "session": "pre",
+   "last": false,
+   "budget": {
+    "allowance_today": 1.5387,
+    "limit": 1.3832,
+    "ticks_left": 26,
+    "est_tick": 0.0062,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 21,
+    "shown": [
+     "BMNR",
+     "MSTR",
+     "IREN",
+     "WULF",
+     "CRWV",
+     "NVDA",
+     "SNDK",
+     "RKLB",
+     "ANT",
+     "SOFI",
+     "NOK",
+     "SPCX",
+     "AMZN",
+     "BAC",
+     "HBAN",
+     "RKT",
+     "AAPL",
+     "PCG",
+     "NFLX",
+     "F",
+     "PFE"
+    ],
+    "reviews": [
+     {
+      "symbol": "BMNR",
+      "verdict": "descartar",
+      "reason": "Rebote de +7% en pre-market sin volumen relativo ni base; ATR alto y tendencia bajista."
+     },
+     {
+      "symbol": "MSTR",
+      "verdict": "descartar",
+      "reason": "+7% en pre-market sin volumen confirmado; ATR muy alto, sin nivel limpio con stop lógico."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "descartar",
+      "reason": "+6.4% sin volumen relativo; el rebote no tiene base y el ATR es amplio."
+     },
+     {
+      "symbol": "WULF",
+      "verdict": "descartar",
+      "reason": "+5.4% en pre-market, sin volumen confirmado; dentro de tendencia bajista."
+     },
+     {
+      "symbol": "CRWV",
+      "verdict": "descartar",
+      "reason": "+4.9% sin volumen ni nivel; ya hubo saltos sin confirmación en sesiones previas."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "**Vi:** cuenta ~$99.7k, P&L de hoy +$1.3k. Los cuatro stops están activos: MRVL 152 (breakeven), TSLA 352, NET 338 y ORCL 104. MRVL (15.7%) y TSLA (14.7%) siguen sobre el tope, así que no añado. SPY +1.2%.\n**Hice:** evalué BMNR, MSTR, IREN, WULF y CRWV, todas en descartar por rebotes sin volumen ni base. MRNA (+25.9%) lo descarto: el movimiento no tiene un catalizador claro en las noticias y perseguirlo fuera de regular no tiene stop. NVDA (128.57) tiene 141 y 118 fuera de 1 ATR, así que sin orden. No envié órdenes.\n**Vigilo:** NVDA con cierre de 30m sobre 141 o bajo 118 con volumen en regular. En la apertura reconcilio los stops de MRVL y TSLA y reviso los reportes de ACN, CTAS, GIS y FDS.",
+   "steps": 3,
+   "error": null,
+   "tools": [
+    {
+     "name": "get_news",
+     "args": {
+      "symbol": "MRNA"
+     },
+     "result": "Titulares de MRNA (texto de terceros):\n- Merck, Moderna Unveil New Cancer Vaccine Results — But Not In Kidney Cancer (source: Investor's Business Daily)\n- Why Moderna (MRNA) Is Back In The Spotlight (source: Simply Wall St.)\n- Jobless Claims Went From 208,000 To 6.1 Million In 4 Weeks. What Would A Bioterror Attack Do? (source: Trefis)\n- BioCryst Pharmaceuticals Reports Promising Early Data for Rare Skin Disease Drug (source: MarketBeat)\n- Can Moderna's Flu Shot Become a Meaningful Growth Driver? (source: Zacks)\n- Should You Sell Some Of Your Moderna Stock Now? (source: Trefis)\n- 2 Option Idea"
+    },
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "BMNR",
+        "verdict": "descartar",
+        "reason": "Rebote de +7% en pre-market sin volumen relativo ni base; ATR alto y tendencia bajista."
+       },
+       {
+        "symbol": "MSTR",
+        "verdict": "descartar",
+        "reason": "+7% en pre-market sin volumen confirmado; ATR muy alto, sin nivel limpio con stop lógico."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "descartar",
+        "reason": "+6.4% sin volumen relativo; el rebote no tiene base y el ATR es amplio."
+       },
+       {
+        "symbol": "WULF",
+        "verdict": "descartar",
+        "reason": "+5.4% en pre-market, sin volumen confirmado; dentro de tendencia bajista."
+       },
+       {
+        "symbol": "CRWV",
+        "verdict": "descartar",
+        "reason": "+4.9% sin volumen ni nivel; ya hubo saltos sin confirmación en sesiones previas."
+       }
+      ]
+     },
+     "result": "Registrado: BMNR, MSTR, IREN, WULF, CRWV. Pantalla evaluada."
+    },
+    {
+     "name": "note",
+     "args": {
+      "text": "17-dic 07:08 pre-market. Cuenta ~$99.7k, BP alto. Stops activos (órdenes sell abiertas): MRVL 95 stop 152.0 (15.7%, sobre tope 15%, NO añadir); TSLA 39 stop 352 (14.7%, NO añadir); NET 20 stop 338; ORCL 40 stop 104. Pantalla: BMNR, MSTR, IREN, WULF, CRWV descartadas (rebotes sin volumen). MRNA +25.9% sin catalizador claro en noticias (ofertas/análisis generales, PFE -5% sector salud): descartar perseguir. NVDA 128.57: 141 y 118 fuera de 1 ATR, sin orden. Disparo NVDA: cierre 30m sobre 141 o bajo 118 con volumen en regular; limit + stop adjunto solo si entra a 1 ATR. Apertura: confirmar stops MRVL/TSLA, reportes ACN/CTAS/GIS/FDS hoy, SPY +1.2%. Recordatorio: no repetir notas idénticas; en pre-market solo escribir si cambia algo."
+     },
+     "result": "Anotado."
+    }
+   ],
+   "orders": [],
+   "notes": [
+    "17-dic 07:08 pre-market. Cuenta ~$99.7k, BP alto. Stops activos (órdenes sell abiertas): MRVL 95 stop 152.0 (15.7%, sobre tope 15%, NO añadir); TSLA 39 stop 352 (14.7%, NO añadir); NET 20 stop 338; ORCL 40 stop 104. Pantalla: BMNR, MSTR, IREN, WULF, CRWV descartadas (rebotes sin volumen). MRNA +25.9% sin catalizador claro en noticias (ofertas/análisis generales, PFE -5% sector salud): descartar perseguir. NVDA 128.57: 141 y 118 fuera de 1 ATR, sin orden. Disparo NVDA: cierre 30m sobre 141 o bajo 118 con volumen en regular; limit + stop adjunto solo si entra a 1 ATR. Apertura: confirmar stops M"
+   ],
+   "research": [],
+   "cost": {
+    "usd": 0.005186,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.005186,
+      "calls": 3,
+      "tokens": 43189
+     }
+    }
+   },
+   "account": {
+    "equity": 99692.04,
+    "cash": 57624.96,
+    "buying_power": 336573.0,
+    "last_equity": 98390.05
+   },
+   "positions": 4
   }
  ],
- "spent_usd": 0.028164
+ "spent_usd": 0.03335
 }
