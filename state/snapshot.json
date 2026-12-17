@@ -1,40 +1,47 @@
 {
- "updated_at": "2026-12-17T13:08:20-05:00",
+ "updated_at": "2026-12-17T13:38:22-05:00",
  "broker": "Alpaca paper",
  "account": {
-  "equity": 100913.41,
-  "cash": 60226.81,
-  "buying_power": 335823.55,
+  "equity": 100933.22,
+  "cash": 52979.31,
+  "buying_power": 334438.58,
   "last_equity": 98390.05
  },
  "positions": {
   "MRVL": {
    "qty": 80.0,
    "avg_price": 151.976526,
-   "price": 174.4,
-   "market_value": 13952.0,
-   "unrealized_pl": 1793.87792
+   "price": 174.435,
+   "market_value": 13954.8,
+   "unrealized_pl": 1796.67792
   },
   "NET": {
    "qty": 20.0,
    "avg_price": 347.0,
-   "price": 361.35,
-   "market_value": 7227.0,
-   "unrealized_pl": 287.0
+   "price": 362.485,
+   "market_value": 7249.7,
+   "unrealized_pl": 309.7
   },
   "ORCL": {
    "qty": 40.0,
    "avg_price": 112.49,
-   "price": 120.31,
-   "market_value": 4812.4,
-   "unrealized_pl": 312.8
+   "price": 120.185,
+   "market_value": 4807.4,
+   "unrealized_pl": 307.8
   },
   "TSLA": {
    "qty": 39.0,
    "avg_price": 368.92641,
-   "price": 376.8,
-   "market_value": 14695.2,
-   "unrealized_pl": 307.07001
+   "price": 376.59,
+   "market_value": 14687.01,
+   "unrealized_pl": 298.88001
+  },
+  "WOLF": {
+   "qty": 250.0,
+   "avg_price": 28.99,
+   "price": 29.02,
+   "market_value": 7255.0,
+   "unrealized_pl": 7.5
   }
  },
  "orders": [
@@ -48,13 +55,13 @@
    "side": "buy",
    "type": "limit",
    "qty": 250.0,
-   "filled_qty": 0.0,
-   "filled_avg_price": null,
-   "status": "new"
+   "filled_qty": 250.0,
+   "filled_avg_price": 28.99,
+   "status": "filled"
   },
   {
    "id": "df91c569-4bd5-4748-8053-8665e38fdf85",
-   "submitted_at": "2026-12-17T18:08:54.453303+00:00",
+   "submitted_at": "2026-12-17T18:12:30.972821+00:00",
    "symbol": "WOLF",
    "limit_price": null,
    "stop_price": 27.5,
@@ -64,7 +71,7 @@
    "qty": 250.0,
    "filled_qty": 0.0,
    "filled_avg_price": null,
-   "status": "held"
+   "status": "new"
   },
   {
    "id": "6b7de8a2-3afe-4ad0-b24f-7705217d26f0",
