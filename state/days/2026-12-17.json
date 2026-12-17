@@ -7096,7 +7096,225 @@
     "last_equity": 98390.05
    },
    "positions": 6
+  },
+  {
+   "at": "2026-12-17T18:29:52-05:00",
+   "time": "18:29",
+   "session": "post",
+   "last": false,
+   "budget": {
+    "allowance_today": 1.3568,
+    "limit": 1.3287,
+    "ticks_left": 4,
+    "est_tick": 0.0094,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 14,
+    "shown": [
+     "NVDA",
+     "CIFR",
+     "CSCO",
+     "SNDK",
+     "CRWV",
+     "NOK",
+     "IREN",
+     "ANT",
+     "BAC",
+     "SOFI",
+     "AMZN",
+     "NU",
+     "AAPL",
+     "WULF"
+    ],
+    "reviews": [
+     {
+      "symbol": "NVDA",
+      "verdict": "vigilar",
+      "reason": "Gap de +8.9% pero consolidó 134-138.5 todo el día, sigue ~30% bajo su SMA50. Largo solo con cierre 30m sobre 141 y volumen; invalidación bajo 129."
+     },
+     {
+      "symbol": "CIFR",
+      "verdict": "descartar",
+      "reason": "+10.5% con volumen relativo 1.6x y sin nivel definido; persecución en post-market."
+     },
+     {
+      "symbol": "CSCO",
+      "verdict": "descartar",
+      "reason": "+4% con 1.7x de volumen, sin nivel técnico claro ni setup con stop lógico."
+     },
+     {
+      "symbol": "SNDK",
+      "verdict": "vigilar",
+      "reason": "-2.6% con 2.2x de volumen; ruptura de 98.4 con volumen sería el disparo (stop ~93-94). Hoy no está confirmado."
+     },
+     {
+      "symbol": "CRWV",
+      "verdict": "descartar",
+      "reason": "+5.3% con 1.1x de volumen, sin confirmación."
+     },
+     {
+      "symbol": "NOK",
+      "verdict": "descartar",
+      "reason": "+4.2% con 1.2x de volumen, sin nivel."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "descartar",
+      "reason": "+4.2% con 1.1x de volumen, sin nivel."
+     },
+     {
+      "symbol": "ANT",
+      "verdict": "descartar",
+      "reason": "+4.2% con 0.8x de volumen, movimiento sin participación."
+     },
+     {
+      "symbol": "BAC",
+      "verdict": "descartar",
+      "reason": "+2.9% con 1.1x; sin setup y sin ventaja clara frente al resto de la cuenta."
+     },
+     {
+      "symbol": "SOFI",
+      "verdict": "descartar",
+      "reason": "+3.8% con 0.8x de volumen."
+     },
+     {
+      "symbol": "AMZN",
+      "verdict": "descartar",
+      "reason": "+3.3% con 0.9x de volumen; sin nivel."
+     },
+     {
+      "symbol": "NU",
+      "verdict": "descartar",
+      "reason": "+3% con 0.8x de volumen."
+     },
+     {
+      "symbol": "AAPL",
+      "verdict": "vigilar",
+      "reason": "+0.9% con 2.2x de volumen; sin nivel definido todavía. Revisar en regular si rompe máximo reciente con volumen."
+     },
+     {
+      "symbol": "WULF",
+      "verdict": "descartar",
+      "reason": "+0.1% con 1.2x; sin movimiento ni nivel."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "**Vi:** cuenta ~$100.57k, P&L de hoy +$2.18k, cash $42.4k. Los seis stops de venta están activos (MRVL 158, TSLA 352, SPCX 147.5, NET 338, ORCL 104, WOLF 27.5) y no hay órdenes de compra. MRVL y TSLA suman ~28% de la cuenta, así que no añado.\n**Hice:** no envié órdenes; en post-market no puedo adjuntar stop y ningún nivel es ejecutable. Evalué las 14 de la pantalla: NVDA, SNDK y AAPL en vigilar; el resto en descartar por falta de volumen o nivel.\n**Vigilo para la apertura:** confirmar stops primero; NVDA solo largo con cierre 30m sobre 141 y volumen (invalidación bajo 129); SNDK con ruptura de 98.4 y volumen (stop ~93-94); SPCX con ruptura de 151.8 y volumen.",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "NVDA",
+        "verdict": "vigilar",
+        "reason": "Gap de +8.9% pero consolidó 134-138.5 todo el día, sigue ~30% bajo su SMA50. Largo solo con cierre 30m sobre 141 y volumen; invalidación bajo 129."
+       },
+       {
+        "symbol": "CIFR",
+        "verdict": "descartar",
+        "reason": "+10.5% con volumen relativo 1.6x y sin nivel definido; persecución en post-market."
+       },
+       {
+        "symbol": "CSCO",
+        "verdict": "descartar",
+        "reason": "+4% con 1.7x de volumen, sin nivel técnico claro ni setup con stop lógico."
+       },
+       {
+        "symbol": "SNDK",
+        "verdict": "vigilar",
+        "reason": "-2.6% con 2.2x de volumen; ruptura de 98.4 con volumen sería el disparo (stop ~93-94). Hoy no está confirmado."
+       },
+       {
+        "symbol": "CRWV",
+        "verdict": "descartar",
+        "reason": "+5.3% con 1.1x de volumen, sin confirmación."
+       },
+       {
+        "symbol": "NOK",
+        "verdict": "descartar",
+        "reason": "+4.2% con 1.2x de volumen, sin nivel."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "descartar",
+        "reason": "+4.2% con 1.1x de volumen, sin nivel."
+       },
+       {
+        "symbol": "ANT",
+        "verdict": "descartar",
+        "reason": "+4.2% con 0.8x de volumen, movimiento sin participación."
+       },
+       {
+        "symbol": "BAC",
+        "verdict": "descartar",
+        "reason": "+2.9% con 1.1x; sin setup y sin ventaja clara frente al resto de la cuenta."
+       },
+       {
+        "symbol": "SOFI",
+        "verdict": "descartar",
+        "reason": "+3.8% con 0.8x de volumen."
+       },
+       {
+        "symbol": "AMZN",
+        "verdict": "descartar",
+        "reason": "+3.3% con 0.9x de volumen; sin nivel."
+       },
+       {
+        "symbol": "NU",
+        "verdict": "descartar",
+        "reason": "+3% con 0.8x de volumen."
+       },
+       {
+        "symbol": "AAPL",
+        "verdict": "vigilar",
+        "reason": "+0.9% con 2.2x de volumen; sin nivel definido todavía. Revisar en regular si rompe máximo reciente con volumen."
+       },
+       {
+        "symbol": "WULF",
+        "verdict": "descartar",
+        "reason": "+0.1% con 1.2x; sin movimiento ni nivel."
+       }
+      ]
+     },
+     "result": "Registrado: NVDA, CIFR, CSCO, SNDK, CRWV, NOK, IREN, ANT, BAC, SOFI, AMZN, NU, AAPL, WULF. Pantalla evaluada."
+    },
+    {
+     "name": "note",
+     "args": {
+      "text": "18:29 post-market 17-dic. Cuenta ~$100.57k, P&L hoy +$2.18k, cash $42.4k. Stops de venta verificados en órdenes abiertas: MRVL 80 @151.98 stop 158 (6b7de8a2; último 169.75, ~13.5%, NO añadir); TSLA 39 @368.93 stop 352 (d1c5843d; último 373.28, ~14.5%, NO añadir); SPCX 70 @151.62 stop 147.5 (f206258e; último 150.76, P&L -60); NET 20 @347 stop 338 (8ff8541c; último 366.93); ORCL 40 @112.49 stop 104 (7e76d954; último 116.88); WOLF 250 @28.99 stop 27.5 (df91c569; último 29.58). Sin órdenes de compra abiertas. MRVL+TSLA ~28%: no añadir. Lecciones de 16-dic (MRVL 95, stop 146.5) están desactualizadas; la realidad es 80 con stop 158.\nPantalla evaluada: NVDA vigilar (largo solo con cierre 30m >141 y volumen; invalidación bajo 129); SNDK vigilar (ruptura 98.4 con volumen, stop ~93-94); AAPL vigilar (2.2x vol, sin nivel); resto descartar.\nPlan apertura: 1) confirmar los seis stops; 2) si NVDA o SNDK disparan, orden limitada cerca del nivel con stop adjunto en regular, riesgo 0.5-1% de cuenta; 3) SPCX vigilar ruptura 151.8 con volumen. No repetir despertares iguales en post-market."
+     },
+     "result": "Anotado."
+    }
+   ],
+   "orders": [],
+   "notes": [
+    "18:29 post-market 17-dic. Cuenta ~$100.57k, P&L hoy +$2.18k, cash $42.4k. Stops de venta verificados en órdenes abiertas: MRVL 80 @151.98 stop 158 (6b7de8a2; último 169.75, ~13.5%, NO añadir); TSLA 39 @368.93 stop 352 (d1c5843d; último 373.28, ~14.5%, NO añadir); SPCX 70 @151.62 stop 147.5 (f206258e; último 150.76, P&L -60); NET 20 @347 stop 338 (8ff8541c; último 366.93); ORCL 40 @112.49 stop 104 (7e76d954; último 116.88); WOLF 250 @28.99 stop 27.5 (df91c569; último 29.58). Sin órdenes de compra abiertas. MRVL+TSLA ~28%: no añadir. Lecciones de 16-dic (MRVL 95, stop 146.5) están desactualizada"
+   ],
+   "research": [],
+   "cost": {
+    "usd": 0.004622,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.004622,
+      "calls": 2,
+      "tokens": 34444
+     }
+    }
+   },
+   "account": {
+    "equity": 100465.73,
+    "cash": 42365.91,
+    "buying_power": 320496.8,
+    "last_equity": 98390.05
+   },
+   "positions": 6
   }
  ],
- "spent_usd": 0.194957
+ "spent_usd": 0.199579
 }
