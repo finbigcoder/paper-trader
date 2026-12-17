@@ -5320,7 +5320,171 @@
     "last_equity": 98390.05
    },
    "positions": 5
+  },
+  {
+   "at": "2026-12-17T14:08:18-05:00",
+   "time": "14:08",
+   "session": "regular",
+   "last": false,
+   "budget": {
+    "allowance_today": 1.4126,
+    "limit": 1.3137,
+    "ticks_left": 12,
+    "est_tick": 0.009,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 11,
+    "shown": [
+     "NVDA",
+     "CIFR",
+     "IREN",
+     "CRWV",
+     "NOK",
+     "SPCX",
+     "SOFI",
+     "SNDK",
+     "WULF",
+     "ANT",
+     "BAC"
+    ],
+    "reviews": [
+     {
+      "symbol": "NVDA",
+      "verdict": "vigilar",
+      "reason": "Rebote +11.8% desde 123.28 hasta 137.82, pero -30.6% bajo SMA50 y -12% bajo SMA20. Sin nivel de entrada a menos de 1 ATR con tendencia a favor; el disparo largo sería cierre 30m sobre 141 con volumen."
+     },
+     {
+      "symbol": "CIFR",
+      "verdict": "descartar",
+      "reason": "Rebote +12.4% con volumen relativo 1.4x y sin base ni nivel claro; ya descartada en despertares previos."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "descartar",
+      "reason": "Rebote +9.4% con volumen relativo 0.9x, sin confirmación; sin nivel limpio."
+     },
+     {
+      "symbol": "CRWV",
+      "verdict": "descartar",
+      "reason": "Salto +8.9% con volumen relativo 0.8x, sin base; perseguir aquí no tiene stop lógico."
+     },
+     {
+      "symbol": "SPCX",
+      "verdict": "vigilar",
+      "reason": "Rango estrecho 149.5-151.2 con +6.7% en 5d y volumen relativo 1.9x; sin ruptura confirmada. Si rompe 151.8 con volumen, revisar entrada con stop bajo 149."
+     },
+     {
+      "symbol": "NOK",
+      "verdict": "descartar",
+      "reason": "Subida +5.5% con volumen relativo 0.9x y sin base ni nivel a 1 ATR definido."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "Vi la cuenta en ~$100.9k (P&L de hoy +$2.5k), con los cinco stops activos en órdenes: MRVL 158, TSLA 352, NET 338, ORCL 104 y WOLF 27.5. TSLA (14.5%) y MRVL (13.8%) siguen bajo el tope de 15%, así que no añado.\nNo envié órdenes. Evalué la pantalla: NVDA y SPCX en vigilar; CIFR, IREN, CRWV y NOK en descartar, porque son rebotes o saltos con volumen sin base.\nVigilo: NVDA con cierre de 30m sobre 141 con volumen (largo) o pérdida de ~129 (invalidación), y SPCX sobre 151.8 con volumen. Mantengo los stops de MRVL, TSLA, NET, ORCL y WOLF.",
+   "steps": 4,
+   "error": null,
+   "tools": [
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "NVDA"
+     },
+     "result": "NVDA: cierre previo 123.28 | hoy 137.82 (+11.8%) | 1d +3.4% | 5d -7.2% | 21d -20.9% | 63d -43.7% | vs SMA20 -12.1% | vs SMA50 -30.6% | ATR 5.8% | volumen ayer 0.93x | momentum 12-1 -11.2% (#91)\nBarras de 30 min de hoy:\n04:30 O129.06 H130.04 L129.02 C129.30 V0\n05:00 O129.27 H129.67 L128.93 C129.51 V0\n05:30 O129.51 H130.01 L129.28 C129.64 V0\n06:00 O129.64 H130.50 L129.64 C130.12 V0\n06:30 O130.11 H130.11 L128.76 C129.10 V0\n07:00 O129.07 H129.60 L128.37 C129.13 V0\n07:30 O129.13 H129.59 L129.00 C129.34 V0\n08:00 O129.35 H129.55 L128.93 C129.21 V0\n08:30 O129.21 H129.65 L124.10 C129.57 V0\n09:00 O129.5"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "SPCX"
+     },
+     "result": "SPCX: cierre previo 147.21 | hoy 150.82 (+2.5%) | 1d -1.4% | 5d +6.7% | 21d +7.2% | 63d -4.9% | vs SMA20 +7.3% | vs SMA50 +3.3% | ATR 4.3% | volumen ayer 1.17x | momentum 12-1 — (#None)\nBarras de 30 min de hoy:\n04:30 O149.48 H149.66 L149.26 C149.50 V0\n05:00 O149.49 H149.60 L148.76 C149.19 V0\n05:30 O149.28 H149.50 L149.20 C149.37 V0\n06:00 O149.38 H149.58 L149.20 C149.20 V0\n06:30 O149.17 H149.78 L149.04 C149.77 V0\n07:00 O149.78 H150.17 L149.32 C149.70 V0\n07:30 O149.65 H150.20 L149.62 C149.76 V0\n08:00 O149.71 H150.13 L149.71 C149.87 V0\n08:30 O149.89 H149.94 L149.38 C149.78 V0\n09:00 O149.84 H149.9"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "WOLF"
+     },
+     "result": "WOLF: cierre previo 21.64 | hoy None (—) | 1d +6.1% | 5d +10.4% | 21d -4.5% | 63d -8.8% | vs SMA20 +8.4% | vs SMA50 -5.9% | ATR 8.1% | volumen ayer 1.14x | momentum 12-1 — (#None)\nBarras de 30 min de hoy:\n04:30 O22.50 H22.61 L22.42 C22.45 V0\n05:00 O22.29 H22.29 L22.25 C22.25 V0\n05:30 O22.31 H22.50 L22.25 C22.50 V0\n06:00 O22.42 H22.42 L22.40 C22.40 V0\n06:30 O22.32 H22.32 L22.32 C22.32 V0\n07:00 O22.32 H22.55 L22.32 C22.50 V0\n07:30 O22.60 H22.60 L22.47 C22.60 V0\n08:00 O22.57 H22.58 L22.52 C22.52 V0\n08:30 O22.44 H22.57 L22.32 C22.38 V0\n09:00 O22.35 H29.50 L22.35 C28.70 V0\n09:30 O27.90 H28.98 L26.1"
+    },
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "NVDA",
+        "verdict": "vigilar",
+        "reason": "Rebote +11.8% desde 123.28 hasta 137.82, pero -30.6% bajo SMA50 y -12% bajo SMA20. Sin nivel de entrada a menos de 1 ATR con tendencia a favor; el disparo largo sería cierre 30m sobre 141 con volumen."
+       },
+       {
+        "symbol": "CIFR",
+        "verdict": "descartar",
+        "reason": "Rebote +12.4% con volumen relativo 1.4x y sin base ni nivel claro; ya descartada en despertares previos."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "descartar",
+        "reason": "Rebote +9.4% con volumen relativo 0.9x, sin confirmación; sin nivel limpio."
+       },
+       {
+        "symbol": "CRWV",
+        "verdict": "descartar",
+        "reason": "Salto +8.9% con volumen relativo 0.8x, sin base; perseguir aquí no tiene stop lógico."
+       },
+       {
+        "symbol": "SPCX",
+        "verdict": "vigilar",
+        "reason": "Rango estrecho 149.5-151.2 con +6.7% en 5d y volumen relativo 1.9x; sin ruptura confirmada. Si rompe 151.8 con volumen, revisar entrada con stop bajo 149."
+       }
+      ]
+     },
+     "result": "Registrado: NVDA, CIFR, IREN, CRWV, SPCX. Te falta evaluar: NOK."
+    },
+    {
+     "name": "note",
+     "args": {
+      "text": "14:08 regular. Cuenta ~$100.93k, P&L hoy +$2.54k. Stops de venta verificados: MRVL 80 @151.98 stop 158 (6b7de8a2; último 174.13, ~13.8%, NO añadir); TSLA 39 @368.93 stop 352 (d1c5843d; último 374.47, ~14.5%, NO añadir); NET 20 @347 stop 338 (8ff8541c); ORCL 40 @112.49 stop 104 (7e76d954); WOLF 250 @28.99 stop 27.5 (df91c569; último 29.18, ~7.2%). Sin órdenes de compra abiertas. Sin operaciones nuevas. Pantalla: NVDA vigilar (137.82, -30.6% vs SMA50; disparo largo cierre 30m >141 con volumen, invalidación bajo ~129); SPCX vigilar (rango 149.5-151.2; si rompe 151.8 con volumen, entrada con stop bajo 149); CIFR, IREN, CRWV descartar. Próximo: revisar ORCL/NET si siguen sobre stops; WOLF sobre 27.5."
+     },
+     "result": "Anotado."
+    },
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "NOK",
+        "verdict": "descartar",
+        "reason": "Subida +5.5% con volumen relativo 0.9x y sin base ni nivel a 1 ATR definido."
+       }
+      ]
+     },
+     "result": "Registrado: NOK. Pantalla evaluada."
+    }
+   ],
+   "orders": [],
+   "notes": [
+    "14:08 regular. Cuenta ~$100.93k, P&L hoy +$2.54k. Stops de venta verificados: MRVL 80 @151.98 stop 158 (6b7de8a2; último 174.13, ~13.8%, NO añadir); TSLA 39 @368.93 stop 352 (d1c5843d; último 374.47, ~14.5%, NO añadir); NET 20 @347 stop 338 (8ff8541c); ORCL 40 @112.49 stop 104 (7e76d954); WOLF 250 @28.99 stop 27.5 (df91c569; último 29.18, ~7.2%). Sin órdenes de compra abiertas. Sin operaciones nuevas. Pantalla: NVDA vigilar (137.82, -30.6% vs SMA50; disparo largo cierre 30m >141 con volumen, invalidación bajo ~129); SPCX vigilar (rango 149.5-151.2; si rompe 151.8 con volumen, entrada con stop "
+   ],
+   "research": [],
+   "cost": {
+    "usd": 0.007954,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.007954,
+      "calls": 4,
+      "tokens": 69489
+     }
+    }
+   },
+   "account": {
+    "equity": 100934.24,
+    "cash": 52979.31,
+    "buying_power": 334510.7,
+    "last_equity": 98390.05
+   },
+   "positions": 5
   }
  ],
- "spent_usd": 0.143795
+ "spent_usd": 0.151749
 }
