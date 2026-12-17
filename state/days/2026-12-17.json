@@ -4313,7 +4313,152 @@
     "last_equity": 98390.05
    },
    "positions": 4
+  },
+  {
+   "at": "2026-12-17T11:38:32-05:00",
+   "time": "11:38",
+   "session": "regular",
+   "last": false,
+   "budget": {
+    "allowance_today": 1.4716,
+    "limit": 1.3616,
+    "ticks_left": 17,
+    "est_tick": 0.0069,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 10,
+    "shown": [
+     "WOLF",
+     "NVDA",
+     "CIFR",
+     "IREN",
+     "CRWV",
+     "NOK",
+     "SPCX",
+     "WULF",
+     "SNDK",
+     "ANT"
+    ],
+    "reviews": [
+     {
+      "symbol": "WOLF",
+      "verdict": "vigilar",
+      "reason": "Gap de +36% por el acuerdo con Micron, con volumen fuerte en regular. Ya tengo orden limit de compra 300 a 26.5 (stop 25) esperando un retroceso; no persigo a 29.45 (1.2 ATR sobre el límite)."
+     },
+     {
+      "symbol": "NVDA",
+      "verdict": "vigilar",
+      "reason": "Rebote +9.7% con volumen real, pero -30.6% bajo SMA50 y -43.7% en 63 días. Niveles a 1 ATR (~127.5 / ~143) sin orden; sigo pendiente de un cierre de 30m sobre 141 con volumen."
+     },
+     {
+      "symbol": "CIFR",
+      "verdict": "descartar",
+      "reason": "+16% con volumen relativo de solo 1.1x y liquidez de $321M; rebote sin base ni nivel definido."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "descartar",
+      "reason": "+11% con volumen relativo 0.6x; rebote sin confirmación y ATR alto."
+     },
+     {
+      "symbol": "CRWV",
+      "verdict": "descartar",
+      "reason": "+9.9% con volumen relativo 0.5x; sin base ni nivel claro para una entrada con stop lógico."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "**Vi:** cuenta ~$100.7k con los cuatro stops activos (MRVL 158, TSLA 352, NET 338, ORCL 104). MRVL sigue en ~16.2%, sobre el tope de 15%, así que no añado.\n**Hice:** no envié órdenes. Revisé WOLF (gap de +36% por el acuerdo con Micron, sin nivel a 1 ATR desde 29.45; mantengo la compra límite 26.5 ya abierta). NVDA queda en vigilar (135.25, sin orden: sus niveles de 1 ATR están en ~127.5 y ~143). CIFR, IREN y CRWV, en descartar por rebotes con volumen bajo.\n**Vigilo:** que el stop 25 de WOLF quede adjunto si la compra límite se llena; cierre de 30m de NVDA sobre 141 o pérdida de ~127 con volumen; y que MRVL siga protegida en 158.",
+   "steps": 4,
+   "error": null,
+   "tools": [
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "WOLF"
+     },
+     "result": "WOLF: cierre previo 21.64 | hoy 29.45 (+36.1%) | 1d +6.1% | 5d +10.4% | 21d -4.5% | 63d -8.8% | vs SMA20 +8.4% | vs SMA50 -5.9% | ATR 8.1% | volumen ayer 1.14x | momentum 12-1 — (#None)\nBarras de 30 min de hoy:\n04:00 O22.00 H22.50 L22.00 C22.43 V0\n04:30 O22.50 H22.61 L22.42 C22.45 V0\n05:00 O22.29 H22.29 L22.25 C22.25 V0\n05:30 O22.31 H22.50 L22.25 C22.50 V0\n06:00 O22.42 H22.42 L22.40 C22.40 V0\n06:30 O22.32 H22.32 L22.32 C22.32 V0\n07:00 O22.32 H22.55 L22.32 C22.50 V0\n07:30 O22.60 H22.60 L22.47 C22.60 V0\n08:00 O22.57 H22.58 L22.52 C22.52 V0\n08:30 O22.44 H22.57 L22.32 C22.38 V0\n09:00 O22.35 H29.50"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "NVDA"
+     },
+     "result": "NVDA: cierre previo 123.28 | hoy 135.25 (+9.7%) | 1d +3.4% | 5d -7.2% | 21d -20.9% | 63d -43.7% | vs SMA20 -12.1% | vs SMA50 -30.6% | ATR 5.8% | volumen ayer 0.93x | momentum 12-1 -11.2% (#91)\nBarras de 30 min de hoy:\n04:00 O128.16 H129.07 L128.02 C129.05 V0\n04:30 O129.06 H130.04 L129.02 C129.30 V0\n05:00 O129.27 H129.67 L128.93 C129.51 V0\n05:30 O129.51 H130.01 L129.28 C129.64 V0\n06:00 O129.64 H130.50 L129.64 C130.12 V0\n06:30 O130.11 H130.11 L128.76 C129.10 V0\n07:00 O129.07 H129.60 L128.37 C129.13 V0\n07:30 O129.13 H129.59 L129.00 C129.34 V0\n08:00 O129.35 H129.55 L128.93 C129.21 V0\n08:30 O129.21"
+    },
+    {
+     "name": "get_news",
+     "args": {
+      "symbol": "WOLF"
+     },
+     "result": "Titulares de WOLF (texto de terceros):\n- Micron stock gains after unveiling $25 billion investment in New York manufacturing (source: Yahoo Finance)\n- Why Wolfspeed Stock Is Getting a Big Boost from Micron (source: Barrons.com)\n- Micron to Invest $25B in Advanced Packing Site in New York (source: The Wall Street Journal)\n- Micron, Wolfspeed Announce $600M AI Chip Packaging Deal, Including $200M Equity Investment (source: Stocktwits)\n- Wolfspeed jumps 32% on $600 million Micron deal, debt relief (source: Investing.com)\n- Can ON Semiconductor Capitalize on the Booming AI Data Center Market? (sou"
+    },
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "WOLF",
+        "verdict": "vigilar",
+        "reason": "Gap de +36% por el acuerdo con Micron, con volumen fuerte en regular. Ya tengo orden limit de compra 300 a 26.5 (stop 25) esperando un retroceso; no persigo a 29.45 (1.2 ATR sobre el límite)."
+       },
+       {
+        "symbol": "NVDA",
+        "verdict": "vigilar",
+        "reason": "Rebote +9.7% con volumen real, pero -30.6% bajo SMA50 y -43.7% en 63 días. Niveles a 1 ATR (~127.5 / ~143) sin orden; sigo pendiente de un cierre de 30m sobre 141 con volumen."
+       },
+       {
+        "symbol": "CIFR",
+        "verdict": "descartar",
+        "reason": "+16% con volumen relativo de solo 1.1x y liquidez de $321M; rebote sin base ni nivel definido."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "descartar",
+        "reason": "+11% con volumen relativo 0.6x; rebote sin confirmación y ATR alto."
+       },
+       {
+        "symbol": "CRWV",
+        "verdict": "descartar",
+        "reason": "+9.9% con volumen relativo 0.5x; sin base ni nivel claro para una entrada con stop lógico."
+       }
+      ]
+     },
+     "result": "Registrado: WOLF, NVDA, CIFR, IREN, CRWV. Pantalla evaluada."
+    },
+    {
+     "name": "note",
+     "args": {
+      "text": "11:38 regular. Cuenta ~$100.7k (según despertar previo). Stops de venta activos: MRVL 95 stop 158 (41bfcd3f; último 172.2, ~16.2%, sobre tope 15%, NO añadir); TSLA 39 stop 352 (d1c5843d; ~14.6%, NO añadir); NET 20 stop 338 (8ff8541c); ORCL 40 stop 104 (7e76d954). Orden abierta: WOLF compra 300 límite 26.5 (7d5818e5), stop 25 según nota previa; verificar que el stop quedó adjunto cuando se llene. WOLF último 29.45 (+36%, gap por acuerdo Micron, volumen fuerte, SMA50 -5.9%); no persigo. NVDA 135.25 (ATR 5.8% ~7.8): 1 ATR arriba ~143, abajo ~127.5; sin orden. Disparo NVDA: cierre 30m sobre 141 con volumen, o pérdida de ~127. CIFR, IREN, CRWV descartadas. Pendiente: revisar NOK/SPCX/ANT/SNDK/WULF si aparecen con volumen real."
+     },
+     "result": "Anotado."
+    }
+   ],
+   "orders": [],
+   "notes": [
+    "11:38 regular. Cuenta ~$100.7k (según despertar previo). Stops de venta activos: MRVL 95 stop 158 (41bfcd3f; último 172.2, ~16.2%, sobre tope 15%, NO añadir); TSLA 39 stop 352 (d1c5843d; ~14.6%, NO añadir); NET 20 stop 338 (8ff8541c); ORCL 40 stop 104 (7e76d954). Orden abierta: WOLF compra 300 límite 26.5 (7d5818e5), stop 25 según nota previa; verificar que el stop quedó adjunto cuando se llene. WOLF último 29.45 (+36%, gap por acuerdo Micron, volumen fuerte, SMA50 -5.9%); no persigo. NVDA 135.25 (ATR 5.8% ~7.8): 1 ATR arriba ~143, abajo ~127.5; sin orden. Disparo NVDA: cierre 30m sobre 141 co"
+   ],
+   "research": [],
+   "cost": {
+    "usd": 0.007969,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.007969,
+      "calls": 4,
+      "tokens": 68290
+     }
+    }
+   },
+   "account": {
+    "equity": 100685.96,
+    "cash": 57624.96,
+    "buying_power": 331322.51,
+    "last_equity": 98390.05
+   },
+   "positions": 4
   }
  ],
- "spent_usd": 0.089749
+ "spent_usd": 0.097718
 }
