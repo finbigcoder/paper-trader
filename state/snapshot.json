@@ -1,43 +1,57 @@
 {
- "updated_at": "2026-12-17T12:08:30-05:00",
+ "updated_at": "2026-12-17T12:38:35-05:00",
  "broker": "Alpaca paper",
  "account": {
-  "equity": 100748.82,
+  "equity": 100778.76,
   "cash": 60226.81,
-  "buying_power": 334669.25,
+  "buying_power": 342707.29,
   "last_equity": 98390.05
  },
  "positions": {
   "MRVL": {
    "qty": 80.0,
    "avg_price": 151.976526,
-   "price": 173.465,
-   "market_value": 13877.2,
-   "unrealized_pl": 1719.07792
+   "price": 173.61,
+   "market_value": 13888.8,
+   "unrealized_pl": 1730.67792
   },
   "NET": {
    "qty": 20.0,
    "avg_price": 347.0,
-   "price": 359.91,
-   "market_value": 7198.2,
-   "unrealized_pl": 258.2
+   "price": 360.14,
+   "market_value": 7202.8,
+   "unrealized_pl": 262.8
   },
   "ORCL": {
    "qty": 40.0,
    "avg_price": 112.49,
-   "price": 118.99,
-   "market_value": 4759.6,
-   "unrealized_pl": 260.0
+   "price": 119.465,
+   "market_value": 4778.6,
+   "unrealized_pl": 279.0
   },
   "TSLA": {
    "qty": 39.0,
    "avg_price": 368.92641,
-   "price": 376.59,
-   "market_value": 14687.01,
-   "unrealized_pl": 298.88001
+   "price": 376.455,
+   "market_value": 14681.745,
+   "unrealized_pl": 293.61501
   }
  },
  "orders": [
+  {
+   "id": "6b7de8a2-3afe-4ad0-b24f-7705217d26f0",
+   "submitted_at": "2026-12-17T17:38:58.151611+00:00",
+   "symbol": "MRVL",
+   "limit_price": null,
+   "stop_price": 158.0,
+   "extended_hours": false,
+   "side": "sell",
+   "type": "stop",
+   "qty": 80.0,
+   "filled_qty": 0.0,
+   "filled_avg_price": null,
+   "status": "new"
+  },
   {
    "id": "9de507c2-ac2f-44e8-a2fb-5ecc59d821f2",
    "submitted_at": "2026-12-17T17:08:58.780302+00:00",
@@ -64,7 +78,7 @@
    "qty": 300.0,
    "filled_qty": 0.0,
    "filled_avg_price": null,
-   "status": "new"
+   "status": "canceled"
   },
   {
    "id": "b2b21fef-c637-446a-8cd1-413f7ad492e6",
@@ -78,7 +92,7 @@
    "qty": 300.0,
    "filled_qty": 0.0,
    "filled_avg_price": null,
-   "status": "held"
+   "status": "canceled"
   },
   {
    "id": "41bfcd3f-e775-4dc7-8f54-77988dcc1765",
