@@ -1,61 +1,54 @@
 {
- "updated_at": "2026-12-18T11:38:50-05:00",
+ "updated_at": "2026-12-18T12:09:02-05:00",
  "broker": "Alpaca paper",
  "account": {
-  "equity": 102038.76,
-  "cash": 57135.03,
-  "buying_power": 306119.81,
+  "equity": 102245.18,
+  "cash": 42112.19,
+  "buying_power": 324603.2,
   "last_equity": 101350.91
  },
  "positions": {
   "MRVL": {
    "qty": 80.0,
    "avg_price": 151.9815,
-   "price": 173.285,
-   "market_value": 13862.8,
-   "unrealized_pl": 1704.28
-  },
-  "MU": {
-   "qty": -19.0,
-   "avg_price": 777.325789,
-   "price": 789.0475,
-   "market_value": -14991.9025,
-   "unrealized_pl": -222.712509
+   "price": 174.7301,
+   "market_value": 13978.408,
+   "unrealized_pl": 1819.888
   },
   "NET": {
    "qty": 20.0,
    "avg_price": 347.0,
-   "price": 382.37,
-   "market_value": 7647.4,
-   "unrealized_pl": 707.4
+   "price": 380.74,
+   "market_value": 7614.8,
+   "unrealized_pl": 674.8
   },
   "ORCL": {
    "qty": 40.0,
    "avg_price": 112.49,
-   "price": 120.605,
-   "market_value": 4824.2,
-   "unrealized_pl": 324.6
+   "price": 120.64,
+   "market_value": 4825.6,
+   "unrealized_pl": 326.0
   },
   "SPCX": {
    "qty": 70.0,
    "avg_price": 151.62,
-   "price": 151.3,
-   "market_value": 10591.0,
-   "unrealized_pl": -22.4
+   "price": 150.03,
+   "market_value": 10502.1,
+   "unrealized_pl": -111.3
   },
   "TSLA": {
    "qty": 39.0,
    "avg_price": 368.92641,
-   "price": 390.07,
-   "market_value": 15212.73,
-   "unrealized_pl": 824.60001
+   "price": 391.6001,
+   "market_value": 15272.4039,
+   "unrealized_pl": 884.27391
   },
   "WOLF": {
    "qty": 250.0,
    "avg_price": 28.99,
-   "price": 31.03,
-   "market_value": 7757.5,
-   "unrealized_pl": 510.0
+   "price": 31.7587,
+   "market_value": 7939.675,
+   "unrealized_pl": 692.175
   }
  },
  "orders": [
@@ -83,9 +76,9 @@
    "side": "buy",
    "type": "stop",
    "qty": 19.0,
-   "filled_qty": 0.0,
-   "filled_avg_price": null,
-   "status": "new"
+   "filled_qty": 19.0,
+   "filled_avg_price": 790.675789,
+   "status": "filled"
   },
   {
    "id": "3cf12ee4-5f8e-4147-93e4-bc0ed46a10ff",
