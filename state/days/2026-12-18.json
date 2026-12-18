@@ -3121,7 +3121,230 @@
     "last_equity": 101350.91
    },
    "positions": 6
+  },
+  {
+   "at": "2026-12-18T08:08:30-05:00",
+   "time": "08:08",
+   "session": "pre",
+   "last": false,
+   "budget": {
+    "allowance_today": 1.675,
+    "limit": 1.5396,
+    "ticks_left": 24,
+    "est_tick": 0.0059,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 14,
+    "shown": [
+     "SNDK",
+     "CRWV",
+     "IREN",
+     "CIFR",
+     "ANT",
+     "NOK",
+     "NVDA",
+     "WULF",
+     "SOFI",
+     "AAPL",
+     "NU",
+     "BAC",
+     "AMZN",
+     "CSCO"
+    ],
+    "reviews": [
+     {
+      "symbol": "SNDK",
+      "verdict": "vigilar",
+      "reason": "Pre-market 91.4, -5.8%. Plan: compra limitada con stop ~93 solo si recupera 96 con volumen en regular. Sin nivel activo ahora."
+     },
+     {
+      "symbol": "NVDA",
+      "verdict": "vigilar",
+      "reason": "Pre-market ~136, debajo de 141. Plan: cierre 30m sobre 141 con volumen para compra limitada 141-142, stop 129-130."
+     },
+     {
+      "symbol": "CRWV",
+      "verdict": "descartar",
+      "reason": "Sin nivel claro ni volumen confirmado; ya descartada en despertares previos."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "descartar",
+      "reason": "Movimiento pequeño sin nivel definido; riesgo de salto en pre-market."
+     },
+     {
+      "symbol": "CIFR",
+      "verdict": "descartar",
+      "reason": "Precio bajo y volátil, sin nivel técnico ni confirmación de volumen."
+     },
+     {
+      "symbol": "ANT",
+      "verdict": "descartar",
+      "reason": "+1.7% sin setup claro; no persigo movimiento sin nivel."
+     },
+     {
+      "symbol": "NOK",
+      "verdict": "descartar",
+      "reason": "-1.6% sin catalizador ni nivel operable."
+     },
+     {
+      "symbol": "WULF",
+      "verdict": "descartar",
+      "reason": "-1.1% sin nivel ni volumen confirmado."
+     },
+     {
+      "symbol": "SOFI",
+      "verdict": "descartar",
+      "reason": "-1.0% sin setup; no hay nivel de entrada claro."
+     },
+     {
+      "symbol": "NU",
+      "verdict": "descartar",
+      "reason": "-0.3%, sin movimiento relevante ni nivel."
+     },
+     {
+      "symbol": "BAC",
+      "verdict": "descartar",
+      "reason": "+0.3%, movimiento plano; no aporta setup."
+     },
+     {
+      "symbol": "AMZN",
+      "verdict": "descartar",
+      "reason": "+0.1%, sin nivel operable hoy."
+     },
+     {
+      "symbol": "CSCO",
+      "verdict": "descartar",
+      "reason": "+0.1%, sin nivel ni catalizador."
+     },
+     {
+      "symbol": "AAPL",
+      "verdict": "descartar",
+      "reason": "+0.3%, sin setup; large cap sin nivel."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "**Vi:** Los seis stops de venta siguen en órdenes abiertas (MRVL 158, TSLA 352, SPCX 147.5, NET 338, ORCL 104, WOLF 27.5). NVDA está en 136.08 (-1.2%), debajo de 141. SNDK está en 90.97 (-5.8%), debajo de 96. Ninguna de las dos cumple su condición.\n**Hice:** No envié órdenes. En pre-market no hay nivel de entrada ejecutable y el stop no se adjunta fuera de horario. Evalué la pantalla: SNDK y NVDA en vigilar, y las otras 12 en descartar, cada una con razón.\n**Vigilo:** En la apertura, NVDA (cierre de 30m sobre 141 con volumen para compra limitada 141-142, stop 129-130), SNDK (recuperar 96 con volumen para compra con stop ~93) y SPCX (a ~2.5% de su stop 147.5). No repito nota porque el precio y el plan no cambiaron.",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "NVDA"
+     },
+     "result": "NVDA: cierre previo 137.77 | hoy 136.08 (-1.2%) | 1d +11.8% | 5d +9.7% | 21d -11.2% | 63d -37.9% | vs SMA20 -1.3% | vs SMA50 -21.6% | ATR 5.6% | volumen ayer 1.18x | momentum 12-1 -12.3% (#92)\nBarras de 30 min de hoy:\n04:00 O134.65 H135.84 L134.50 C135.83 V0\n04:30 O135.88 H136.45 L135.62 C135.89 V0\n05:00 O135.89 H135.94 L135.25 C135.53 V0\n05:30 O135.50 H136.05 L135.42 C135.73 V0\n06:00 O135.40 H136.06 L135.10 C135.70 V0\n06:30 O135.68 H136.91 L135.62 C136.80 V0\n07:00 O136.79 H137.63 L136.47 C137.25 V0\n07:30 O137.21 H137.51 L136.37 C136.55 V0\n08:00 O136.54 H136.55 L135.94 C136.08 V0"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "SNDK"
+     },
+     "result": "SNDK: cierre previo 96.55 | hoy 90.97 (-5.8%) | 1d +4.9% | 5d +13.0% | 21d -3.1% | 63d -56.9% | vs SMA20 +8.6% | vs SMA50 -21.7% | ATR 9.3% | volumen ayer 0.94x | momentum 12-1 — (#None)\nBarras de 30 min de hoy:\n04:00 O90.70 H91.75 L90.66 C91.50 V0\n04:30 O91.50 H91.72 L91.02 C91.44 V0\n05:00 O91.38 H91.49 L90.85 C91.11 V0\n05:30 O91.05 H91.43 L90.75 C90.96 V0\n06:00 O90.93 H91.35 L90.67 C91.07 V0\n06:30 O91.11 H91.67 L90.96 C91.64 V0\n07:00 O91.61 H92.08 L91.38 C91.90 V0\n07:30 O91.84 H91.93 L91.21 C91.21 V0\n08:00 O91.24 H91.27 L90.76 C90.97 V0"
+    },
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "SNDK",
+        "verdict": "vigilar",
+        "reason": "Pre-market 91.4, -5.8%. Plan: compra limitada con stop ~93 solo si recupera 96 con volumen en regular. Sin nivel activo ahora."
+       },
+       {
+        "symbol": "NVDA",
+        "verdict": "vigilar",
+        "reason": "Pre-market ~136, debajo de 141. Plan: cierre 30m sobre 141 con volumen para compra limitada 141-142, stop 129-130."
+       },
+       {
+        "symbol": "CRWV",
+        "verdict": "descartar",
+        "reason": "Sin nivel claro ni volumen confirmado; ya descartada en despertares previos."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "descartar",
+        "reason": "Movimiento pequeño sin nivel definido; riesgo de salto en pre-market."
+       },
+       {
+        "symbol": "CIFR",
+        "verdict": "descartar",
+        "reason": "Precio bajo y volátil, sin nivel técnico ni confirmación de volumen."
+       },
+       {
+        "symbol": "ANT",
+        "verdict": "descartar",
+        "reason": "+1.7% sin setup claro; no persigo movimiento sin nivel."
+       },
+       {
+        "symbol": "NOK",
+        "verdict": "descartar",
+        "reason": "-1.6% sin catalizador ni nivel operable."
+       },
+       {
+        "symbol": "WULF",
+        "verdict": "descartar",
+        "reason": "-1.1% sin nivel ni volumen confirmado."
+       },
+       {
+        "symbol": "SOFI",
+        "verdict": "descartar",
+        "reason": "-1.0% sin setup; no hay nivel de entrada claro."
+       },
+       {
+        "symbol": "NU",
+        "verdict": "descartar",
+        "reason": "-0.3%, sin movimiento relevante ni nivel."
+       },
+       {
+        "symbol": "BAC",
+        "verdict": "descartar",
+        "reason": "+0.3%, movimiento plano; no aporta setup."
+       },
+       {
+        "symbol": "AMZN",
+        "verdict": "descartar",
+        "reason": "+0.1%, sin nivel operable hoy."
+       },
+       {
+        "symbol": "CSCO",
+        "verdict": "descartar",
+        "reason": "+0.1%, sin nivel ni catalizador."
+       },
+       {
+        "symbol": "AAPL",
+        "verdict": "descartar",
+        "reason": "+0.3%, sin setup; large cap sin nivel."
+       }
+      ]
+     },
+     "result": "Registrado: SNDK, NVDA, CRWV, IREN, CIFR, ANT, NOK, WULF, SOFI, NU, BAC, AMZN, CSCO, AAPL. Pantalla evaluada."
+    }
+   ],
+   "orders": [],
+   "notes": [],
+   "research": [],
+   "cost": {
+    "usd": 0.00351,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.00351,
+      "calls": 2,
+      "tokens": 27954
+     }
+    }
+   },
+   "account": {
+    "equity": 100907.75,
+    "cash": 42365.84,
+    "buying_power": 321701.3,
+    "last_equity": 101350.91
+   },
+   "positions": 6
   }
  ],
- "spent_usd": 0.027651
+ "spent_usd": 0.031161
 }
