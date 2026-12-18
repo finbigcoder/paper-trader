@@ -2407,7 +2407,156 @@
     "last_equity": 101350.91
    },
    "positions": 6
+  },
+  {
+   "at": "2026-12-18T06:08:32-05:00",
+   "time": "06:08",
+   "session": "pre",
+   "last": false,
+   "budget": {
+    "allowance_today": 1.6908,
+    "limit": 1.4783,
+    "ticks_left": 28,
+    "est_tick": 0.0079,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 14,
+    "shown": [
+     "SNDK",
+     "IREN",
+     "CRWV",
+     "CIFR",
+     "ANT",
+     "WULF",
+     "NVDA",
+     "NOK",
+     "SOFI",
+     "AAPL",
+     "CSCO",
+     "NU",
+     "AMZN",
+     "BAC"
+    ],
+    "reviews": [
+     {
+      "symbol": "SNDK",
+      "verdict": "vigilar",
+      "reason": "Pre 90.77 (-6%). Sin cambio de plan: compra limitada con stop ~93 solo si recupera 96 con volumen en regular. Hoy no hay nivel."
+     },
+     {
+      "symbol": "NVDA",
+      "verdict": "vigilar",
+      "reason": "Pre 135.58 (-1.6%). Plan: solo si la barra de 30m cierra sobre 141 con volumen, compra limitada 141-142 con stop 129-130 y riesgo de 0.5-1% de la cuenta."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "descartar",
+      "reason": "-3% sin nivel técnico claro ni volumen confirmado; sector mineros/IA muy volátil."
+     },
+     {
+      "symbol": "CRWV",
+      "verdict": "descartar",
+      "reason": "-2.8%, sin nivel definido; cae con el sector IA y el stop lógico quedaría demasiado ancho."
+     },
+     {
+      "symbol": "CIFR",
+      "verdict": "descartar",
+      "reason": "-2.4% en un minero de $7, spread y volatilidad altos; sin setup."
+     },
+     {
+      "symbol": "ANT",
+      "verdict": "descartar",
+      "reason": "+2.1% en pre-market sin catalizador ni nivel; perseguir un salto pre-market no es setup."
+     },
+     {
+      "symbol": "WULF",
+      "verdict": "descartar",
+      "reason": "-2% en minero de $10, sin nivel ni volumen confirmado."
+     },
+     {
+      "symbol": "NOK",
+      "verdict": "descartar",
+      "reason": "-1.1% en $8, sin catalizador ni nivel técnico definido."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "Resumen 06:08 (pre-market):\n- **Vi:** los seis stops de venta siguen activos (MRVL 158, TSLA 352, SPCX 147.5, NET 338, ORCL 104, WOLF 27.5). Cuenta ~$100.5k, P&L de hoy -$804. NVDA en 135.58 y SNDK en 90.77, sin cambios relevantes frente al último despertar.\n- **Hice:** no envié órdenes; en pre-market no hay niveles de entrada ejecutables. Evalué la pantalla: SNDK y NVDA en vigilar, y IREN, CRWV, CIFR, ANT, WULF y NOK en descartar, cada una con su razón.\n- **Vigilo en la apertura:** NVDA (cierre de 30m sobre 141 con volumen para compra limitada 141-142, stop 129-130), SNDK (recuperar 96 con volumen para compra con stop ~93) y SPCX (a ~2.5% de su stop 147.5). No repito nota porque el plan no cambió.",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "SNDK",
+        "verdict": "vigilar",
+        "reason": "Pre 90.77 (-6%). Sin cambio de plan: compra limitada con stop ~93 solo si recupera 96 con volumen en regular. Hoy no hay nivel."
+       },
+       {
+        "symbol": "NVDA",
+        "verdict": "vigilar",
+        "reason": "Pre 135.58 (-1.6%). Plan: solo si la barra de 30m cierra sobre 141 con volumen, compra limitada 141-142 con stop 129-130 y riesgo de 0.5-1% de la cuenta."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "descartar",
+        "reason": "-3% sin nivel técnico claro ni volumen confirmado; sector mineros/IA muy volátil."
+       },
+       {
+        "symbol": "CRWV",
+        "verdict": "descartar",
+        "reason": "-2.8%, sin nivel definido; cae con el sector IA y el stop lógico quedaría demasiado ancho."
+       },
+       {
+        "symbol": "CIFR",
+        "verdict": "descartar",
+        "reason": "-2.4% en un minero de $7, spread y volatilidad altos; sin setup."
+       },
+       {
+        "symbol": "ANT",
+        "verdict": "descartar",
+        "reason": "+2.1% en pre-market sin catalizador ni nivel; perseguir un salto pre-market no es setup."
+       },
+       {
+        "symbol": "WULF",
+        "verdict": "descartar",
+        "reason": "-2% en minero de $10, sin nivel ni volumen confirmado."
+       },
+       {
+        "symbol": "NOK",
+        "verdict": "descartar",
+        "reason": "-1.1% en $8, sin catalizador ni nivel técnico definido."
+       }
+      ]
+     },
+     "result": "Registrado: SNDK, NVDA, IREN, CRWV, CIFR, ANT, WULF, NOK. Pantalla evaluada."
+    }
+   ],
+   "orders": [],
+   "notes": [],
+   "research": [],
+   "cost": {
+    "usd": 0.002979,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.002979,
+      "calls": 2,
+      "tokens": 23865
+     }
+    }
+   },
+   "account": {
+    "equity": 100547.12,
+    "cash": 42365.84,
+    "buying_power": 320720.24,
+    "last_equity": 101350.91
+   },
+   "positions": 6
   }
  ],
- "spent_usd": 0.013307
+ "spent_usd": 0.016286
 }
