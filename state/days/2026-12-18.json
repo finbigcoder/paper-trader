@@ -2150,7 +2150,145 @@
     "last_equity": 101350.91
    },
    "positions": 6
+  },
+  {
+   "at": "2026-12-18T05:08:35-05:00",
+   "time": "05:08",
+   "session": "pre",
+   "last": false,
+   "budget": {
+    "allowance_today": 1.6971,
+    "limit": 1.4487,
+    "ticks_left": 30,
+    "est_tick": 0.0086,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 14,
+    "shown": [
+     "SNDK",
+     "IREN",
+     "CRWV",
+     "CIFR",
+     "WULF",
+     "NVDA",
+     "ANT",
+     "NOK",
+     "SOFI",
+     "AAPL",
+     "AMZN",
+     "CSCO",
+     "NU",
+     "BAC"
+    ],
+    "reviews": [
+     {
+      "symbol": "SNDK",
+      "verdict": "vigilar",
+      "reason": "Pre-market 91.14 (-5.6%) tras una subida fuerte. Solo entro si recupera 96 con volumen en regular, con compra limitada y stop ~93, tamaño chico."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "descartar",
+      "reason": "-3% sin nivel técnico claro ni volumen relativo confirmado; spread y riesgo de salto altos para el stop que requeriría."
+     },
+     {
+      "symbol": "CRWV",
+      "verdict": "descartar",
+      "reason": "-2.9% en pre-market sin nivel de entrada definido; el movimiento viene de un salto previo y no hay confirmación de volumen."
+     },
+     {
+      "symbol": "CIFR",
+      "verdict": "descartar",
+      "reason": "Precio ~7 con -2.4%, volatilidad alta y sin setup ni nivel; no compensa el riesgo de stop."
+     },
+     {
+      "symbol": "WULF",
+      "verdict": "descartar",
+      "reason": "-2% en pre-market, sin nivel ni volumen relativo; no hay setup operable con riesgo definido."
+     },
+     {
+      "symbol": "NVDA",
+      "verdict": "vigilar",
+      "reason": "Pre-market 135.35 (-1.8%). Plan: solo si la barra de 30m cierra sobre 141 con volumen, compra limitada 141-142 con stop 129-130 y riesgo 0.5-1% de la cuenta."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "**Vi:** los seis stops de venta siguen activos (MRVL 158, TSLA 352, SPCX 147.5, NET 338, ORCL 104, WOLF 27.5). Cuenta en ~$100.6k, P&L de hoy -$774 y SPY -0.6% en pre-market.\n**Hice:** no envié órdenes; en pre-market no hay niveles de entrada ejecutables. Evalué la pantalla: SNDK y NVDA en vigilar con planes de regular; IREN, CRWV, CIFR y WULF en descartar por falta de nivel o volumen confirmado.\n**Vigilo:** en la apertura, NVDA (cierre de 30m sobre 141 con volumen para compra limitada 141-142, stop 129-130), SNDK (recuperar 96 para compra con stop ~93) y SPCX (a ~2.5% de su stop 147.5).",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "SNDK",
+        "verdict": "vigilar",
+        "reason": "Pre-market 91.14 (-5.6%) tras una subida fuerte. Solo entro si recupera 96 con volumen en regular, con compra limitada y stop ~93, tamaño chico."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "descartar",
+        "reason": "-3% sin nivel técnico claro ni volumen relativo confirmado; spread y riesgo de salto altos para el stop que requeriría."
+       },
+       {
+        "symbol": "CRWV",
+        "verdict": "descartar",
+        "reason": "-2.9% en pre-market sin nivel de entrada definido; el movimiento viene de un salto previo y no hay confirmación de volumen."
+       },
+       {
+        "symbol": "CIFR",
+        "verdict": "descartar",
+        "reason": "Precio ~7 con -2.4%, volatilidad alta y sin setup ni nivel; no compensa el riesgo de stop."
+       },
+       {
+        "symbol": "WULF",
+        "verdict": "descartar",
+        "reason": "-2% en pre-market, sin nivel ni volumen relativo; no hay setup operable con riesgo definido."
+       },
+       {
+        "symbol": "NVDA",
+        "verdict": "vigilar",
+        "reason": "Pre-market 135.35 (-1.8%). Plan: solo si la barra de 30m cierra sobre 141 con volumen, compra limitada 141-142 con stop 129-130 y riesgo 0.5-1% de la cuenta."
+       }
+      ]
+     },
+     "result": "Registrado: SNDK, IREN, CRWV, CIFR, WULF, NVDA. Pantalla evaluada."
+    },
+    {
+     "name": "note",
+     "args": {
+      "text": "18-dic 05:08 pre-market. Los seis stops de venta confirmados en órdenes abiertas: MRVL 158, TSLA 352, SPCX 147.5, NET 338, ORCL 104, WOLF 27.5. Cuenta ~$100.6k, P&L hoy -$774, SPY -0.6%. Sin cambios de precio o nivel relevantes frente a la nota de 04:38. Plan sin cambios: NVDA compra limitada 141-142 con stop 129-130 solo si la barra de 30m cierra sobre 141 con volumen; SNDK compra limitada con stop ~93 si recupera 96 con volumen. SPCX a ~2.5% de su stop 147.5: vigilar en apertura."
+     },
+     "result": "Anotado."
+    }
+   ],
+   "orders": [],
+   "notes": [
+    "18-dic 05:08 pre-market. Los seis stops de venta confirmados en órdenes abiertas: MRVL 158, TSLA 352, SPCX 147.5, NET 338, ORCL 104, WOLF 27.5. Cuenta ~$100.6k, P&L hoy -$774, SPY -0.6%. Sin cambios de precio o nivel relevantes frente a la nota de 04:38. Plan sin cambios: NVDA compra limitada 141-142 con stop 129-130 solo si la barra de 30m cierra sobre 141 con volumen; SNDK compra limitada con stop ~93 si recupera 96 con volumen. SPCX a ~2.5% de su stop 147.5: vigilar en apertura."
+   ],
+   "research": [],
+   "cost": {
+    "usd": 0.002947,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.002947,
+      "calls": 2,
+      "tokens": 22610
+     }
+    }
+   },
+   "account": {
+    "equity": 100575.66,
+    "cash": 42365.84,
+    "buying_power": 320788.91,
+    "last_equity": 101350.91
+   },
+   "positions": 6
   }
  ],
- "spent_usd": 0.007571
+ "spent_usd": 0.010518
 }
