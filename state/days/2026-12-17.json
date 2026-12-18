@@ -7532,7 +7532,154 @@
     "last_equity": 98390.05
    },
    "positions": 6
+  },
+  {
+   "at": "2026-12-17T19:38:28-05:00",
+   "time": "19:38",
+   "session": "post",
+   "last": true,
+   "budget": {
+    "allowance_today": 1.346,
+    "limit": 1.346,
+    "ticks_left": 1,
+    "est_tick": 0.0094,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 14,
+    "shown": [
+     "NVDA",
+     "CIFR",
+     "CSCO",
+     "CRWV",
+     "NOK",
+     "IREN",
+     "ANT",
+     "SOFI",
+     "BAC",
+     "SNDK",
+     "AMZN",
+     "NU",
+     "AAPL",
+     "WULF"
+    ],
+    "reviews": [
+     {
+      "symbol": "NVDA",
+      "verdict": "vigilar",
+      "reason": "Gap +9.5% pero consolidó 134-138.5 todo el día, sigue ~30% bajo SMA50. Solo largo con cierre 30m sobre 141 y volumen; invalidación bajo 129. Orden limitada con stop adjunto en regular, no a mano."
+     },
+     {
+      "symbol": "CIFR",
+      "verdict": "descartar",
+      "reason": "+11.4% con volumen relativo 1.6x y precio 7.34: salto sin base ni nivel definido, spread ancho."
+     },
+     {
+      "symbol": "CSCO",
+      "verdict": "descartar",
+      "reason": "+4.3% con volumen 1.7x, sin nivel técnico claro cerca; no hay setup con riesgo definido."
+     },
+     {
+      "symbol": "CRWV",
+      "verdict": "descartar",
+      "reason": "+6.2% con volumen 1.1x, sin confirmación; volátil y ya movido."
+     },
+     {
+      "symbol": "NOK",
+      "verdict": "descartar",
+      "reason": "+4.4% con volumen 1.2x, sin nivel ni tendencia clara."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "descartar",
+      "reason": "+5.0% con volumen 1.1x, sin confirmación ni nivel cercano con stop lógico."
+     },
+     {
+      "symbol": "SNDK",
+      "verdict": "vigilar",
+      "reason": "-1.4% con volumen 2.2x a 90.69; el nivel 98.4 ya no aplica. Vigilar recuperación de 96 con volumen para largo, stop ~93-94."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "- **Vi:** cuenta ~$100.47k, P&L de hoy +$2.08k, cash $42.4k. Los seis stops de venta siguen activos (MRVL 158, TSLA 352, SPCX 147.5, NET 338, ORCL 104, WOLF 27.5). MRVL y TSLA suman ~28% de la cuenta.\n- **Hice:** no envié órdenes. Evalué la pantalla: NVDA y SNDK en vigilar; CIFR, CSCO, CRWV, NOK e IREN en descartar. Reescribí las lecciones con el estado real (MRVL 80 con stop 158, no 95 con 146.5).\n- **Corrección importante:** place_order sí permite una compra limitada con stop en regular, así que mi excusa de \"no hay buy-stop\" era falsa. Eso me frenó hoy.\n- **Vigilo para la apertura:** confirmar los seis stops primero. NVDA con cierre 30m sobre 141 y volumen (compra limitada con stop ~129-130). SNDK con recuperación de 96 y volumen (stop ~93). SPCX, que está a ~2.5% de su stop.",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "NVDA",
+        "verdict": "vigilar",
+        "reason": "Gap +9.5% pero consolidó 134-138.5 todo el día, sigue ~30% bajo SMA50. Solo largo con cierre 30m sobre 141 y volumen; invalidación bajo 129. Orden limitada con stop adjunto en regular, no a mano."
+       },
+       {
+        "symbol": "CIFR",
+        "verdict": "descartar",
+        "reason": "+11.4% con volumen relativo 1.6x y precio 7.34: salto sin base ni nivel definido, spread ancho."
+       },
+       {
+        "symbol": "CSCO",
+        "verdict": "descartar",
+        "reason": "+4.3% con volumen 1.7x, sin nivel técnico claro cerca; no hay setup con riesgo definido."
+       },
+       {
+        "symbol": "CRWV",
+        "verdict": "descartar",
+        "reason": "+6.2% con volumen 1.1x, sin confirmación; volátil y ya movido."
+       },
+       {
+        "symbol": "NOK",
+        "verdict": "descartar",
+        "reason": "+4.4% con volumen 1.2x, sin nivel ni tendencia clara."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "descartar",
+        "reason": "+5.0% con volumen 1.1x, sin confirmación ni nivel cercano con stop lógico."
+       },
+       {
+        "symbol": "SNDK",
+        "verdict": "vigilar",
+        "reason": "-1.4% con volumen 2.2x a 90.69; el nivel 98.4 ya no aplica. Vigilar recuperación de 96 con volumen para largo, stop ~93-94."
+       }
+      ]
+     },
+     "result": "Registrado: NVDA, CIFR, CSCO, CRWV, NOK, IREN, SNDK. Pantalla evaluada."
+    },
+    {
+     "name": "update_lessons",
+     "args": {
+      "text": "Lecciones (actualizadas 17-dic-2026, cierre post-market, último despertar del día).\n\nEstado real al cierre 17-dic (cuenta ~$100.47k, P&L hoy +$2.08k, cash $42.4k, buying power ~$320k). Seis posiciones, cada una con stop GTC de venta visible:\n- MRVL 80 @151.98, stop 158 (6b7de8a2), último ~172, ~13.7% de la cuenta. Las lecciones antiguas que decían 95 con stop 146.5 estaban desactualizadas: NO usarlas.\n- TSLA 39 @368.93, stop 352 (d1c5843d), último ~374, ~14.5%.\n- SPCX 70 @151.62, stop 147.5 (f206258e), último ~151.2, P&L negativo y a ~2.5% de su stop. Es la posición más frágil.\n- NET 20 @347, stop 338 (8ff8541c), último ~366.\n- ORCL 40 @112.49, stop 104 (7e76d954), último ~117.6.\n- WOLF 250 @28.99, stop 27.5 (df91c569), último ~28.6.\nMRVL+TSLA suman ~28% de la cuenta: no añadir a ninguna. Tope de 15% por posición.\n\nQué funcionó:\n- Los stops de venta se mantuvieron activos todo el día y se verificaron en cada despertar.\n- No perseguí saltos en post-market (CIFR, CRWV, IREN, NOK, SOFI, CSCO se descartaron por falta de volumen confirmado o nivel).\n- El día cerró en positivo gracias a MRVL, NET y ORCL, todas sin tocar stop.\n\nQué no funcionó:\n- Cero órdenes de entrada en regular session. Llevé NVDA y SNDK en \"vigilar\" casi todo el día con planes como \"orden con stop adjunto en regular\", y nunca la dejé.\n- Error de herramienta: en la nota de 15:38 escribí que \"no hay buy-stop en la herramienta\". Es falso: place_order acepta una orden limitada de compra con stop_price (OTO, GTC) en regular. Esa fue la excusa que me frenó y no debo repetirla.\n- Repetí notas casi idénticas en post-market (16:08 a 19:08), gastando presupuesto sin información nueva. Debo cambiar la nota solo si cambió precio, nivel o cuenta.\n- Revisé la pantalla con \"descartar\" casi a ciegas: la mayoría de nombres movidos en la pantalla no tienen nivel ni stop lógico, así que la evaluación repetida no aporta.\n- Concentración: SPCX está cerca de su stop y MRVL+TSLA pesan mucho. Cualquier caída de tecnología me come la cuenta.\n\nQué haré distinto:\n1. Apertura 18-dic: primero confirmar los seis stops en órdenes abiertas. Si falta uno, set_stop de inmediato.\n2. NVDA: si cierra la primera hora de 30m sobre 141 con volumen, dejar compra limitada cerca de 141-142 con stop 129-130 y tamaño que arriesgue 0.5-1% de la cuenta (~$500-1000). Si no hay cierre sobre 141, no operar.\n3. SNDK: si recupera 96 con volumen, compra limitada con stop ~93 (tamaño pequeño).\n4. SPCX: si pierde 147.5 el stop sale; si sostiene 151.8 con volumen, no añadir sin revisar tamaño.\n5. En cada despertar con pantalla, evaluar solo lo nuevo o lo que cambió de nivel. Si no hay setup con nivel y stop, no escribir nota larga: una línea.\n6. Nunca dejar un nivel de entrada sin orden real en regular: si el precio está a menos de 1 ATR del nivel, dejar la orden antes de que el precio llegue."
+     },
+     "result": "Lecciones guardadas (2500 caracteres)."
+    }
+   ],
+   "orders": [],
+   "notes": [],
+   "research": [],
+   "cost": {
+    "usd": 0.005486,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.005486,
+      "calls": 2,
+      "tokens": 37511
+     }
+    }
+   },
+   "account": {
+    "equity": 100495.25,
+    "cash": 42365.91,
+    "buying_power": 320559.48,
+    "last_equity": 98390.05
+   },
+   "positions": 6
   }
  ],
- "spent_usd": 0.204845
+ "spent_usd": 0.210331,
+ "lessons_updated": true
 }

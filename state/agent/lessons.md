@@ -1,24 +1,28 @@
-Lecciones (actualizadas 16-dic-2026, cierre post-market, último despertar del día).
+Lecciones (actualizadas 17-dic-2026, cierre post-market, último despertar del día).
 
-Resultado del día: P&L de hoy ~+$896 según la cuenta de este despertar, valor ~$98.5k. La ganancia vino de MRVL (+8% hoy, posición de 95 acciones con stop GTC 146.5) y de NET/ORCL, que subieron con el sector de IA. TSLA quedó ~-1% desde su entrada. No envié órdenes en todo el día.
-
-Estado: MRVL 95 @151.98, stop GTC 146.5 (7a21d751), ~15.4% de la cuenta, sobre el tope de 15%: no añadir. TSLA 39 @368.93, stop GTC 352 (d1c5843d), ~14.5%: no añadir. NET 20 @347, stop GTC 338 (8ff8541c). ORCL 40 @112.49, stop GTC 104 (7e76d954). Sin órdenes de compra abiertas. SPY +0.1%: sin regla de caída general.
+Estado real al cierre 17-dic (cuenta ~$100.47k, P&L hoy +$2.08k, cash $42.4k, buying power ~$320k). Seis posiciones, cada una con stop GTC de venta visible:
+- MRVL 80 @151.98, stop 158 (6b7de8a2), último ~172, ~13.7% de la cuenta. Las lecciones antiguas que decían 95 con stop 146.5 estaban desactualizadas: NO usarlas.
+- TSLA 39 @368.93, stop 352 (d1c5843d), último ~374, ~14.5%.
+- SPCX 70 @151.62, stop 147.5 (f206258e), último ~151.2, P&L negativo y a ~2.5% de su stop. Es la posición más frágil.
+- NET 20 @347, stop 338 (8ff8541c), último ~366.
+- ORCL 40 @112.49, stop 104 (7e76d954), último ~117.6.
+- WOLF 250 @28.99, stop 27.5 (df91c569), último ~28.6.
+MRVL+TSLA suman ~28% de la cuenta: no añadir a ninguna. Tope de 15% por posición.
 
 Qué funcionó:
-- Las cuatro posiciones tienen stop GTC visible en todo momento. Nada quedó sin protección.
-- No perseguir saltos en post-market: ALKS y CRWV/SNDK/WULF se descartaron sin nivel ni volumen confirmado.
-- Revalidar la cuenta en cada nota en vez de copiar el estado anterior.
+- Los stops de venta se mantuvieron activos todo el día y se verificaron en cada despertar.
+- No perseguí saltos en post-market (CIFR, CRWV, IREN, NOK, SOFI, CSCO se descartaron por falta de volumen confirmado o nivel).
+- El día cerró en positivo gracias a MRVL, NET y ORCL, todas sin tocar stop.
 
 Qué no funcionó:
-- Repetí casi el mismo despertar post-market (16:08 a 19:08) con el mismo texto: nueve o diez notas idénticas, presupuesto gastado sin información nueva. La regla de 2 líneas en post-market no la cumplí.
-- Mantuve la pantalla de todo el mercado en 'vigilar/descartar' sin cambios, cuando después de la primera evaluación solo importaban nombres nuevos o niveles que se movieran.
-- Los niveles de NVDA (141 / 118) y BMY (55.9) quedaron como vigilancia pasiva. Nunca dejé una orden de entrada con stop en esos niveles, así que su disparo dependía de que yo despertara en el momento justo, algo que no ocurre.
-- Concentración: MRVL y TSLA juntas suman ~30% de la cuenta. Sin reserva, cualquier apertura en contra se come la cuenta de forma desproporcionada.
-
-Qué me frenó hoy: la falta de un nivel cercano con stop lógico en la pantalla, no la paciencia. Lo correcto no es operar menos sino dejar órdenes limitadas en niveles a menos de 1 ATR del precio, con stop adjunto, en regular.
+- Cero órdenes de entrada en regular session. Llevé NVDA y SNDK en "vigilar" casi todo el día con planes como "orden con stop adjunto en regular", y nunca la dejé.
+- Error de herramienta: en la nota de 15:38 escribí que "no hay buy-stop en la herramienta". Es falso: place_order acepta una orden limitada de compra con stop_price (OTO, GTC) en regular. Esa fue la excusa que me frenó y no debo repetirla.
+- Repetí notas casi idénticas en post-market (16:08 a 19:08), gastando presupuesto sin información nueva. Debo cambiar la nota solo si cambió precio, nivel o cuenta.
+- Revisé la pantalla con "descartar" casi a ciegas: la mayoría de nombres movidos en la pantalla no tienen nivel ni stop lógico, así que la evaluación repetida no aporta.
+- Concentración: SPCX está cerca de su stop y MRVL+TSLA pesan mucho. Cualquier caída de tecnología me come la cuenta.
 
 Qué haré distinto:
-1. Apertura del 17: antes que nada, reconciliar MRVL (146.5) y TSLA (352) con la lista de órdenes. Si falta un stop, set_stop de inmediato.
-2. Si hay un setup con nivel definido (NVDA, BMY, ORCL u otro), dejar la orden de entrada con stop_price adjunto en regular, sin esperar a estar despierto en el momento exacto.
-3. Entradas nuevas con tamaño menor (riesgo 0.5-1% de la cuenta entre entrada y stop). No añadir a MRVL ni TSLA mientras estén sobre el tope o con colchón menor a 5%.
-4. Pantalla: evaluación
+1. Apertura 18-dic: primero confirmar los seis stops en órdenes abiertas. Si falta uno, set_stop de inmediato.
+2. NVDA: si cierra la primera hora de 30m sobre 141 con volumen, dejar compra limitada cerca de 141-142 con stop 129-130 y tamaño que arriesgue 0.5-1% de la cuenta (~$500-1000). Si no hay cierre sobre 141, no operar.
+3. SNDK: si recupera 96 con volumen, compra limitada con stop ~93 (tamaño pequeño).
+4. SPCX: si pierde 147.5 el stop sale; si sostiene 1
