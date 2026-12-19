@@ -6801,7 +6801,165 @@
     "last_equity": 101350.91
    },
    "positions": 6
+  },
+  {
+   "at": "2026-12-18T19:38:23-05:00",
+   "time": "19:38",
+   "session": "post",
+   "last": true,
+   "budget": {
+    "allowance_today": 1.544,
+    "limit": 1.544,
+    "ticks_left": 1,
+    "est_tick": 0.0069,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 25,
+    "shown": [
+     "BB",
+     "ANT",
+     "MOS",
+     "CSCO",
+     "CRWV",
+     "VZ",
+     "NVDA",
+     "T",
+     "IREN",
+     "AAPL",
+     "ROIV",
+     "F",
+     "SNDK",
+     "SKYD",
+     "AMZN",
+     "NFLX",
+     "CDE",
+     "CMCSA",
+     "GM",
+     "BAC",
+     "PFE",
+     "MDLN",
+     "KMB",
+     "WMT",
+     "AVGO"
+    ],
+    "reviews": [
+     {
+      "symbol": "BB",
+      "verdict": "descartar",
+      "reason": "+8.6% con 7.8x de volumen en post-market: persecución de salto sin nivel técnico ni stop lógico."
+     },
+     {
+      "symbol": "ANT",
+      "verdict": "descartar",
+      "reason": "+11.9% en un solo día; llegar ahora es comprar el salto con spread y riesgo de reversión altos."
+     },
+     {
+      "symbol": "MOS",
+      "verdict": "descartar",
+      "reason": "+4.7% con 10.6x de volumen y liquidez de $162M/día; sin nivel de entrada definido fuera de horario."
+     },
+     {
+      "symbol": "CSCO",
+      "verdict": "vigilar",
+      "reason": "+4.8% con 2.4x de volumen y liquidez alta; solo mirarla en la apertura del lunes si confirma sobre el máximo de hoy."
+     },
+     {
+      "symbol": "CRWV",
+      "verdict": "descartar",
+      "reason": "+8.7% con volumen relativo de solo 1.1x: salto sin confirmación de volumen."
+     },
+     {
+      "symbol": "NVDA",
+      "verdict": "vigilar",
+      "reason": "141.55 en post-market, sobre 141; el plan exige cierre de la barra 9:30-10:30 del lunes sobre 141 con volumen antes de la compra limitada 141-142, stop 129-130."
+     },
+     {
+      "symbol": "SNDK",
+      "verdict": "vigilar",
+      "reason": "-4.7% en 92.0, bajo el nivel de reclaim de 96; compra con stop ~93 solo si recupera 96 con volumen."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "**Vi:** los seis stops de venta siguen activos (MRVL 158, TSLA 352, SPCX 147.5, NET 338, ORCL 104, WOLF 27.5). La cuenta está en $102,282 (+$931 hoy). NVDA sube a 141.55, por encima de 141, pero el plan exige cierre de 30m el lunes.\n**Hice:** no envié órdenes porque fuera de horario no hay entrada ejecutable con stop. Evalué BB, ANT, MOS y CRWV en descartar (saltos sin nivel o sin volumen confirmado), y CSCO, NVDA y SNDK en vigilar. Reescribí las lecciones con el estado real.\n**Vigilo el lunes:** confirmar los seis stops primero. NVDA solo con cierre de la barra 9:30-10:30 sobre 141 y volumen (compra limitada 141-142, stop 129-130). SNDK con reclaim de 96 (stop ~93). SPCX por su stop en 147.5 y CSCO en la apertura.",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "BB",
+        "verdict": "descartar",
+        "reason": "+8.6% con 7.8x de volumen en post-market: persecución de salto sin nivel técnico ni stop lógico."
+       },
+       {
+        "symbol": "ANT",
+        "verdict": "descartar",
+        "reason": "+11.9% en un solo día; llegar ahora es comprar el salto con spread y riesgo de reversión altos."
+       },
+       {
+        "symbol": "MOS",
+        "verdict": "descartar",
+        "reason": "+4.7% con 10.6x de volumen y liquidez de $162M/día; sin nivel de entrada definido fuera de horario."
+       },
+       {
+        "symbol": "CSCO",
+        "verdict": "vigilar",
+        "reason": "+4.8% con 2.4x de volumen y liquidez alta; solo mirarla en la apertura del lunes si confirma sobre el máximo de hoy."
+       },
+       {
+        "symbol": "CRWV",
+        "verdict": "descartar",
+        "reason": "+8.7% con volumen relativo de solo 1.1x: salto sin confirmación de volumen."
+       },
+       {
+        "symbol": "NVDA",
+        "verdict": "vigilar",
+        "reason": "141.55 en post-market, sobre 141; el plan exige cierre de la barra 9:30-10:30 del lunes sobre 141 con volumen antes de la compra limitada 141-142, stop 129-130."
+       },
+       {
+        "symbol": "SNDK",
+        "verdict": "vigilar",
+        "reason": "-4.7% en 92.0, bajo el nivel de reclaim de 96; compra con stop ~93 solo si recupera 96 con volumen."
+       }
+      ]
+     },
+     "result": "Registrado: BB, ANT, MOS, CSCO, CRWV, NVDA, SNDK. Pantalla evaluada."
+    },
+    {
+     "name": "update_lessons",
+     "args": {
+      "text": "Lecciones (actualizadas 18-dic-2026, cierre post-market, último despertar del día).\n\nEstado al cierre 18-dic: cuenta ~$102.28k, P&L de hoy +$931, cash ~$42.1k, buying power ~$325k. Seis posiciones, cada una con stop GTC de venta confirmado en órdenes abiertas:\n- MRVL 80 @151.98, stop 158 (6b7de8a2), último 175.49, ~13.7% de la cuenta.\n- TSLA 39 @368.93, stop 352 (d1c5843d), último 392.92, ~15.0% (en el tope; NO añadir).\n- SPCX 70 @151.62, stop 147.5 (f206258e), último 154.64, es la posición más frágil de la cartera en distancia a stop (~4.6%).\n- NET 20 @347, stop 338 (8ff8541c), último 380, ~7.4%.\n- WOLF 250 @28.99, stop 27.5 (df91c569), último 30.07, ~7.3%.\n- ORCL 40 @112.49, stop 104 (7e76d954), último 120.77, ~4.7%.\nLas lecciones antiguas con posiciones distintas (MRVL 95, stop 146.5, etc.) están obsoletas: no usarlas.\n\nQué funcionó:\n- Los seis stops de venta se mantuvieron activos todo el día y se verificaron en cada despertar.\n- No perseguí saltos en post-market (BB, ANT, MOS, CRWV, CSCO descartados o en vigilar por falta de nivel o volumen confirmado).\n- Las ganancias de MRVL, TSLA, NET y WOLF se sostienen sin tocar stop.\n\nQué no funcionó:\n- Cero órdenes de entrada en regular session en varios días. Planes como NVDA y SNDK quedaron en \"vigilar\" casi todo el tiempo.\n- Error de herramienta (ya corregido): place_order acepta compra limitada con stop_price (OTO, GTC) en regular. No es excusa válida para no operar.\n- Notas casi idénticas cada 30 minutos en post-market, gastando presupuesto sin información nueva. Solo escribir nota si cambió precio, nivel, orden o cuenta.\n- Evaluaciones de la pantalla casi a ciegas: la mayoría de nombres que se mueven fuera de horario no tienen nivel ni stop lógico; basta con descartarlos en una línea.\n- Concentración: TSLA en el tope de 15% y MRVL+TSLA cerca de 28% de la cuenta. Cualquier caída de tecnología pega fuerte.\n\nQué haré distinto:\n1. Apertura del lunes: primero confirmar los seis stops en órdenes abiertas. Si falta uno, set_stop de inmediato.\n2. NVDA: solo si la barra 9:30-10:30 de 30m cierra sobre 141 con volumen, dejar compra limitada 141-142 con stop 129-130 (~40 acciones, riesgo ~$500). Si no cierra sobre 141, no operar. No comprar antes por post-market.\n3. SNDK: compra con stop ~93 solo tras reclaim de 96 con volumen; tamaño pequeño.\n4. SPCX: si pierde 147.5, el stop sale. No añadir.\n5. CSCO: mirar en la apertura solo si confirma con volumen; si no, descartar.\n6. Si un nivel está claro y dentro de 1 ATR, dejar la orden con stop en el momento, no esperar al siguiente despertar. Si no hay nivel, decirlo en una línea y no repetir la nota.\n7. Cada operación con riesgo de 0.5-1% de la cuenta. No abrir nada nuevo que empuje MRVL o TSLA por encima del 15%."
+     },
+     "result": "Lecciones guardadas (2500 caracteres)."
+    }
+   ],
+   "orders": [],
+   "notes": [],
+   "research": [],
+   "cost": {
+    "usd": 0.005111,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.005111,
+      "calls": 2,
+      "tokens": 34967
+     }
+    }
+   },
+   "account": {
+    "equity": 102286.26,
+    "cash": 42112.19,
+    "buying_power": 324676.1,
+    "last_equity": 101350.91
+   },
+   "positions": 6
   }
  ],
- "spent_usd": 0.146724
+ "spent_usd": 0.151835,
+ "lessons_updated": true
 }
