@@ -1,57 +1,85 @@
 {
- "updated_at": "2026-12-21T10:08:22-05:00",
+ "updated_at": "2026-12-21T10:38:35-05:00",
  "broker": "Alpaca paper",
  "account": {
-  "equity": 101665.01,
+  "equity": 101839.47,
   "cash": 42111.87,
-  "buying_power": 322812.51,
+  "buying_power": 317633.95,
   "last_equity": 102162.74
  },
  "positions": {
   "MRVL": {
    "qty": 80.0,
    "avg_price": 151.9815,
-   "price": 170.7,
-   "market_value": 13656.0,
-   "unrealized_pl": 1497.48
+   "price": 172.57,
+   "market_value": 13805.6,
+   "unrealized_pl": 1647.08
   },
   "NET": {
    "qty": 20.0,
    "avg_price": 347.0,
-   "price": 383.26,
-   "market_value": 7665.2,
-   "unrealized_pl": 725.2
+   "price": 387.99,
+   "market_value": 7759.8,
+   "unrealized_pl": 819.8
   },
   "ORCL": {
    "qty": 40.0,
    "avg_price": 112.49,
-   "price": 121.61,
-   "market_value": 4864.4,
-   "unrealized_pl": 364.8
+   "price": 121.97,
+   "market_value": 4878.8,
+   "unrealized_pl": 379.2
   },
   "SPCX": {
    "qty": 70.0,
    "avg_price": 151.62,
-   "price": 151.755,
-   "market_value": 10622.85,
-   "unrealized_pl": 9.45
+   "price": 152.07,
+   "market_value": 10644.9,
+   "unrealized_pl": 31.5
   },
   "TSLA": {
    "qty": 39.0,
    "avg_price": 368.92641,
-   "price": 396.915,
-   "market_value": 15479.685,
-   "unrealized_pl": 1091.55501
+   "price": 396.5,
+   "market_value": 15463.5,
+   "unrealized_pl": 1075.37001
   },
   "WOLF": {
    "qty": 250.0,
    "avg_price": 28.99,
-   "price": 29.06,
-   "market_value": 7265.0,
-   "unrealized_pl": 17.5
+   "price": 28.7,
+   "market_value": 7175.0,
+   "unrealized_pl": -72.5
   }
  },
  "orders": [
+  {
+   "id": "dde3c10d-2b3d-493d-b092-7c04dab52e38",
+   "submitted_at": "2026-12-21T15:39:00.969441+00:00",
+   "symbol": "NVDA",
+   "limit_price": 142.0,
+   "stop_price": null,
+   "extended_hours": false,
+   "side": "buy",
+   "type": "limit",
+   "qty": 40.0,
+   "filled_qty": 0.0,
+   "filled_avg_price": null,
+   "status": "new"
+  },
+  {
+   "id": "85490bbb-02c6-45c0-9e38-bba1f9a6c8db",
+   "submitted_at": "2026-12-21T15:39:00.963037+00:00",
+   "symbol": "NVDA",
+   "limit_price": null,
+   "stop_price": 129.5,
+   "extended_hours": false,
+   "side": "sell",
+   "type": "stop",
+   "qty": 40.0,
+   "filled_qty": 0.0,
+   "filled_avg_price": null,
+   "status": "held"
+  },
   {
    "id": "c7b23199-9be3-485f-9427-9facf7261991",
    "submitted_at": "2026-12-18T16:09:24.631493+00:00",
@@ -1422,34 +1450,6 @@
    "qty": 52.0,
    "filled_qty": 52.0,
    "filled_avg_price": 276.887308,
-   "status": "filled"
-  },
-  {
-   "id": "4ae5c872-333a-46da-b9fc-633bc70649df",
-   "submitted_at": "2026-11-19T15:09:11.199909+00:00",
-   "symbol": "CRWV",
-   "limit_price": 52.3,
-   "stop_price": null,
-   "extended_hours": false,
-   "side": "buy",
-   "type": "limit",
-   "qty": 150.0,
-   "filled_qty": 150.0,
-   "filled_avg_price": 51.43,
-   "status": "filled"
-  },
-  {
-   "id": "11517f71-7a61-452c-b991-71ebb6ce7e16",
-   "submitted_at": "2026-11-19T15:09:12.533218+00:00",
-   "symbol": "CRWV",
-   "limit_price": null,
-   "stop_price": 50.0,
-   "extended_hours": false,
-   "side": "sell",
-   "type": "stop",
-   "qty": 150.0,
-   "filled_qty": 150.0,
-   "filled_avg_price": 49.98,
    "status": "filled"
   }
  ],
