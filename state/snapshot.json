@@ -1,60 +1,67 @@
 {
- "updated_at": "2026-12-21T11:08:45-05:00",
+ "updated_at": "2026-12-21T11:38:41-05:00",
  "broker": "Alpaca paper",
  "account": {
-  "equity": 101732.88,
-  "cash": 42111.87,
-  "buying_power": 317323.48,
+  "equity": 101504.95,
+  "cash": 36431.87,
+  "buying_power": 315632.6,
   "last_equity": 102162.74
  },
  "positions": {
   "MRVL": {
    "qty": 80.0,
    "avg_price": 151.9815,
-   "price": 172.04,
-   "market_value": 13763.2,
-   "unrealized_pl": 1604.68
+   "price": 170.68,
+   "market_value": 13654.4,
+   "unrealized_pl": 1495.88
   },
   "NET": {
    "qty": 20.0,
    "avg_price": 347.0,
-   "price": 389.35,
-   "market_value": 7787.0,
-   "unrealized_pl": 847.0
+   "price": 388.555,
+   "market_value": 7771.1,
+   "unrealized_pl": 831.1
+  },
+  "NVDA": {
+   "qty": 40.0,
+   "avg_price": 142.0,
+   "price": 141.545,
+   "market_value": 5661.8,
+   "unrealized_pl": -18.2
   },
   "ORCL": {
    "qty": 40.0,
    "avg_price": 112.49,
-   "price": 121.4223,
-   "market_value": 4856.892,
-   "unrealized_pl": 357.292
+   "price": 121.365,
+   "market_value": 4854.6,
+   "unrealized_pl": 355.0
   },
   "SPCX": {
    "qty": 70.0,
    "avg_price": 151.62,
-   "price": 151.97,
-   "market_value": 10637.9,
-   "unrealized_pl": 24.5
+   "price": 151.9299,
+   "market_value": 10635.093,
+   "unrealized_pl": 21.693
   },
   "TSLA": {
    "qty": 39.0,
    "avg_price": 368.92641,
-   "price": 396.885,
-   "market_value": 15478.515,
-   "unrealized_pl": 1090.38501
+   "price": 394.215,
+   "market_value": 15374.385,
+   "unrealized_pl": 986.25501
   },
   "WOLF": {
    "qty": 250.0,
    "avg_price": 28.99,
-   "price": 28.39,
-   "market_value": 7097.5,
-   "unrealized_pl": -150.0
+   "price": 28.49,
+   "market_value": 7122.5,
+   "unrealized_pl": -125.0
   }
  },
  "orders": [
   {
    "id": "dde3c10d-2b3d-493d-b092-7c04dab52e38",
-   "submitted_at": "2026-12-21T15:39:00.969441+00:00",
+   "submitted_at": "2026-12-21T15:39:00.969442+00:00",
    "symbol": "NVDA",
    "limit_price": 142.0,
    "stop_price": null,
@@ -62,13 +69,13 @@
    "side": "buy",
    "type": "limit",
    "qty": 40.0,
-   "filled_qty": 0.0,
-   "filled_avg_price": null,
-   "status": "new"
+   "filled_qty": 40.0,
+   "filled_avg_price": 142.0,
+   "status": "filled"
   },
   {
    "id": "85490bbb-02c6-45c0-9e38-bba1f9a6c8db",
-   "submitted_at": "2026-12-21T15:39:00.963037+00:00",
+   "submitted_at": "2026-12-21T16:12:58.110142+00:00",
    "symbol": "NVDA",
    "limit_price": null,
    "stop_price": 129.5,
@@ -78,7 +85,7 @@
    "qty": 40.0,
    "filled_qty": 0.0,
    "filled_avg_price": null,
-   "status": "held"
+   "status": "new"
   },
   {
    "id": "c7b23199-9be3-485f-9427-9facf7261991",
