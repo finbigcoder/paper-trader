@@ -1,54 +1,54 @@
 {
- "updated_at": "2026-12-19T06:11:28+00:00",
+ "updated_at": "2026-12-21T04:08:38-05:00",
  "broker": "Alpaca paper",
  "account": {
-  "equity": 102163.06,
-  "cash": 42112.19,
-  "buying_power": 324319.3,
-  "last_equity": 101350.91
+  "equity": 103402.57,
+  "cash": 42111.87,
+  "buying_power": 327529.96,
+  "last_equity": 102162.74
  },
  "positions": {
   "MRVL": {
    "qty": 80.0,
    "avg_price": 151.9815,
-   "price": 175.2,
-   "market_value": 14016.0,
-   "unrealized_pl": 1857.48
+   "price": 176.75,
+   "market_value": 14140.0,
+   "unrealized_pl": 1981.48
   },
   "NET": {
    "qty": 20.0,
    "avg_price": 347.0,
-   "price": 374.83,
-   "market_value": 7496.6,
-   "unrealized_pl": 556.6
+   "price": 386.24,
+   "market_value": 7724.8,
+   "unrealized_pl": 784.8
   },
   "ORCL": {
    "qty": 40.0,
    "avg_price": 112.49,
-   "price": 120.46,
-   "market_value": 4818.4,
-   "unrealized_pl": 318.8
+   "price": 127.5,
+   "market_value": 5100.0,
+   "unrealized_pl": 600.4
   },
   "SPCX": {
    "qty": 70.0,
    "avg_price": 151.62,
-   "price": 154.0,
-   "market_value": 10780.0,
-   "unrealized_pl": 166.6
+   "price": 156.29,
+   "market_value": 10940.3,
+   "unrealized_pl": 326.9
   },
   "TSLA": {
    "qty": 39.0,
    "avg_price": 368.92641,
-   "price": 393.33,
-   "market_value": 15339.87,
-   "unrealized_pl": 951.74001
+   "price": 401.65,
+   "market_value": 15664.35,
+   "unrealized_pl": 1276.22001
   },
   "WOLF": {
    "qty": 250.0,
    "avg_price": 28.99,
-   "price": 30.4,
-   "market_value": 7600.0,
-   "unrealized_pl": 352.5
+   "price": 30.885,
+   "market_value": 7721.25,
+   "unrealized_pl": 473.75
   }
  },
  "orders": [
@@ -1553,6 +1553,10 @@
   {
    "date": "2026-12-18",
    "equity": 101350.91
+  },
+  {
+   "date": "2026-12-19",
+   "equity": 102162.74
   }
  ]
 }
