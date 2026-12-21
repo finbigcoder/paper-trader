@@ -3116,7 +3116,165 @@
     "last_equity": 102162.74
    },
    "positions": 6
+  },
+  {
+   "at": "2026-12-21T08:38:38-05:00",
+   "time": "08:38",
+   "session": "pre",
+   "last": false,
+   "budget": {
+    "allowance_today": 1.8484,
+    "limit": 1.7365,
+    "ticks_left": 23,
+    "est_tick": 0.0051,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 26,
+    "shown": [
+     "IREN",
+     "CRWV",
+     "ANT",
+     "NVDA",
+     "AMZN",
+     "BB",
+     "SNDK",
+     "NFLX",
+     "ROIV",
+     "SKYD",
+     "GM",
+     "F",
+     "BAC",
+     "CMCSA",
+     "NKE",
+     "CDE",
+     "VZ",
+     "WMT",
+     "AVGO",
+     "MDLN",
+     "T",
+     "CCL",
+     "PFE",
+     "AAPL",
+     "CSCO",
+     "KMB"
+    ],
+    "reviews": [
+     {
+      "symbol": "IREN",
+      "verdict": "descartar",
+      "reason": "+2.5% en pre-market sin volumen relativo ni nivel técnico claro; salto fuera de horario."
+     },
+     {
+      "symbol": "CRWV",
+      "verdict": "descartar",
+      "reason": "+2.4% en pre-market con volumen relativo 0; sin nivel de entrada ni stop lógico."
+     },
+     {
+      "symbol": "ANT",
+      "verdict": "descartar",
+      "reason": "-1.9% en pre-market sin nivel ni volumen confirmado; no persigo caídas fuera de horario."
+     },
+     {
+      "symbol": "NVDA",
+      "verdict": "vigilar",
+      "reason": "Plan de apertura: solo con cierre de barra 30m 9:30-10:30 sobre 141 y volumen; compra limitada 141-142, stop 129-130."
+     },
+     {
+      "symbol": "AMZN",
+      "verdict": "descartar",
+      "reason": "+1.6% pre-market sin nivel técnico ni volumen relativo; no hay setup definido."
+     },
+     {
+      "symbol": "SNDK",
+      "verdict": "vigilar",
+      "reason": "Sin posición; plan: reclaim de 96 con volumen en regular, stop ~93, tamaño pequeño."
+     },
+     {
+      "symbol": "BB",
+      "verdict": "descartar",
+      "reason": "+1.4% en pre-market, volumen medio de $174M/día, sin nivel claro; ruido de baja liquidez."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "- **Vi:** los seis stops de venta siguen activos (TSLA 352, MRVL 158, SPCX 147.5, NET 338, WOLF 27.5, ORCL 104). Cuenta ~$102.6k con P&L de hoy +$396. NVDA en pre-market ~143.5, sobre 141 pero sin barra regular todavía.\n- **Hice:** no envié órdenes, porque en pre-market no hay entrada segura con stop. Evalué IREN, CRWV, ANT, AMZN y BB en descartar (saltos sin nivel ni volumen regular), y NVDA y SNDK en vigilar.\n- **Vigilo la apertura:** confirmar stops primero. NVDA solo con cierre de la barra 30m 9:30-10:30 sobre 141 y volumen (compra limitada 141-142, stop 129-130, ~40 acciones). SNDK con reclaim de 96 (stop ~93). SPCX por su stop en 147.5, sin añadir. TSLA en 15.2%, no añadir.",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "IREN",
+        "verdict": "descartar",
+        "reason": "+2.5% en pre-market sin volumen relativo ni nivel técnico claro; salto fuera de horario."
+       },
+       {
+        "symbol": "CRWV",
+        "verdict": "descartar",
+        "reason": "+2.4% en pre-market con volumen relativo 0; sin nivel de entrada ni stop lógico."
+       },
+       {
+        "symbol": "ANT",
+        "verdict": "descartar",
+        "reason": "-1.9% en pre-market sin nivel ni volumen confirmado; no persigo caídas fuera de horario."
+       },
+       {
+        "symbol": "NVDA",
+        "verdict": "vigilar",
+        "reason": "Plan de apertura: solo con cierre de barra 30m 9:30-10:30 sobre 141 y volumen; compra limitada 141-142, stop 129-130."
+       },
+       {
+        "symbol": "AMZN",
+        "verdict": "descartar",
+        "reason": "+1.6% pre-market sin nivel técnico ni volumen relativo; no hay setup definido."
+       },
+       {
+        "symbol": "SNDK",
+        "verdict": "vigilar",
+        "reason": "Sin posición; plan: reclaim de 96 con volumen en regular, stop ~93, tamaño pequeño."
+       },
+       {
+        "symbol": "BB",
+        "verdict": "descartar",
+        "reason": "+1.4% en pre-market, volumen medio de $174M/día, sin nivel claro; ruido de baja liquidez."
+       }
+      ]
+     },
+     "result": "Registrado: IREN, CRWV, ANT, NVDA, AMZN, SNDK, BB. Pantalla evaluada."
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "NVDA"
+     },
+     "result": "NVDA: cierre previo 141.22 | hoy 143.46 (+1.6%) | 1d +2.5% | 5d +10.7% | 21d -6.3% | 63d -37.8% | vs SMA20 +1.4% | vs SMA50 -18.8% | ATR 5.5% | volumen ayer 1.14x | momentum 12-1 -11.5% (#92)\nBarras de 30 min de hoy:\n04:00 O143.81 H145.51 L143.60 C145.10 V0\n04:30 O145.10 H146.25 L145.02 C145.25 V0\n05:00 O145.20 H145.89 L145.10 C145.59 V0\n05:30 O145.56 H145.57 L144.48 C144.72 V0\n06:00 O144.76 H145.08 L144.20 C144.72 V0\n06:30 O144.78 H145.02 L144.50 C144.56 V0\n07:00 O144.50 H144.80 L142.50 C143.07 V0\n07:30 O143.08 H143.66 L142.86 C143.31 V0\n08:00 O143.30 H144.35 L143.20 C143.21 V0\n08:30 O143.29 "
+    }
+   ],
+   "orders": [],
+   "notes": [],
+   "research": [],
+   "cost": {
+    "usd": 0.003214,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.003214,
+      "calls": 2,
+      "tokens": 26503
+     }
+    }
+   },
+   "account": {
+    "equity": 102551.07,
+    "cash": 42111.87,
+    "buying_power": 325242.48,
+    "last_equity": 102162.74
+   },
+   "positions": 6
   }
  ],
- "spent_usd": 0.026624
+ "spent_usd": 0.029838
 }
