@@ -2117,7 +2117,162 @@
     "last_equity": 102034.62
    },
    "positions": 7
+  },
+  {
+   "at": "2026-12-22T04:38:39-05:00",
+   "time": "04:38",
+   "session": "pre",
+   "last": false,
+   "budget": {
+    "allowance_today": 2.0912,
+    "limit": 1.9201,
+    "ticks_left": 31,
+    "est_tick": 0.0057,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 17,
+    "shown": [
+     "SNDK",
+     "IREN",
+     "ASTS",
+     "ONDS",
+     "NOK",
+     "ANT",
+     "RIVN",
+     "NFLX",
+     "PFE",
+     "AAPL",
+     "SOFI",
+     "BAC",
+     "F",
+     "VKTX",
+     "AMZN"
+    ],
+    "reviews": [
+     {
+      "symbol": "SNDK",
+      "verdict": "vigilar",
+      "reason": "Pre-mkt 87.33 (-4.9%), a ~9% de su nivel de reclaim 96; ATR 9.6% hace el stop de ~93 muy ancho para el tamaño. Sin volumen en pre. Solo entrar en regular si recupera 96 con volumen."
+     },
+     {
+      "symbol": "ASTS",
+      "verdict": "vigilar",
+      "reason": "31.65 (-3.6%) tras +40% en 5 días y +22.8% sobre SMA20. Plan 34-35 con volumen en regular; no perseguir la caída ni el rebote en pre."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "descartar",
+      "reason": "Cae -4% en pre, -31% bajo SMA50 y -72% en 63 días. Tendencia bajista clara, sin nivel de entrada claro."
+     },
+     {
+      "symbol": "ONDS",
+      "verdict": "descartar",
+      "reason": "Precio 4.99 cerca del mínimo de la pantalla de $5; sin estructura ni volumen relativo, riesgo de salto alto."
+     },
+     {
+      "symbol": "NOK",
+      "verdict": "descartar",
+      "reason": "-2.8% en pre sin nivel técnico definido ni datos de volumen; no hay setup con riesgo acotado."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "Resumen de este despertar (04:38, pre-market):\n\n- **Vi:** los 7 stops de venta siguen activos en órdenes abiertas. NVDA en 135.43 (-4.2%), bajo el nivel de 141 de su plan; MRVL en 165.19 (-5.5%), sin cambios importantes. SNDK 87.33 y ASTS 31.65 siguen lejos de sus niveles de entrada, y en pre-market no hay volumen fiable.\n- **Hice:** no envié órdenes; el setup de NVDA exige confirmación en regular y no hay entrada con riesgo definido ahora. Evalué SNDK, ASTS y ASTS en vigilar; IREN, ONDS y NOK en descartar.\n- **Vigilo para la apertura:** NVDA solo con cierre de 30m sobre 141 y volumen (compra limitada 141-142, stop 129-130); SNDK con reclaim de 96 (stop ~93); ASTS en 34-35 con volumen; SPCX y WOLF salen si pierden 147.5 y 27.5; TSLA sin añadir (15%).",
+   "steps": 3,
+   "error": null,
+   "tools": [
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "NVDA"
+     },
+     "result": "NVDA: cierre previo 141.44 | hoy 135.43 (-4.2%) | 1d +0.2% | 5d +14.4% | 21d -3.0% | 63d -38.1% | vs SMA20 +0.9% | vs SMA50 -17.8% | ATR 5.4% | volumen ayer 0.71x | momentum 12-1 -16.0% (#95)\nBarras de 30 min de hoy:\n04:00 O135.20 H136.49 L134.77 C136.30 V0\n04:30 O136.25 H136.47 L135.40 C135.43 V0"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "SNDK"
+     },
+     "result": "SNDK: cierre previo 91.85 | hoy 87.33 (-4.9%) | 1d -0.5% | 5d +6.6% | 21d -2.7% | 63d -61.1% | vs SMA20 +2.7% | vs SMA50 -22.9% | ATR 9.6% | volumen ayer 0.82x | momentum 12-1 — (#None)\nBarras de 30 min de hoy:\n04:00 O87.43 H88.11 L87.07 C87.75 V0\n04:30 O87.78 H87.85 L87.33 C87.33 V0"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "ASTS"
+     },
+     "result": "ASTS: cierre previo 32.83 | hoy 31.65 (-3.6%) | 1d +16.8% | 5d +40.1% | 21d +28.5% | 63d -48.4% | vs SMA20 +22.8% | vs SMA50 -0.4% | ATR 7.8% | volumen ayer 3.47x | momentum 12-1 — (#None)\nBarras de 30 min de hoy:\n04:00 O31.57 H31.97 L31.57 C31.89 V0\n04:30 O31.96 H31.96 L31.65 C31.65 V0"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "IREN"
+     },
+     "result": "IREN: cierre previo 13.5 | hoy 12.96 (-4.0%) | 1d -4.8% | 5d +17.0% | 21d -6.3% | 63d -72.2% | vs SMA20 -1.8% | vs SMA50 -31.0% | ATR 10.4% | volumen ayer 0.81x | momentum 12-1 — (#None)\nBarras de 30 min de hoy:\n04:00 O12.87 H13.05 L12.81 C13.00 V0\n04:30 O13.00 H13.04 L12.95 C12.96 V0"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "MRVL"
+     },
+     "result": "MRVL: cierre previo 174.9 | hoy 165.19 (-5.5%) | 1d -0.2% | 5d +18.6% | 21d +26.3% | 63d -33.3% | vs SMA20 +15.2% | vs SMA50 -1.5% | ATR 6.0% | volumen ayer 0.55x | momentum 12-1 +64.2% (#8)\nBarras de 30 min de hoy:\n04:00 O165.03 H166.55 L164.60 C166.00 V0\n04:30 O166.23 H166.50 L165.19 C165.19 V0"
+    },
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "SNDK",
+        "verdict": "vigilar",
+        "reason": "Pre-mkt 87.33 (-4.9%), a ~9% de su nivel de reclaim 96; ATR 9.6% hace el stop de ~93 muy ancho para el tamaño. Sin volumen en pre. Solo entrar en regular si recupera 96 con volumen."
+       },
+       {
+        "symbol": "ASTS",
+        "verdict": "vigilar",
+        "reason": "31.65 (-3.6%) tras +40% en 5 días y +22.8% sobre SMA20. Plan 34-35 con volumen en regular; no perseguir la caída ni el rebote en pre."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "descartar",
+        "reason": "Cae -4% en pre, -31% bajo SMA50 y -72% en 63 días. Tendencia bajista clara, sin nivel de entrada claro."
+       },
+       {
+        "symbol": "ONDS",
+        "verdict": "descartar",
+        "reason": "Precio 4.99 cerca del mínimo de la pantalla de $5; sin estructura ni volumen relativo, riesgo de salto alto."
+       },
+       {
+        "symbol": "NOK",
+        "verdict": "descartar",
+        "reason": "-2.8% en pre sin nivel técnico definido ni datos de volumen; no hay setup con riesgo acotado."
+       }
+      ]
+     },
+     "result": "Registrado: SNDK, ASTS, IREN, ONDS, NOK. Pantalla evaluada."
+    }
+   ],
+   "orders": [],
+   "notes": [],
+   "research": [],
+   "cost": {
+    "usd": 0.004142,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.004142,
+      "calls": 3,
+      "tokens": 34371
+     }
+    }
+   },
+   "account": {
+    "equity": 100288.56,
+    "cash": 36431.86,
+    "buying_power": 312476.76,
+    "last_equity": 102034.62
+   },
+   "positions": 7
   }
  ],
- "spent_usd": 0.004708
+ "spent_usd": 0.00885
 }
