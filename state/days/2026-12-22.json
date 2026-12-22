@@ -2544,7 +2544,148 @@
     "last_equity": 102034.62
    },
    "positions": 7
+  },
+  {
+   "at": "2026-12-22T06:08:37-05:00",
+   "time": "06:08",
+   "session": "pre",
+   "last": false,
+   "budget": {
+    "allowance_today": 2.0787,
+    "limit": 1.9324,
+    "ticks_left": 28,
+    "est_tick": 0.0054,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 17,
+    "shown": [
+     "SNDK",
+     "IREN",
+     "ANT",
+     "ONDS",
+     "NOK",
+     "ASTS",
+     "PFE",
+     "NFLX",
+     "RIVN",
+     "SOFI",
+     "BAC",
+     "AAPL",
+     "F",
+     "NU",
+     "VKTX",
+     "AMZN",
+     "RKT"
+    ],
+    "reviews": [
+     {
+      "symbol": "SNDK",
+      "verdict": "vigilar",
+      "reason": "En 87.33 (-4.9%), lejos del reclaim de 96 que exige el plan. Sin volumen fiable en pre-market; solo entrar en regular con reclaim de 96 y volumen, stop ~93."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "descartar",
+      "reason": "En 13.03 (-3.5%) sin nivel de entrada claro dentro de 1 ATR ni volumen relativo fiable en pre-market."
+     },
+     {
+      "symbol": "ANT",
+      "verdict": "descartar",
+      "reason": "En 144 (-3%) sin estructura ni nivel definido; la caída no trae un setup con riesgo acotado."
+     },
+     {
+      "symbol": "ONDS",
+      "verdict": "descartar",
+      "reason": "En 5.0 (-2.9%), precio bajo y spread probablemente ancho; sin catalizador ni nivel claro."
+     },
+     {
+      "symbol": "NOK",
+      "verdict": "descartar",
+      "reason": "En 8.14 (-2.8%), sin nivel de entrada ni volumen confirmado; no hay ventaja clara."
+     },
+     {
+      "symbol": "ASTS",
+      "verdict": "vigilar",
+      "reason": "En 32.0 (-2.5%), a 2-3 USD de su zona de 34-35. Solo entrar en regular si recupera 34-35 con volumen."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "- **Vi:** Los 7 stops de venta siguen activos en órdenes abiertas. La cuenta va en $100,173 (P&L de hoy -$1,862). En pantalla, SNDK está en 87.33 y ASTS en 32.0, ambos lejos de sus niveles de entrada (96 y 34-35).\n- **Hice:** No envié órdenes. Dejé SNDK y ASTS en vigilar; IREN, ANT, ONDS y NOK en descartar por falta de nivel dentro de 1 ATR, de volumen fiable en pre-market o de una ventaja clara.\n- **Vigilo para la apertura:** NVDA solo con cierre de 30m sobre 141 y volumen (compra limitada 141-142, stop 129-130). SNDK con reclaim de 96 (stop ~93) y ASTS con 34-35 y volumen. SPCX y WOLF salen si pierden 147.5 y 27.5; TSLA sin añadir por estar en el 15%.",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "SNDK",
+        "verdict": "vigilar",
+        "reason": "En 87.33 (-4.9%), lejos del reclaim de 96 que exige el plan. Sin volumen fiable en pre-market; solo entrar en regular con reclaim de 96 y volumen, stop ~93."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "descartar",
+        "reason": "En 13.03 (-3.5%) sin nivel de entrada claro dentro de 1 ATR ni volumen relativo fiable en pre-market."
+       },
+       {
+        "symbol": "ANT",
+        "verdict": "descartar",
+        "reason": "En 144 (-3%) sin estructura ni nivel definido; la caída no trae un setup con riesgo acotado."
+       },
+       {
+        "symbol": "ONDS",
+        "verdict": "descartar",
+        "reason": "En 5.0 (-2.9%), precio bajo y spread probablemente ancho; sin catalizador ni nivel claro."
+       },
+       {
+        "symbol": "NOK",
+        "verdict": "descartar",
+        "reason": "En 8.14 (-2.8%), sin nivel de entrada ni volumen confirmado; no hay ventaja clara."
+       },
+       {
+        "symbol": "ASTS",
+        "verdict": "vigilar",
+        "reason": "En 32.0 (-2.5%), a 2-3 USD de su zona de 34-35. Solo entrar en regular si recupera 34-35 con volumen."
+       }
+      ]
+     },
+     "result": "Registrado: SNDK, IREN, ANT, ONDS, NOK, ASTS. Pantalla evaluada."
+    },
+    {
+     "name": "note",
+     "args": {
+      "text": "22-dic 06:08 pre-mkt. Sin cambios de cuenta relevantes (P&L hoy -1,862). 7 stops de venta en órdenes abiertas (TSLA 352, MRVL 158, SPCX 147.5, NET 338, NVDA 129.5, WOLF 27.5, ORCL 104). Pantalla: SNDK 87.33 vigilar (reclaim 96, stop ~93); ASTS 32.0 vigilar (34-35 con volumen en regular); IREN, ANT, ONDS, NOK descartar. Plan regular sin cambios: NVDA solo con cierre 30m >141 y volumen (compra 141-142, stop 129-130); SPCX/WOLF salen si pierden 147.5/27.5; TSLA sin añadir (15%)."
+     },
+     "result": "Anotado."
+    }
+   ],
+   "orders": [],
+   "notes": [
+    "22-dic 06:08 pre-mkt. Sin cambios de cuenta relevantes (P&L hoy -1,862). 7 stops de venta en órdenes abiertas (TSLA 352, MRVL 158, SPCX 147.5, NET 338, NVDA 129.5, WOLF 27.5, ORCL 104). Pantalla: SNDK 87.33 vigilar (reclaim 96, stop ~93); ASTS 32.0 vigilar (34-35 con volumen en regular); IREN, ANT, ONDS, NOK descartar. Plan regular sin cambios: NVDA solo con cierre 30m >141 y volumen (compra 141-142, stop 129-130); SPCX/WOLF salen si pierden 147.5/27.5; TSLA sin añadir (15%)."
+   ],
+   "research": [],
+   "cost": {
+    "usd": 0.003115,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.003115,
+      "calls": 2,
+      "tokens": 24449
+     }
+    }
+   },
+   "account": {
+    "equity": 100165.79,
+    "cash": 36431.86,
+    "buying_power": 312074.65,
+    "last_equity": 102034.62
+   },
+   "positions": 7
   }
  ],
- "spent_usd": 0.015839
+ "spent_usd": 0.018954
 }
