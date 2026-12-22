@@ -1,61 +1,61 @@
 {
- "updated_at": "2026-12-22T07:32:03+00:00",
+ "updated_at": "2026-12-22T04:08:34-05:00",
  "broker": "Alpaca paper",
  "account": {
-  "equity": 100378.02,
-  "cash": 36431.87,
-  "buying_power": 312710.1,
-  "last_equity": 102162.74
+  "equity": 100410.97,
+  "cash": 36431.86,
+  "buying_power": 312807.34,
+  "last_equity": 102034.62
  },
  "positions": {
   "MRVL": {
    "qty": 80.0,
    "avg_price": 151.9815,
-   "price": 166.65,
-   "market_value": 13332.0,
-   "unrealized_pl": 1173.48
+   "price": 165.86,
+   "market_value": 13268.8,
+   "unrealized_pl": 1110.28
   },
   "NET": {
    "qty": 20.0,
    "avg_price": 347.0,
-   "price": 390.79,
-   "market_value": 7815.8,
-   "unrealized_pl": 875.8
+   "price": 390.5,
+   "market_value": 7810.0,
+   "unrealized_pl": 870.0
   },
   "NVDA": {
    "qty": 40.0,
    "avg_price": 142.0,
-   "price": 135.32,
-   "market_value": 5412.8,
-   "unrealized_pl": -267.2
+   "price": 135.92,
+   "market_value": 5436.8,
+   "unrealized_pl": -243.2
   },
   "ORCL": {
    "qty": 40.0,
    "avg_price": 112.49,
-   "price": 117.95,
-   "market_value": 4718.0,
-   "unrealized_pl": 218.4
+   "price": 118.1,
+   "market_value": 4724.0,
+   "unrealized_pl": 224.4
   },
   "SPCX": {
    "qty": 70.0,
    "avg_price": 151.62,
-   "price": 151.74,
-   "market_value": 10621.8,
-   "unrealized_pl": 8.4
+   "price": 152.75,
+   "market_value": 10692.5,
+   "unrealized_pl": 79.1
   },
   "TSLA": {
    "qty": 39.0,
    "avg_price": 368.92641,
-   "price": 386.75,
-   "market_value": 15083.25,
-   "unrealized_pl": 695.12001
+   "price": 386.59,
+   "market_value": 15077.01,
+   "unrealized_pl": 688.88001
   },
   "WOLF": {
    "qty": 250.0,
    "avg_price": 28.99,
-   "price": 27.85,
-   "market_value": 6962.5,
-   "unrealized_pl": -285.0
+   "price": 27.88,
+   "market_value": 6970.0,
+   "unrealized_pl": -277.5
   }
  },
  "orders": [
@@ -1564,6 +1564,10 @@
   {
    "date": "2026-12-19",
    "equity": 102162.74
+  },
+  {
+   "date": "2026-12-22",
+   "equity": 102034.62
   }
  ]
 }
