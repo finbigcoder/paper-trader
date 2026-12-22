@@ -2272,7 +2272,147 @@
     "last_equity": 102034.62
    },
    "positions": 7
+  },
+  {
+   "at": "2026-12-22T05:08:24-05:00",
+   "time": "05:08",
+   "session": "pre",
+   "last": false,
+   "budget": {
+    "allowance_today": 2.0866,
+    "limit": 1.926,
+    "ticks_left": 30,
+    "est_tick": 0.0055,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 16,
+    "shown": [
+     "SNDK",
+     "IREN",
+     "ONDS",
+     "ASTS",
+     "ANT",
+     "RIVN",
+     "PFE",
+     "SOFI",
+     "NFLX",
+     "BAC",
+     "AAPL",
+     "F",
+     "VKTX",
+     "AMZN"
+    ],
+    "reviews": [
+     {
+      "symbol": "SNDK",
+      "verdict": "vigilar",
+      "reason": "Sigue en 87.4 (-4.9%), a ~9% del reclaim de 96 del plan. ATR 9.6%, sin volumen fiable en pre-market. Compra solo tras reclaim de 96 con volumen en regular, stop ~93."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "descartar",
+      "reason": "Cae -3.9% sin nivel técnico definido ni volumen relativo confirmado; sin plan con riesgo acotado."
+     },
+     {
+      "symbol": "ONDS",
+      "verdict": "descartar",
+      "reason": "Precio de 4.98 y liquidez de $161M/día; movimiento chico y volátil sin setup claro."
+     },
+     {
+      "symbol": "ASTS",
+      "verdict": "vigilar",
+      "reason": "31.84 (-3%), plan en 34-35 con volumen en regular. Ayer tuvo 3.5x volumen, pero hoy no hay entrada con nivel cercano."
+     },
+     {
+      "symbol": "ANT",
+      "verdict": "descartar",
+      "reason": "Mueve -2.2% sin catalizador visible ni nivel de entrada; no persigo en pre-market."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "- **Vi:** los 7 stops de venta siguen activos en órdenes abiertas. Pre-market: NVDA en 135.16 (-4.4%), bajo el nivel de 141 de su plan; SNDK en 87.36 y ASTS en 31.84, lejos de sus niveles de entrada (96 y 34-35).\n- **Hice:** no envié órdenes. Evalué SNDK y ASTS en vigilar; IREN, ONDS y ANT en descartar, porque no hay nivel dentro de 1 ATR con riesgo definido ni volumen fiable en pre-market.\n- **Vigilo para la apertura:** NVDA solo con cierre de 30m sobre 141 y volumen (compra limitada 141-142, stop 129-130); SNDK con reclaim de 96 (stop ~93); ASTS en 34-35 con volumen. SPCX y WOLF salen si pierden 147.5 y 27.5; TSLA sin añadir (15%).",
+   "steps": 3,
+   "error": null,
+   "tools": [
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "NVDA"
+     },
+     "result": "NVDA: cierre previo 141.44 | hoy 135.16 (-4.4%) | 1d +0.2% | 5d +14.4% | 21d -3.0% | 63d -38.1% | vs SMA20 +0.9% | vs SMA50 -17.8% | ATR 5.4% | volumen ayer 0.71x | momentum 12-1 -16.0% (#95)\nBarras de 30 min de hoy:\n04:00 O135.20 H136.49 L134.77 C136.30 V0\n04:30 O136.25 H136.47 L134.56 C135.23 V0\n05:00 O135.25 H135.50 L135.02 C135.16 V0"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "SNDK"
+     },
+     "result": "SNDK: cierre previo 91.85 | hoy 87.36 (-4.9%) | 1d -0.5% | 5d +6.6% | 21d -2.7% | 63d -61.1% | vs SMA20 +2.7% | vs SMA50 -22.9% | ATR 9.6% | volumen ayer 0.82x | momentum 12-1 — (#None)\nBarras de 30 min de hoy:\n04:00 O87.43 H88.11 L87.07 C87.75 V0\n04:30 O87.78 H87.85 L87.08 C87.50 V0\n05:00 O87.50 H87.60 L87.31 C87.36 V0"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "ASTS"
+     },
+     "result": "ASTS: cierre previo 32.83 | hoy 31.84 (-3.0%) | 1d +16.8% | 5d +40.1% | 21d +28.5% | 63d -48.4% | vs SMA20 +22.8% | vs SMA50 -0.4% | ATR 7.8% | volumen ayer 3.47x | momentum 12-1 — (#None)\nBarras de 30 min de hoy:\n04:00 O31.57 H31.97 L31.57 C31.89 V0\n04:30 O31.96 H31.96 L31.65 C31.86 V0\n05:00 O31.87 H31.87 L31.74 C31.84 V0"
+    },
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "SNDK",
+        "verdict": "vigilar",
+        "reason": "Sigue en 87.4 (-4.9%), a ~9% del reclaim de 96 del plan. ATR 9.6%, sin volumen fiable en pre-market. Compra solo tras reclaim de 96 con volumen en regular, stop ~93."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "descartar",
+        "reason": "Cae -3.9% sin nivel técnico definido ni volumen relativo confirmado; sin plan con riesgo acotado."
+       },
+       {
+        "symbol": "ONDS",
+        "verdict": "descartar",
+        "reason": "Precio de 4.98 y liquidez de $161M/día; movimiento chico y volátil sin setup claro."
+       },
+       {
+        "symbol": "ASTS",
+        "verdict": "vigilar",
+        "reason": "31.84 (-3%), plan en 34-35 con volumen en regular. Ayer tuvo 3.5x volumen, pero hoy no hay entrada con nivel cercano."
+       },
+       {
+        "symbol": "ANT",
+        "verdict": "descartar",
+        "reason": "Mueve -2.2% sin catalizador visible ni nivel de entrada; no persigo en pre-market."
+       }
+      ]
+     },
+     "result": "Registrado: SNDK, IREN, ONDS, ASTS, ANT. Pantalla evaluada."
+    }
+   ],
+   "orders": [],
+   "notes": [],
+   "research": [],
+   "cost": {
+    "usd": 0.003989,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.003989,
+      "calls": 3,
+      "tokens": 33988
+     }
+    }
+   },
+   "account": {
+    "equity": 100157.59,
+    "cash": 36431.86,
+    "buying_power": 312098.85,
+    "last_equity": 102034.62
+   },
+   "positions": 7
   }
  ],
- "spent_usd": 0.00885
+ "spent_usd": 0.012839
 }
