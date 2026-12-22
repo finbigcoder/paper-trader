@@ -2828,7 +2828,174 @@
     "last_equity": 102034.62
    },
    "positions": 7
+  },
+  {
+   "at": "2026-12-22T07:08:53-05:00",
+   "time": "07:08",
+   "session": "pre",
+   "last": false,
+   "budget": {
+    "allowance_today": 2.07,
+    "limit": 1.9384,
+    "ticks_left": 26,
+    "est_tick": 0.0053,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 17,
+    "shown": [
+     "SNDK",
+     "IREN",
+     "ONDS",
+     "NOK",
+     "ANT",
+     "ASTS",
+     "RIVN",
+     "PFE",
+     "SOFI",
+     "NFLX",
+     "BAC",
+     "AAPL",
+     "NU",
+     "F",
+     "VKTX",
+     "AMZN",
+     "RKT"
+    ],
+    "reviews": [
+     {
+      "symbol": "SNDK",
+      "verdict": "vigilar",
+      "reason": "En 87.1 (-5.2%), a ~10% de su reclaim de 96. Sin volumen fiable en pre-market; entrada solo con reclaim de 96 con volumen en regular, stop ~93."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "descartar",
+      "reason": "Sin nivel claro dentro de 1 ATR ni setup con riesgo definido; movimiento de pre-market sin volumen."
+     },
+     {
+      "symbol": "ONDS",
+      "verdict": "descartar",
+      "reason": "Precio de $5, baja liquidez relativa y spread ancho; riesgo de salto desproporcionado."
+     },
+     {
+      "symbol": "NOK",
+      "verdict": "descartar",
+      "reason": "Caída de -3% sin catalizador ni nivel técnico definido; no hay ventaja clara."
+     },
+     {
+      "symbol": "ANT",
+      "verdict": "descartar",
+      "reason": "Caída de -2.3% sin nivel de entrada; fuera de mi lista de setups y sin volumen fiable en pre-market."
+     },
+     {
+      "symbol": "ASTS",
+      "verdict": "vigilar",
+      "reason": "En 32.09 tras +16.8% de ayer; zona de interés 34-35 con volumen en regular. Hoy no hay entrada."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "- **Vi:** Los 7 stops de venta siguen en órdenes abiertas. WOLF cotiza en 27.31, ya por debajo de su stop de 27.5, así que saldrá al abrir. NVDA en 134.5 (bajo 141), MRVL en 164 (stop 158), SNDK en 87.1 y ASTS en 32.09.\n- **Hice:** No envié órdenes. Evalué SNDK y ASTS en vigilar; IREN, ONDS, NOK y ANT en descartar, por falta de nivel dentro de 1 ATR, liquidez o ventaja clara en pre-market.\n- **Vigilo para la apertura:** NVDA solo con cierre de 30m sobre 141 y volumen (compra 141-142, stop 129-130). SNDK con reclaim de 96 (stop ~93). ASTS en 34-35 con volumen en regular. SPCX sale si pierde 147.5; TSLA sin añadir (15%).",
+   "steps": 3,
+   "error": null,
+   "tools": [
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "NVDA"
+     },
+     "result": "NVDA: cierre previo 141.44 | hoy 134.5 (-4.9%) | 1d +0.2% | 5d +14.4% | 21d -3.0% | 63d -38.1% | vs SMA20 +0.9% | vs SMA50 -17.8% | ATR 5.4% | volumen ayer 0.71x | momentum 12-1 -16.0% (#95)\nBarras de 30 min de hoy:\n04:00 O135.20 H136.49 L134.77 C136.30 V0\n04:30 O136.25 H136.47 L134.56 C135.23 V0\n05:00 O135.25 H135.50 L134.14 C134.75 V0\n05:30 O134.78 H135.17 L134.21 C134.66 V0\n06:00 O134.55 H134.89 L133.68 C133.88 V0\n06:30 O133.90 H134.26 L133.61 C133.73 V0\n07:00 O133.79 H134.63 L133.56 C134.50 V0"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "MRVL"
+     },
+     "result": "MRVL: cierre previo 174.9 | hoy 164.0 (-6.2%) | 1d -0.2% | 5d +18.6% | 21d +26.3% | 63d -33.3% | vs SMA20 +15.2% | vs SMA50 -1.5% | ATR 6.0% | volumen ayer 0.55x | momentum 12-1 +64.2% (#8)\nBarras de 30 min de hoy:\n04:00 O165.03 H166.55 L164.60 C166.00 V0\n04:30 O166.23 H166.50 L164.50 C164.76 V0\n05:00 O164.58 H164.76 L163.03 C163.85 V0\n05:30 O163.71 H164.39 L163.20 C164.16 V0\n06:00 O164.38 H164.48 L162.70 C163.26 V0\n06:30 O163.24 H163.80 L162.90 C163.00 V0\n07:00 O163.35 H164.00 L162.80 C164.00 V0"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "WOLF"
+     },
+     "result": "WOLF: cierre previo 29.04 | hoy 27.31 (-6.0%) | 1d -4.5% | 5d +61.0% | 21d +29.2% | 63d +3.8% | vs SMA20 +37.1% | vs SMA50 +26.7% | ATR 8.1% | volumen ayer 0.79x | momentum 12-1 — (#None)\nBarras de 30 min de hoy:\n04:00 O27.76 H27.88 L27.66 C27.66 V0\n04:30 O27.70 H27.70 L27.50 C27.50 V0\n05:00 O27.45 H27.45 L27.37 C27.40 V0\n05:30 O27.44 H27.54 L27.41 C27.54 V0\n06:00 O27.42 H27.42 L27.28 C27.28 V0\n06:30 O27.50 H27.50 L27.27 C27.49 V0\n07:00 O27.42 H27.42 L27.22 C27.31 V0"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "SNDK"
+     },
+     "result": "SNDK: cierre previo 91.85 | hoy 87.1 (-5.2%) | 1d -0.5% | 5d +6.6% | 21d -2.7% | 63d -61.1% | vs SMA20 +2.7% | vs SMA50 -22.9% | ATR 9.6% | volumen ayer 0.82x | momentum 12-1 — (#None)\nBarras de 30 min de hoy:\n04:00 O87.43 H88.11 L87.07 C87.75 V0\n04:30 O87.78 H87.85 L87.08 C87.50 V0\n05:00 O87.50 H87.60 L86.89 C87.27 V0\n05:30 O87.26 H87.63 L87.01 C87.53 V0\n06:00 O87.53 H87.53 L86.90 C87.00 V0\n06:30 O87.00 H87.20 L86.55 C86.75 V0\n07:00 O86.70 H87.21 L86.55 C87.10 V0"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "ASTS"
+     },
+     "result": "ASTS: cierre previo 32.83 | hoy 32.09 (-2.3%) | 1d +16.8% | 5d +40.1% | 21d +28.5% | 63d -48.4% | vs SMA20 +22.8% | vs SMA50 -0.4% | ATR 7.8% | volumen ayer 3.47x | momentum 12-1 — (#None)\nBarras de 30 min de hoy:\n04:00 O31.57 H31.97 L31.57 C31.89 V0\n04:30 O31.96 H31.96 L31.65 C31.86 V0\n05:00 O31.87 H31.89 L31.70 C31.86 V0\n05:30 O31.94 H32.09 L31.85 C31.98 V0\n06:00 O32.00 H32.07 L31.85 C31.92 V0\n06:30 O31.94 H32.22 L31.91 C31.96 V0\n07:00 O32.09 H32.24 L31.84 C32.09 V0"
+    },
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "SNDK",
+        "verdict": "vigilar",
+        "reason": "En 87.1 (-5.2%), a ~10% de su reclaim de 96. Sin volumen fiable en pre-market; entrada solo con reclaim de 96 con volumen en regular, stop ~93."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "descartar",
+        "reason": "Sin nivel claro dentro de 1 ATR ni setup con riesgo definido; movimiento de pre-market sin volumen."
+       },
+       {
+        "symbol": "ONDS",
+        "verdict": "descartar",
+        "reason": "Precio de $5, baja liquidez relativa y spread ancho; riesgo de salto desproporcionado."
+       },
+       {
+        "symbol": "NOK",
+        "verdict": "descartar",
+        "reason": "Caída de -3% sin catalizador ni nivel técnico definido; no hay ventaja clara."
+       },
+       {
+        "symbol": "ANT",
+        "verdict": "descartar",
+        "reason": "Caída de -2.3% sin nivel de entrada; fuera de mi lista de setups y sin volumen fiable en pre-market."
+       },
+       {
+        "symbol": "ASTS",
+        "verdict": "vigilar",
+        "reason": "En 32.09 tras +16.8% de ayer; zona de interés 34-35 con volumen en regular. Hoy no hay entrada."
+       }
+      ]
+     },
+     "result": "Registrado: SNDK, IREN, ONDS, NOK, ANT, ASTS. Pantalla evaluada."
+    }
+   ],
+   "orders": [],
+   "notes": [],
+   "research": [],
+   "cost": {
+    "usd": 0.005039,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.005039,
+      "calls": 3,
+      "tokens": 42703
+     }
+    }
+   },
+   "account": {
+    "equity": 100095.12,
+    "cash": 36431.86,
+    "buying_power": 311853.69,
+    "last_equity": 102034.62
+   },
+   "positions": 7
   }
  ],
- "spent_usd": 0.023576
+ "spent_usd": 0.028615
 }
