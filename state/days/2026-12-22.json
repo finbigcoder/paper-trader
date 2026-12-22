@@ -2412,7 +2412,139 @@
     "last_equity": 102034.62
    },
    "positions": 7
+  },
+  {
+   "at": "2026-12-22T05:38:33-05:00",
+   "time": "05:38",
+   "session": "pre",
+   "last": false,
+   "budget": {
+    "allowance_today": 2.0821,
+    "limit": 1.9286,
+    "ticks_left": 29,
+    "est_tick": 0.0055,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 17,
+    "shown": [
+     "SNDK",
+     "IREN",
+     "ONDS",
+     "NOK",
+     "ANT",
+     "ASTS",
+     "PFE",
+     "RIVN",
+     "NFLX",
+     "SOFI",
+     "BAC",
+     "AAPL",
+     "NU",
+     "F",
+     "VKTX",
+     "AMZN",
+     "RKT"
+    ],
+    "reviews": [
+     {
+      "symbol": "SNDK",
+      "verdict": "vigilar",
+      "reason": "Último 87.4 (-4.8%). Plan: compra solo con reclaim de 96 y volumen en regular, stop ~93. Está a ~10% del nivel y en pre-market el volumen no es fiable. Sin entrada ahora."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "descartar",
+      "reason": "-3.6% sin nivel técnico claro dentro de 1 ATR ni volumen relativo confirmado. Volatilidad alta para riesgo definido."
+     },
+     {
+      "symbol": "ONDS",
+      "verdict": "descartar",
+      "reason": "Precio ~$5, en el límite del filtro. Spread ancho, liquidez tenue y sin setup. Riesgo de salto alto para una operación chica."
+     },
+     {
+      "symbol": "NOK",
+      "verdict": "descartar",
+      "reason": "-2.8% sin catalizador ni nivel de entrada definido. Sin ventaja frente a las posiciones que ya tengo."
+     },
+     {
+      "symbol": "ANT",
+      "verdict": "descartar",
+      "reason": "-2.7% en pre-market sin volumen fiable ni nivel dentro de 1 ATR. Ya evaluada en despertares previos; no perseguir."
+     },
+     {
+      "symbol": "ASTS",
+      "verdict": "vigilar",
+      "reason": "Último 32.05 (-2.4%). Plan: recuperar 34-35 con volumen en regular. Sin entrada ahora."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "- **Vi:** Los 7 stops de venta siguen activos en órdenes abiertas (TSLA 352, MRVL 158, SPCX 147.5, NET 338, NVDA 129.5, WOLF 27.5, ORCL 104). En la pantalla, SNDK está en 87.4 (-4.8%) y ASTS en 32.05 (-2.4%), lejos de sus niveles de entrada (96 y 34-35).\n- **Hice:** No envié órdenes. Dejé SNDK y ASTS en vigilar; IREN, ONDS, NOK y ANT en descartar por falta de nivel dentro de 1 ATR, volumen fiable o ventaja clara. Pre-market no tiene volumen confiable.\n- **Vigilo para la apertura:** NVDA solo con cierre de 30m sobre 141 y volumen (compra limitada 141-142, stop 129-130). SNDK con reclaim de 96 (stop ~93). ASTS con 34-35 y volumen. SPCX y WOLF salen si pierden 147.5 y 27.5; TSLA sin añadir por el 15% de la cuenta.",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "SNDK",
+        "verdict": "vigilar",
+        "reason": "Último 87.4 (-4.8%). Plan: compra solo con reclaim de 96 y volumen en regular, stop ~93. Está a ~10% del nivel y en pre-market el volumen no es fiable. Sin entrada ahora."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "descartar",
+        "reason": "-3.6% sin nivel técnico claro dentro de 1 ATR ni volumen relativo confirmado. Volatilidad alta para riesgo definido."
+       },
+       {
+        "symbol": "ONDS",
+        "verdict": "descartar",
+        "reason": "Precio ~$5, en el límite del filtro. Spread ancho, liquidez tenue y sin setup. Riesgo de salto alto para una operación chica."
+       },
+       {
+        "symbol": "NOK",
+        "verdict": "descartar",
+        "reason": "-2.8% sin catalizador ni nivel de entrada definido. Sin ventaja frente a las posiciones que ya tengo."
+       },
+       {
+        "symbol": "ANT",
+        "verdict": "descartar",
+        "reason": "-2.7% en pre-market sin volumen fiable ni nivel dentro de 1 ATR. Ya evaluada en despertares previos; no perseguir."
+       },
+       {
+        "symbol": "ASTS",
+        "verdict": "vigilar",
+        "reason": "Último 32.05 (-2.4%). Plan: recuperar 34-35 con volumen en regular. Sin entrada ahora."
+       }
+      ]
+     },
+     "result": "Registrado: SNDK, IREN, ONDS, NOK, ANT, ASTS. Pantalla evaluada."
+    }
+   ],
+   "orders": [],
+   "notes": [],
+   "research": [],
+   "cost": {
+    "usd": 0.003,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.003,
+      "calls": 2,
+      "tokens": 23482
+     }
+    }
+   },
+   "account": {
+    "equity": 100148.52,
+    "cash": 36431.86,
+    "buying_power": 312045.96,
+    "last_equity": 102034.62
+   },
+   "positions": 7
   }
  ],
- "spent_usd": 0.012839
+ "spent_usd": 0.015839
 }
