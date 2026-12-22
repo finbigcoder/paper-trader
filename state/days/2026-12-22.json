@@ -2995,7 +2995,146 @@
     "last_equity": 102034.62
    },
    "positions": 7
+  },
+  {
+   "at": "2026-12-22T07:38:40-05:00",
+   "time": "07:38",
+   "session": "pre",
+   "last": false,
+   "budget": {
+    "allowance_today": 2.0644,
+    "limit": 1.9378,
+    "ticks_left": 25,
+    "est_tick": 0.0053,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 17,
+    "shown": [
+     "SNDK",
+     "IREN",
+     "ONDS",
+     "ANT",
+     "NOK",
+     "ASTS",
+     "PFE",
+     "SOFI",
+     "RIVN",
+     "NFLX",
+     "AAPL",
+     "BAC",
+     "NU",
+     "VKTX",
+     "F",
+     "AMZN",
+     "RKT"
+    ],
+    "reviews": [
+     {
+      "symbol": "SNDK",
+      "verdict": "vigilar",
+      "reason": "Último 86.47 (-5.9%), a ~10% de su reclaim de 96. Sin volumen fiable en pre-market. Entrada solo con reclaim de 96 con volumen en regular, stop ~93, tamaño pequeño."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "descartar",
+      "reason": "-4.1% sin nivel técnico claro dentro de 1 ATR ni volumen relativo confirmado; pre-market sin liquidez fiable."
+     },
+     {
+      "symbol": "ONDS",
+      "verdict": "descartar",
+      "reason": "Precio ~$5, volátil y poco líquido ($161M/día). Caída sin setup con riesgo definido."
+     },
+     {
+      "symbol": "ANT",
+      "verdict": "descartar",
+      "reason": "-3.5% sin nivel ni catalizador claro; no hay ventaja frente al riesgo de salto en pre-market."
+     },
+     {
+      "symbol": "NOK",
+      "verdict": "descartar",
+      "reason": "-3.2% a $8.10, sin nivel dentro de 1 ATR ni volumen confirmado."
+     },
+     {
+      "symbol": "ASTS",
+      "verdict": "vigilar",
+      "reason": "32.13 (-2.1%), lejos de su zona de 34-35. Solo considerar con recuperación de 34-35 con volumen en regular."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "- **Vi:** los 7 stops de venta siguen en órdenes abiertas. WOLF cotiza en 27.36 (-5.8%), por debajo de su stop de 27.5, así que su salida se ejecutará al abrir. NVDA en ~134.3, bajo el nivel de 141 de su plan, y SNDK en 86.5 (-5.9%), lejos del reclaim de 96.\n- **Hice:** no envié órdenes. Evalué la pantalla: SNDK y ASTS en vigilar; IREN, ONDS, ANT y NOK en descartar, por falta de nivel dentro de 1 ATR, liquidez o volumen fiable en pre-market.\n- **Vigilo para la apertura:** NVDA solo con cierre de 30m sobre 141 y volumen (compra limitada 141-142, stop 129-130). SNDK con reclaim de 96 (stop ~93). ASTS en 34-35 con volumen en regular. SPCX sale si pierde 147.5; TSLA sin añadir (15%).",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "SNDK",
+        "verdict": "vigilar",
+        "reason": "Último 86.47 (-5.9%), a ~10% de su reclaim de 96. Sin volumen fiable en pre-market. Entrada solo con reclaim de 96 con volumen en regular, stop ~93, tamaño pequeño."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "descartar",
+        "reason": "-4.1% sin nivel técnico claro dentro de 1 ATR ni volumen relativo confirmado; pre-market sin liquidez fiable."
+       },
+       {
+        "symbol": "ONDS",
+        "verdict": "descartar",
+        "reason": "Precio ~$5, volátil y poco líquido ($161M/día). Caída sin setup con riesgo definido."
+       },
+       {
+        "symbol": "ANT",
+        "verdict": "descartar",
+        "reason": "-3.5% sin nivel ni catalizador claro; no hay ventaja frente al riesgo de salto en pre-market."
+       },
+       {
+        "symbol": "NOK",
+        "verdict": "descartar",
+        "reason": "-3.2% a $8.10, sin nivel dentro de 1 ATR ni volumen confirmado."
+       },
+       {
+        "symbol": "ASTS",
+        "verdict": "vigilar",
+        "reason": "32.13 (-2.1%), lejos de su zona de 34-35. Solo considerar con recuperación de 34-35 con volumen en regular."
+       }
+      ]
+     },
+     "result": "Registrado: SNDK, IREN, ONDS, ANT, NOK, ASTS. Pantalla evaluada."
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "WOLF"
+     },
+     "result": "WOLF: cierre previo 29.04 | hoy 27.36 (-5.8%) | 1d -4.5% | 5d +61.0% | 21d +29.2% | 63d +3.8% | vs SMA20 +37.1% | vs SMA50 +26.7% | ATR 8.1% | volumen ayer 0.79x | momentum 12-1 — (#None)\nBarras de 30 min de hoy:\n04:00 O27.76 H27.88 L27.66 C27.66 V0\n04:30 O27.70 H27.70 L27.50 C27.50 V0\n05:00 O27.45 H27.45 L27.37 C27.40 V0\n05:30 O27.44 H27.54 L27.41 C27.54 V0\n06:00 O27.42 H27.42 L27.28 C27.28 V0\n06:30 O27.50 H27.50 L27.27 C27.48 V0\n07:00 O27.43 H27.44 L27.22 C27.28 V0\n07:30 O27.36 H27.36 L27.36 C27.36 V0"
+    }
+   ],
+   "orders": [],
+   "notes": [],
+   "research": [],
+   "cost": {
+    "usd": 0.003381,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.003381,
+      "calls": 2,
+      "tokens": 27318
+     }
+    }
+   },
+   "account": {
+    "equity": 100010.51,
+    "cash": 36431.86,
+    "buying_power": 311642.06,
+    "last_equity": 102034.62
+   },
+   "positions": 7
   }
  ],
- "spent_usd": 0.028615
+ "spent_usd": 0.031996
 }
