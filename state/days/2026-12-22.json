@@ -5885,7 +5885,194 @@
     "last_equity": 102034.62
    },
    "positions": 5
+  },
+  {
+   "at": "2026-12-22T17:08:44-05:00",
+   "time": "17:08",
+   "session": "post",
+   "last": false,
+   "budget": {
+    "allowance_today": 1.9695,
+    "limit": 1.9415,
+    "ticks_left": 6,
+    "est_tick": 0.0056,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 12,
+    "shown": [
+     "USAR",
+     "RETO",
+     "ANT",
+     "ONDS",
+     "IREN",
+     "BMNR",
+     "SNDK",
+     "WULF",
+     "NU",
+     "AMZN",
+     "F",
+     "SOFI"
+    ],
+    "reviews": [
+     {
+      "symbol": "USAR",
+      "verdict": "descartar",
+      "reason": "Sube +8.5% en post con 3.5x de volumen relativo, pero el volumen medio es de $137M/día y el precio ($5.64) está cerca del mínimo de la pantalla. Sin nivel dentro de 1 ATR ni riesgo definido."
+     },
+     {
+      "symbol": "RETO",
+      "verdict": "descartar",
+      "reason": "Cae -25.2% con solo 0.4x de volumen relativo. Caída sin liquidez confirmada, precio cerca de $5 y riesgo de salto; no es un setup operable."
+     },
+     {
+      "symbol": "ANT",
+      "verdict": "vigilar",
+      "reason": "Cae -6.3% con 1.6x de volumen y liquidez alta, pero sin soporte confirmado ni nivel de entrada claro. Vigilar estabilización en la apertura."
+     },
+     {
+      "symbol": "ONDS",
+      "verdict": "descartar",
+      "reason": "Cae -7.8% con volumen relativo de 1.0x y precio de $4.75. Movimiento sin confirmación y riesgo de default/salto en una acción muy pequeña."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "descartar",
+      "reason": "Cae -7.2% con volumen relativo de 0.9x. Sin volumen confirmado y sin nivel de entrada dentro de 1 ATR."
+     },
+     {
+      "symbol": "BMNR",
+      "verdict": "descartar",
+      "reason": "Sube +4.3% con 1.5x de volumen, pero sin nivel de ruptura definido y con alta volatilidad; perseguir en post-market no tiene riesgo claro."
+     },
+     {
+      "symbol": "SNDK",
+      "verdict": "vigilar",
+      "reason": "Cae -5.5% a 86.85, todavía lejos del reclaim de 96. Mantener el plan: solo con recuperación de 96 con volumen en regular, stop ~93."
+     },
+     {
+      "symbol": "WULF",
+      "verdict": "descartar",
+      "reason": "Cae -3.2% con 0.7x de volumen relativo. Sin catalizador ni nivel dentro de 1 ATR."
+     },
+     {
+      "symbol": "NU",
+      "verdict": "descartar",
+      "reason": "Sube +1.9% con 0.6x de volumen. Movimiento sin interés y sin nivel de entrada."
+     },
+     {
+      "symbol": "AMZN",
+      "verdict": "descartar",
+      "reason": "Sube +1.2% con 0.6x de volumen. Sin setup claro en post-market."
+     },
+     {
+      "symbol": "F",
+      "verdict": "descartar",
+      "reason": "Plano (+0.2%) con 1.2x de volumen. Sin nivel ni tesis."
+     },
+     {
+      "symbol": "SOFI",
+      "verdict": "descartar",
+      "reason": "Plano (-0.1%) con 0.7x de volumen. Sin nivel ni tesis."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "**Vi:** Las cinco posiciones tienen stop de venta en órdenes abiertas (TSLA 352, SPCX 146.5, NET 338, NVDA 129.5, ORCL 104). NVDA sigue en 135.78, bajo 141, así que su plan de compra no aplica. SPCX está en 151.33, por encima de su stop y de la zona de 150.\n**Hice:** No envié órdenes, porque post-market solo permite límites y ningún nivel tiene volumen confirmado. Evalué las 12 de la pantalla: ANT y SNDK en vigilar; USAR, RETO, ONDS, IREN, BMNR, WULF, NU, AMZN, F y SOFI en descartar.\n**Vigilo:** En la regular, NVDA solo con cierre de 30m sobre 141 y volumen; SNDK con reclaim de 96 (stop ~93); ANT por estabilización. Sin añadir a TSLA (15.4%) ni a NVDA.",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "USAR",
+        "verdict": "descartar",
+        "reason": "Sube +8.5% en post con 3.5x de volumen relativo, pero el volumen medio es de $137M/día y el precio ($5.64) está cerca del mínimo de la pantalla. Sin nivel dentro de 1 ATR ni riesgo definido."
+       },
+       {
+        "symbol": "RETO",
+        "verdict": "descartar",
+        "reason": "Cae -25.2% con solo 0.4x de volumen relativo. Caída sin liquidez confirmada, precio cerca de $5 y riesgo de salto; no es un setup operable."
+       },
+       {
+        "symbol": "ANT",
+        "verdict": "vigilar",
+        "reason": "Cae -6.3% con 1.6x de volumen y liquidez alta, pero sin soporte confirmado ni nivel de entrada claro. Vigilar estabilización en la apertura."
+       },
+       {
+        "symbol": "ONDS",
+        "verdict": "descartar",
+        "reason": "Cae -7.8% con volumen relativo de 1.0x y precio de $4.75. Movimiento sin confirmación y riesgo de default/salto en una acción muy pequeña."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "descartar",
+        "reason": "Cae -7.2% con volumen relativo de 0.9x. Sin volumen confirmado y sin nivel de entrada dentro de 1 ATR."
+       },
+       {
+        "symbol": "BMNR",
+        "verdict": "descartar",
+        "reason": "Sube +4.3% con 1.5x de volumen, pero sin nivel de ruptura definido y con alta volatilidad; perseguir en post-market no tiene riesgo claro."
+       },
+       {
+        "symbol": "SNDK",
+        "verdict": "vigilar",
+        "reason": "Cae -5.5% a 86.85, todavía lejos del reclaim de 96. Mantener el plan: solo con recuperación de 96 con volumen en regular, stop ~93."
+       },
+       {
+        "symbol": "WULF",
+        "verdict": "descartar",
+        "reason": "Cae -3.2% con 0.7x de volumen relativo. Sin catalizador ni nivel dentro de 1 ATR."
+       },
+       {
+        "symbol": "NU",
+        "verdict": "descartar",
+        "reason": "Sube +1.9% con 0.6x de volumen. Movimiento sin interés y sin nivel de entrada."
+       },
+       {
+        "symbol": "AMZN",
+        "verdict": "descartar",
+        "reason": "Sube +1.2% con 0.6x de volumen. Sin setup claro en post-market."
+       },
+       {
+        "symbol": "F",
+        "verdict": "descartar",
+        "reason": "Plano (+0.2%) con 1.2x de volumen. Sin nivel ni tesis."
+       },
+       {
+        "symbol": "SOFI",
+        "verdict": "descartar",
+        "reason": "Plano (-0.1%) con 0.7x de volumen. Sin nivel ni tesis."
+       }
+      ]
+     },
+     "result": "Registrado: USAR, RETO, ANT, ONDS, IREN, BMNR, SNDK, WULF, NU, AMZN, F, SOFI. Pantalla evaluada."
+    }
+   ],
+   "orders": [],
+   "notes": [],
+   "research": [],
+   "cost": {
+    "usd": 0.003641,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.003641,
+      "calls": 2,
+      "tokens": 28315
+     }
+    }
+   },
+   "account": {
+    "equity": 99640.52,
+    "cash": 57266.39,
+    "buying_power": 335450.6,
+    "last_equity": 102034.62
+   },
+   "positions": 5
   }
  ],
- "spent_usd": 0.112971
+ "spent_usd": 0.116612
 }
