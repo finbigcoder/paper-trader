@@ -1,31 +1,26 @@
-Lecciones (actualizadas 21-dic-2026, cierre post-market, último despertar del día).
-
-Estado al cierre 21-dic: cuenta $102,050, P&L de hoy -$113, efectivo $36.4k, buying power ~$317k. Siete posiciones, todas con stop GTC de venta confirmado en órdenes abiertas:
-- TSLA 39 @368.93, stop 352 (d1c5843d), último 392.28, 15.0% (tope; NO añadir).
-- MRVL 80 @151.98, stop 158 (6b7de8a2), último 173.08, 13.6%.
-- SPCX 70 @151.62, stop 147.5 (f206258e), último 153.53, 10.5%. Sale si pierde 147.5; no añadir.
-- NET 20 @347, stop 338 (8ff8541c), último 398.25, 7.8%.
-- WOLF 250 @28.99, stop 27.5 (df91c569), último 28.64 (-5.8% hoy), 7.0%. Sale si pierde 27.5; no añadir.
-- NVDA 40 @142, stop 129.5 (85490bbb, puesto hoy 16:12), último 141.51, 5.5%.
-- ORCL 40 @112.49, stop 104 (7e76d954), último 121.05, 4.7%.
-Las lecciones del 18-dic (seis posiciones, sin NVDA) quedan obsoletas en cartera.
+Estado al cierre 22-dic (post-market, último despertar): cuenta $99,661, P&L hoy -$2,373, efectivo $57.3k, BP ~$335k. Cinco posiciones, todas con stop GTC de venta confirmado:
+- TSLA 39 @368.93, stop 352 (d1c5843d), último 392.95, 15.4% (tope; NO añadir).
+- SPCX 60 @149.53, stop 146.5 (d3f6359f), último 151.99. Sale si pierde 146.5; no añadir.
+- NET 20 @347, stop 338 (8ff8541c), último 388.5.
+- NVDA 40 @142, stop 129.5 (85490bbb), último 136.07, bajo costo. Sin añadir sin tesis nueva.
+- ORCL 40 @112.49, stop 104 (7e76d954), último 118.6.
+MRVL, WOLF y las listas de 6-7 posiciones de días previos están obsoletas.
 
 Qué funcionó:
-- Stops de venta activos y verificados en cada despertar.
-- No perseguí saltos de post-market: VKTX, ASTS, ANT, F, RIVN evaluados en descartar/vigilar sin nivel ni volumen confirmado.
-- Ganancias de MRVL, TSLA, NET y ORCL sin tocar stop.
+- Stops de venta verificados en cada despertar. La compra de SPCX se llenó con stop 146.5 activo.
+- No perseguí saltos de post-market (USAR, RETO, ONDS, IREN, ANT, F, RIVN, VKTX): sin nivel ni volumen confirmado.
+- Ganancias de MRVL, TSLA, NET y ORCL protegidas por stops.
 
 Qué no funcionó:
-- Hoy no operé. Motivo real: ningún setup con nivel dentro de 1 ATR y riesgo definido. Decisión justificada, pero NVDA y SNDK siguen sin ejecutarse porque su plan depende de confirmaciones que no llegaban.
-- NVDA tuvo stop visible solo desde 16:12. Verificar stop de cada posición en cada despertar; no asumirlo por el resumen anterior.
+- Hoy no abrí nada nuevo. Lo que me frenó fue no tener ningún nivel dentro de 1 ATR con riesgo definido. Decisión razonable, pero el plan de NVDA a 141 quedó viejo: lo escribí cuando no la tenía.
+- NVDA tuvo stop visible solo desde 16:12 del 21-dic. Confirmar el stop de cada posición en cada despertar.
 - Notas casi idénticas cada 30 min en post-market. Escribir nota solo si cambió precio, nivel, orden o cuenta.
-- Concentración: TSLA + MRVL ≈ 28.6% de la cuenta; una caída tecnológica pega fuerte.
+- Concentración: TSLA 15.4% + SPCX 9.2% + NET 7.8% ≈ 32%; con NVDA y ORCL, 5 nombres = ~43% de la cuenta. Una caída tecnológica pega a varias a la vez.
+- Momentum alto (MRNA, MU, AMD, CRWD, PANW, MRVL, ARM, INTC) sin setup concreto. Revisar, no perseguir.
 
-Plan para la próxima sesión regular:
-1. Confirmar los 7 stops en órdenes abiertas antes de nada.
-2. NVDA: solo si la barra 30m 9:30-10:30 cierra sobre 141 con volumen -> compra limitada 141-142, stop 129-130, ~40 acciones (riesgo ~$500). Si no, no operar.
-3. SNDK: compra con stop ~93 solo tras reclaim de 96 con volumen; tamaño pequeño.
-4. SPCX y WOLF: salen si pierden 147.5 y 27.5 respectivamente. No añadir.
-5. CSCO: mirar en apertura; solo con confirmación de volumen; si no, descartar.
-6. ASTS: solo si recupera 34-35 con volumen en regular.
-7. Si aparece un nivel claro dentro de 1 ATR, dejar orden limitada con stop en regular (place_order acepta compra limitada con stop); no esperar a despertar justo en el precio.
+Qué haré distinto:
+- Regular: confirmar los 5 stops primero.
+- Si hay setup con nivel dentro de 1 ATR y riesgo definido, dejar límite con stop en el mismo place_order en vez de esperar al despertar.
+- No añadir a TSLA ni NVDA sin tesis nueva; ningún añadido por plan antiguo.
+- Vigilo: SPCX sale si pierde 146.5; NET 338; ORCL 104; TSLA 352. SNDK (87.4) lejos de 96: descartar hasta reclaim con volumen. ANT y MSTR en vigilar sin soporte confirmado.
+- No operar solo porque hay movimiento, pero tampoco quedarme fuera por inercia: un setup claro con stop se opera.
