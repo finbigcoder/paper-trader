@@ -1,50 +1,64 @@
 {
- "updated_at": "2026-12-23T16:38:29-05:00",
+ "updated_at": "2026-12-23T17:08:30-05:00",
  "broker": "Alpaca paper",
  "account": {
-  "equity": 100089.88,
+  "equity": 100148.77,
   "cash": 57145.35,
-  "buying_power": 336510.5,
+  "buying_power": 323580.39,
   "last_equity": 99472.4
  },
  "positions": {
   "NET": {
    "qty": 20.0,
    "avg_price": 347.0,
-   "price": 394.5729,
-   "market_value": 7891.458,
-   "unrealized_pl": 951.458
+   "price": 395.31,
+   "market_value": 7906.2,
+   "unrealized_pl": 966.2
   },
   "NVDA": {
    "qty": 40.0,
    "avg_price": 142.0,
-   "price": 140.68,
-   "market_value": 5627.2,
-   "unrealized_pl": -52.8
+   "price": 141.2,
+   "market_value": 5648.0,
+   "unrealized_pl": -32.0
   },
   "ORCL": {
    "qty": 40.0,
    "avg_price": 112.49,
-   "price": 118.21,
-   "market_value": 4728.4,
-   "unrealized_pl": 228.8
+   "price": 118.47,
+   "market_value": 4738.8,
+   "unrealized_pl": 239.2
   },
   "SPCX": {
    "qty": 60.0,
    "avg_price": 149.53,
-   "price": 155.05,
-   "market_value": 9303.0,
-   "unrealized_pl": 331.2
+   "price": 155.3699,
+   "market_value": 9322.194,
+   "unrealized_pl": 350.394
   },
   "TSLA": {
    "qty": 39.0,
    "avg_price": 368.92641,
-   "price": 394.73,
-   "market_value": 15394.47,
-   "unrealized_pl": 1006.34001
+   "price": 394.57,
+   "market_value": 15388.23,
+   "unrealized_pl": 1000.10001
   }
  },
  "orders": [
+  {
+   "id": "1233149f-604e-4786-9c87-b616273f7e27",
+   "submitted_at": "2026-12-23T22:09:00.271288+00:00",
+   "symbol": "BMNR",
+   "limit_price": 13.1,
+   "stop_price": null,
+   "extended_hours": true,
+   "side": "buy",
+   "type": "limit",
+   "qty": 1000.0,
+   "filled_qty": 0.0,
+   "filled_avg_price": null,
+   "status": "new"
+  },
   {
    "id": "d82c2181-1ca7-4976-8e91-bcc9b82074da",
    "submitted_at": "2026-12-23T18:09:05.528275+00:00",
@@ -1429,20 +1443,6 @@
    "qty": 40.0,
    "filled_qty": 40.0,
    "filled_avg_price": 135.7,
-   "status": "filled"
-  },
-  {
-   "id": "ba60c338-6944-496a-815c-c5c26b33a1ea",
-   "submitted_at": "2026-11-20T19:09:12.638821+00:00",
-   "symbol": "NVDA",
-   "limit_price": null,
-   "stop_price": 137.5,
-   "extended_hours": false,
-   "side": "buy",
-   "type": "stop",
-   "qty": 40.0,
-   "filled_qty": 40.0,
-   "filled_avg_price": 160.5625,
    "status": "filled"
   }
  ],
