@@ -1,50 +1,85 @@
 {
- "updated_at": "2026-12-23T11:38:36-05:00",
+ "updated_at": "2026-12-23T12:08:38-05:00",
  "broker": "Alpaca paper",
  "account": {
-  "equity": 100126.33,
-  "cash": 57265.76,
-  "buying_power": 336809.94,
+  "equity": 99925.98,
+  "cash": 48371.76,
+  "buying_power": 325624.06,
   "last_equity": 99472.4
  },
  "positions": {
+  "MP": {
+   "qty": 200.0,
+   "avg_price": 44.47,
+   "price": 44.46,
+   "market_value": 8892.0,
+   "unrealized_pl": -2.0
+  },
   "NET": {
    "qty": 20.0,
    "avg_price": 347.0,
-   "price": 393.86,
-   "market_value": 7877.2,
-   "unrealized_pl": 937.2
+   "price": 392.73,
+   "market_value": 7854.6,
+   "unrealized_pl": 914.6
   },
   "NVDA": {
    "qty": 40.0,
    "avg_price": 142.0,
-   "price": 135.945,
-   "market_value": 5437.8,
-   "unrealized_pl": -242.2
+   "price": 135.79,
+   "market_value": 5431.6,
+   "unrealized_pl": -248.4
   },
   "ORCL": {
    "qty": 40.0,
    "avg_price": 112.49,
-   "price": 117.275,
-   "market_value": 4691.0,
-   "unrealized_pl": 191.4
+   "price": 116.94,
+   "market_value": 4677.6,
+   "unrealized_pl": 178.0
   },
   "SPCX": {
    "qty": 60.0,
    "avg_price": 149.53,
-   "price": 158.77,
-   "market_value": 9526.2,
-   "unrealized_pl": 554.4
+   "price": 157.172,
+   "market_value": 9430.32,
+   "unrealized_pl": 458.52
   },
   "TSLA": {
    "qty": 39.0,
    "avg_price": 368.92641,
-   "price": 393.0351,
-   "market_value": 15328.3689,
-   "unrealized_pl": 940.23891
+   "price": 391.5,
+   "market_value": 15268.5,
+   "unrealized_pl": 880.37001
   }
  },
  "orders": [
+  {
+   "id": "43dbb5f4-6672-4c30-87f1-5a1c59290e95",
+   "submitted_at": "2026-12-23T17:09:09.227152+00:00",
+   "symbol": "MP",
+   "limit_price": 44.55,
+   "stop_price": null,
+   "extended_hours": false,
+   "side": "buy",
+   "type": "limit",
+   "qty": 200.0,
+   "filled_qty": 200.0,
+   "filled_avg_price": 44.47,
+   "status": "filled"
+  },
+  {
+   "id": "347b42c5-e46f-496b-a9b4-6cb6ad7827d3",
+   "submitted_at": "2026-12-23T17:09:11.553912+00:00",
+   "symbol": "MP",
+   "limit_price": null,
+   "stop_price": 42.0,
+   "extended_hours": false,
+   "side": "sell",
+   "type": "stop",
+   "qty": 200.0,
+   "filled_qty": 0.0,
+   "filled_avg_price": null,
+   "status": "new"
+  },
   {
    "id": "a7f62af4-95b7-43cd-9a9d-d67cc615b9f8",
    "submitted_at": "2026-12-22T20:09:10.684442+00:00",
@@ -1416,34 +1451,6 @@
    "filled_qty": 0.0,
    "filled_avg_price": null,
    "status": "expired"
-  },
-  {
-   "id": "9fbabe60-095a-4ed6-941c-cb4848fe4a7f",
-   "submitted_at": "2026-11-19T18:38:53.807118+00:00",
-   "symbol": "INSM",
-   "limit_price": 139.5,
-   "stop_price": null,
-   "extended_hours": false,
-   "side": "buy",
-   "type": "limit",
-   "qty": 80.0,
-   "filled_qty": 0.0,
-   "filled_avg_price": null,
-   "status": "canceled"
-  },
-  {
-   "id": "40b95568-1501-477f-a2bc-a9db6660c17a",
-   "submitted_at": "2026-11-19T18:38:53.802585+00:00",
-   "symbol": "INSM",
-   "limit_price": null,
-   "stop_price": 136.5,
-   "extended_hours": false,
-   "side": "sell",
-   "type": "stop",
-   "qty": 80.0,
-   "filled_qty": 0.0,
-   "filled_avg_price": null,
-   "status": "canceled"
   }
  ],
  "equity_history": [
