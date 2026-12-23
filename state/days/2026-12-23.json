@@ -5885,7 +5885,181 @@
     "last_equity": 99472.4
    },
    "positions": 6
+  },
+  {
+   "at": "2026-12-23T15:08:23-05:00",
+   "time": "15:08",
+   "session": "regular",
+   "last": false,
+   "budget": {
+    "allowance_today": 2.2682,
+    "limit": 2.2186,
+    "ticks_left": 10,
+    "est_tick": 0.0055,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 11,
+    "shown": [
+     "USAR",
+     "UUUU",
+     "NUAI",
+     "ONDS",
+     "IREN",
+     "ANT",
+     "SNDK",
+     "WULF",
+     "CRWV",
+     "SOFI",
+     "AAL"
+    ],
+    "reviews": [
+     {
+      "symbol": "USAR",
+      "verdict": "vigilar",
+      "reason": "+29.8% con 5.3x volumen, pero sostiene 6.7-6.9 desde la apertura y sigue -24% en 21d y -35% vs SMA50. ATR 13.9%. Solo con cierre sobre 6.90 y volumen sostenido; stop bajo 6.40."
+     },
+     {
+      "symbol": "UUUU",
+      "verdict": "descartar",
+      "reason": "+19% con 12.6x volumen, pero el volumen grande llegó en picos puntuales (09:30, 12:00, 13:00) y no hay nivel limpio. Sin setup con riesgo definido."
+     },
+     {
+      "symbol": "NUAI",
+      "verdict": "descartar",
+      "reason": "Subió a 6.45 en la apertura y cedió a 5.6; el movimiento se devolvió. Sin nivel de entrada con stop claro."
+     },
+     {
+      "symbol": "ONDS",
+      "verdict": "descartar",
+      "reason": "-8.6% en 4.70, cerca del mínimo del día, sin volumen relativo alto (0.7x). Caída sin nivel técnico confirmado."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "descartar",
+      "reason": "-8% con volumen bajo (0.6x), 21d -6% y 63d -72%. Sin soporte ni nivel de reclaim claro para operar."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "Vi que los seis stops de venta siguen activos (TSLA 352, SPCX 146.5, NET 338, NVDA 129.5, ORCL 104, MP 43.8). MP cotiza en 44.48, casi en mi entrada de 44.47, y NVDA en 139.71, sin cierre de 30m sobre 141.\nHice: no envié órdenes ni cambié stops. Evalué USAR, UUUU, NUAI, ONDS e IREN: USAR en vigilar (salto de +29.8% que sostiene 6.7-6.9, sin cierre firme sobre 6.90 todavía) y las otras cuatro en descartar por saltos o caídas sin nivel con riesgo definido.\nVigilo: NVDA solo con cierre de 30m sobre 141 y volumen, sin añadir. MP con stop 43.8 (aceptando que el stop es estrecho para su ATR). SNDK con reclaim de 96 y USAR con cierre sobre 6.90. SPCX sale si pierde 146.5; NET 338, ORCL 104, TSLA 352.",
+   "steps": 3,
+   "error": null,
+   "tools": [
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "NVDA"
+     },
+     "result": "NVDA: cierre previo 141.44 | hoy 139.71 (-1.2%) | 1d +0.2% | 5d +14.4% | 21d -3.0% | 63d -38.1% | vs SMA20 +0.9% | vs SMA50 -17.8% | ATR 5.4% | volumen ayer 0.72x | momentum 12-1 -16.0% (#94)\nBarras de 30 min de hoy:\n05:30 O135.79 H136.14 L135.63 C135.66 V0\n06:00 O135.65 H136.15 L135.42 C135.42 V0\n06:30 O135.40 H135.60 L135.11 C135.13 V0\n07:00 O135.13 H135.38 L134.83 C135.29 V0\n07:30 O135.28 H135.70 L135.27 C135.59 V0\n08:00 O135.53 H135.90 L135.36 C135.62 V0\n08:30 O135.61 H135.70 L134.15 C134.15 V0\n09:00 O134.15 H134.72 L133.92 C133.98 V0\n09:30 O133.91 H136.58 L133.61 C135.96 V37192637\n10:00 O"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "MP"
+     },
+     "result": "MP: cierre previo 35.83 | hoy None (—) | 1d +2.1% | 5d +5.4% | 21d -2.3% | 63d -29.8% | vs SMA20 -1.7% | vs SMA50 -4.6% | ATR 7.2% | volumen ayer 1.03x | momentum 12-1 — (#None)\nBarras de 30 min de hoy:\n05:30 O43.23 H43.26 L42.52 C42.65 V0\n06:00 O42.70 H43.25 L42.56 C43.19 V0\n06:30 O43.25 H43.65 L42.96 C43.65 V0\n07:00 O43.64 H43.69 L42.85 C43.48 V0\n07:30 O43.49 H43.73 L43.36 C43.60 V0\n08:00 O43.56 H43.60 L42.31 C42.75 V0\n08:30 O42.80 H43.48 L42.75 C43.38 V0\n09:00 O43.30 H44.22 L43.30 C43.82 V0\n09:30 O43.01 H44.56 L42.29 C44.02 V11209792\n10:00 O44.02 H44.18 L42.39 C42.90 V3840289\n10:30 O42.92 H"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "USAR"
+     },
+     "result": "USAR: cierre previo 5.2 | hoy 6.75 (+29.8%) | 1d +2.2% | 5d -3.9% | 21d -24.3% | 63d -69.4% | vs SMA20 -18.4% | vs SMA50 -34.7% | ATR 13.9% | volumen ayer 1.11x | momentum 12-1 — (#None)\nBarras de 30 min de hoy:\n05:30 O5.95 H5.96 L5.88 C5.88 V0\n06:00 O5.88 H5.93 L5.86 C5.92 V0\n06:30 O5.92 H6.00 L5.89 C5.98 V0\n07:00 O5.97 H6.07 L5.91 C6.06 V0\n07:30 O6.05 H6.10 L6.00 C6.02 V0\n08:00 O6.01 H6.02 L5.95 C5.96 V0\n08:30 O5.96 H6.04 L5.93 C6.03 V0\n09:00 O6.03 H6.12 L5.93 C5.97 V0\n09:30 O5.98 H6.70 L5.92 C6.64 V35615995\n10:00 O6.65 H6.69 L6.16 C6.31 V15213741\n10:30 O6.30 H6.55 L6.15 C6.51 V10219645\n11:0"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "UUUU"
+     },
+     "result": "UUUU: cierre previo 5.82 | hoy 6.93 (+19.0%) | 1d -1.5% | 5d +6.6% | 21d +6.2% | 63d -52.1% | vs SMA20 +3.2% | vs SMA50 -13.0% | ATR 7.5% | volumen ayer 1.18x | momentum 12-1 — (#None)\nBarras de 30 min de hoy:\n05:30 O6.29 H6.33 L6.27 C6.28 V0\n06:00 O6.28 H6.36 L6.27 C6.35 V0\n06:30 O6.35 H6.38 L6.34 C6.35 V0\n07:00 O6.35 H6.42 L6.28 C6.39 V0\n07:30 O6.39 H6.43 L6.36 C6.42 V0\n08:00 O6.43 H6.49 L6.40 C6.44 V0\n08:30 O6.44 H6.46 L6.39 C6.41 V0\n09:00 O6.41 H6.48 L6.40 C6.46 V0\n09:30 O6.44 H6.95 L6.40 C6.82 V9987344\n10:00 O6.82 H6.90 L6.47 C6.49 V16204159\n10:30 O6.49 H6.61 L6.42 C6.59 V3120454\n11:00 O6"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "NUAI"
+     },
+     "result": "NUAI: cierre previo 5.0 | hoy 5.61 (+12.1%) | 1d -9.3% | 5d +14.7% | 21d +16.8% | 63d -28.3% | vs SMA20 +2.0% | vs SMA50 +32.7% | ATR 13.2% | volumen ayer 0.73x | momentum 12-1 — (#None)\nBarras de 30 min de hoy:\n05:30 O5.30 H5.34 L5.30 C5.34 V0\n06:00 O5.36 H5.36 L5.36 C5.36 V0\n06:30 O5.38 H5.39 L5.38 C5.38 V0\n07:00 O5.35 H5.35 L5.27 C5.28 V0\n07:30 O5.30 H5.38 L5.23 C5.25 V0\n08:00 O5.41 H6.44 L5.35 C5.88 V0\n08:30 O5.88 H6.15 L5.76 C6.10 V0\n09:00 O6.09 H6.30 L5.97 C6.00 V0\n09:30 O6.02 H6.45 L5.67 C5.78 V17621969\n10:00 O5.79 H5.89 L5.70 C5.74 V4150844\n10:30 O5.74 H5.76 L5.48 C5.51 V3245208\n11:00 "
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "ONDS"
+     },
+     "result": "ONDS: cierre previo 5.15 | hoy 4.7 (-8.6%) | 1d +10.0% | 5d +38.4% | 21d +21.8% | 63d -33.3% | vs SMA20 +24.3% | vs SMA50 +1.3% | ATR 6.6% | volumen ayer 1.83x | momentum 12-1 — (#None)\nBarras de 30 min de hoy:\n05:30 O4.69 H4.70 L4.68 C4.69 V0\n06:00 O4.68 H4.69 L4.66 C4.68 V0\n06:30 O4.68 H4.69 L4.67 C4.67 V0\n07:00 O4.68 H4.71 L4.67 C4.69 V0\n07:30 O4.69 H4.71 L4.68 C4.69 V0\n08:00 O4.69 H4.70 L4.68 C4.70 V0\n08:30 O4.71 H4.85 L4.71 C4.83 V0\n09:00 O4.84 H4.97 L4.84 C4.90 V0\n09:30 O4.89 H4.94 L4.76 C4.89 V7965932\n10:00 O4.89 H4.93 L4.71 C4.76 V4193897\n10:30 O4.77 H4.85 L4.74 C4.84 V3150346\n11:00 O4"
+    },
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "IREN"
+     },
+     "result": "IREN: cierre previo 13.5 | hoy 12.43 (-8.0%) | 1d -4.8% | 5d +17.0% | 21d -6.3% | 63d -72.2% | vs SMA20 -1.8% | vs SMA50 -31.0% | ATR 10.4% | volumen ayer 0.82x | momentum 12-1 — (#None)\nBarras de 30 min de hoy:\n05:30 O12.41 H12.49 L12.41 C12.41 V0\n06:00 O12.42 H12.42 L12.35 C12.39 V0\n06:30 O12.39 H12.49 L12.38 C12.47 V0\n07:00 O12.45 H12.47 L12.40 C12.41 V0\n07:30 O12.42 H12.46 L12.38 C12.39 V0\n08:00 O12.40 H12.45 L12.38 C12.41 V0\n08:30 O12.39 H12.46 L12.23 C12.26 V0\n09:00 O12.26 H12.32 L12.24 C12.24 V0\n09:30 O11.87 H12.41 L11.84 C12.26 V12794305\n10:00 O12.26 H12.40 L11.95 C12.06 V6376810\n10:30"
+    },
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "USAR",
+        "verdict": "vigilar",
+        "reason": "+29.8% con 5.3x volumen, pero sostiene 6.7-6.9 desde la apertura y sigue -24% en 21d y -35% vs SMA50. ATR 13.9%. Solo con cierre sobre 6.90 y volumen sostenido; stop bajo 6.40."
+       },
+       {
+        "symbol": "UUUU",
+        "verdict": "descartar",
+        "reason": "+19% con 12.6x volumen, pero el volumen grande llegó en picos puntuales (09:30, 12:00, 13:00) y no hay nivel limpio. Sin setup con riesgo definido."
+       },
+       {
+        "symbol": "NUAI",
+        "verdict": "descartar",
+        "reason": "Subió a 6.45 en la apertura y cedió a 5.6; el movimiento se devolvió. Sin nivel de entrada con stop claro."
+       },
+       {
+        "symbol": "ONDS",
+        "verdict": "descartar",
+        "reason": "-8.6% en 4.70, cerca del mínimo del día, sin volumen relativo alto (0.7x). Caída sin nivel técnico confirmado."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "descartar",
+        "reason": "-8% con volumen bajo (0.6x), 21d -6% y 63d -72%. Sin soporte ni nivel de reclaim claro para operar."
+       }
+      ]
+     },
+     "result": "Registrado: USAR, UUUU, NUAI, ONDS, IREN. Pantalla evaluada."
+    },
+    {
+     "name": "note",
+     "args": {
+      "text": "15:08: Stops confirmados en órdenes: TSLA 352, SPCX 146.5, NET 338, NVDA 129.5, ORCL 104, MP 43.8 (d82c2181). MP 44.48 (barra 15:00 en curso; 14:00 cerró 45.22), casi en entrada 44.47; sin añadir. Stop 43.8 es ~1.5% bajo precio con ATR 7.2%: riesgo de salir por ruido; no lo muevo, pero aceptar la salida. NVDA 139.71, último cierre 30m 14:30 = 139.66; sin cierre >141; no añadir. Pantalla: USAR vigilar (cierre >6.90 con volumen); UUUU, NUAI, ONDS, IREN descartar. SNDK pendiente reclaim 96. Sin cambios en órdenes."
+     },
+     "result": "Anotado."
+    }
+   ],
+   "orders": [],
+   "notes": [
+    "15:08: Stops confirmados en órdenes: TSLA 352, SPCX 146.5, NET 338, NVDA 129.5, ORCL 104, MP 43.8 (d82c2181). MP 44.48 (barra 15:00 en curso; 14:00 cerró 45.22), casi en entrada 44.47; sin añadir. Stop 43.8 es ~1.5% bajo precio con ATR 7.2%: riesgo de salir por ruido; no lo muevo, pero aceptar la salida. NVDA 139.71, último cierre 30m 14:30 = 139.66; sin cierre >141; no añadir. Pantalla: USAR vigilar (cierre >6.90 con volumen); UUUU, NUAI, ONDS, IREN descartar. SNDK pendiente reclaim 96. Sin cambios en órdenes."
+   ],
+   "research": [],
+   "cost": {
+    "usd": 0.006831,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.006831,
+      "calls": 3,
+      "tokens": 53808
+     }
+    }
+   },
+   "account": {
+    "equity": 100107.75,
+    "cash": 48371.76,
+    "buying_power": 326085.9,
+    "last_equity": 99472.4
+   },
+   "positions": 6
   }
  ],
- "spent_usd": 0.094346
+ "spent_usd": 0.101177
 }
