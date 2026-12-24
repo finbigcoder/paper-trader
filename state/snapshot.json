@@ -1,53 +1,60 @@
 {
- "updated_at": "2026-12-24T10:08:32-05:00",
+ "updated_at": "2026-12-24T10:37:26-05:00",
  "broker": "Alpaca paper",
  "account": {
-  "equity": 100397.43,
-  "cash": 57145.15,
-  "buying_power": 313575.86,
+  "equity": 100321.57,
+  "cash": 42401.87,
+  "buying_power": 310427.54,
   "last_equity": 100059.13
  },
  "positions": {
+  "MU": {
+   "qty": 19.0,
+   "avg_price": 775.962105,
+   "price": 773.05,
+   "market_value": 14687.95,
+   "unrealized_pl": -55.329995
+  },
   "NET": {
    "qty": 20.0,
    "avg_price": 347.0,
-   "price": 397.875,
-   "market_value": 7957.5,
-   "unrealized_pl": 1017.5
+   "price": 399.6892,
+   "market_value": 7993.784,
+   "unrealized_pl": 1053.784
   },
   "NVDA": {
    "qty": 40.0,
    "avg_price": 142.0,
-   "price": 142.485,
-   "market_value": 5699.4,
-   "unrealized_pl": 19.4
+   "price": 142.21,
+   "market_value": 5688.4,
+   "unrealized_pl": 8.4
   },
   "ORCL": {
    "qty": 40.0,
    "avg_price": 112.49,
-   "price": 119.855,
-   "market_value": 4794.2,
-   "unrealized_pl": 294.6
+   "price": 119.73,
+   "market_value": 4789.2,
+   "unrealized_pl": 289.6
   },
   "SPCX": {
    "qty": 60.0,
    "avg_price": 149.53,
-   "price": 156.33,
-   "market_value": 9379.8,
-   "unrealized_pl": 408.0
+   "price": 155.9,
+   "market_value": 9354.0,
+   "unrealized_pl": 382.2
   },
   "TSLA": {
    "qty": 39.0,
    "avg_price": 368.92641,
-   "price": 395.42,
-   "market_value": 15421.38,
-   "unrealized_pl": 1033.25001
+   "price": 395.035,
+   "market_value": 15406.365,
+   "unrealized_pl": 1018.23501
   }
  },
  "orders": [
   {
    "id": "46567060-6f91-426a-bc88-5861a6f8ccf4",
-   "submitted_at": "2026-12-24T15:08:59.766250+00:00",
+   "submitted_at": "2026-12-24T15:08:59.766251+00:00",
    "symbol": "MU",
    "limit_price": 776.0,
    "stop_price": null,
@@ -55,13 +62,13 @@
    "side": "buy",
    "type": "limit",
    "qty": 19.0,
-   "filled_qty": 0.0,
-   "filled_avg_price": null,
-   "status": "new"
+   "filled_qty": 19.0,
+   "filled_avg_price": 775.962105,
+   "status": "filled"
   },
   {
    "id": "209f17ba-a2ee-4f39-8e99-aece25599405",
-   "submitted_at": "2026-12-24T15:08:59.751442+00:00",
+   "submitted_at": "2026-12-24T15:09:21.098143+00:00",
    "symbol": "MU",
    "limit_price": null,
    "stop_price": 752.0,
@@ -71,7 +78,7 @@
    "qty": 19.0,
    "filled_qty": 0.0,
    "filled_avg_price": null,
-   "status": "held"
+   "status": "new"
   },
   {
    "id": "852730a5-dc2f-42eb-9598-1a6acf4bb092",
