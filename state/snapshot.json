@@ -1,60 +1,60 @@
 {
- "updated_at": "2026-12-25T01:17:36+00:00",
+ "updated_at": "2026-12-25T07:39:52+00:00",
  "broker": "Alpaca paper",
  "account": {
-  "equity": 99718.09,
+  "equity": 99914.96,
   "cash": 42401.87,
-  "buying_power": 308828.13,
+  "buying_power": 309336.3,
   "last_equity": 100059.13
  },
  "positions": {
   "MU": {
    "qty": 19.0,
    "avg_price": 775.962105,
-   "price": 757.34,
-   "market_value": 14389.46,
-   "unrealized_pl": -353.819995
+   "price": 760.19,
+   "market_value": 14443.61,
+   "unrealized_pl": -299.669995
   },
   "NET": {
    "qty": 20.0,
    "avg_price": 347.0,
-   "price": 396.7355,
-   "market_value": 7934.71,
-   "unrealized_pl": 994.71
+   "price": 396.92,
+   "market_value": 7938.4,
+   "unrealized_pl": 998.4
   },
   "NVDA": {
    "qty": 40.0,
    "avg_price": 142.0,
-   "price": 140.86,
-   "market_value": 5634.4,
-   "unrealized_pl": -45.6
+   "price": 141.83,
+   "market_value": 5673.2,
+   "unrealized_pl": -6.8
   },
   "ORCL": {
    "qty": 40.0,
    "avg_price": 112.49,
-   "price": 119.12,
-   "market_value": 4764.8,
-   "unrealized_pl": 265.2
+   "price": 120.04,
+   "market_value": 4801.6,
+   "unrealized_pl": 302.0
   },
   "SPCX": {
    "qty": 60.0,
    "avg_price": 149.53,
-   "price": 154.9899,
-   "market_value": 9299.394,
-   "unrealized_pl": 327.594
+   "price": 155.15,
+   "market_value": 9309.0,
+   "unrealized_pl": 337.2
   },
   "TSLA": {
    "qty": 39.0,
    "avg_price": 368.92641,
-   "price": 392.14,
-   "market_value": 15293.46,
-   "unrealized_pl": 905.33001
+   "price": 393.52,
+   "market_value": 15347.28,
+   "unrealized_pl": 959.15001
   }
  },
  "orders": [
   {
    "id": "3455b745-de80-4d78-be35-0a6beb6f0c42",
-   "submitted_at": "2026-12-24T20:39:05.550647+00:00",
+   "submitted_at": "2026-12-24T20:39:05.550648+00:00",
    "symbol": "CRWD",
    "limit_price": 258.0,
    "stop_price": null,
@@ -68,7 +68,7 @@
   },
   {
    "id": "e3d8cf95-8e70-4d04-9a79-3997fb5f474b",
-   "submitted_at": "2026-12-24T20:39:05.550647+00:00",
+   "submitted_at": "2026-12-24T20:39:05.550648+00:00",
    "symbol": "CRWD",
    "limit_price": null,
    "stop_price": 249.0,
