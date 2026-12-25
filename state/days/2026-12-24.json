@@ -5666,7 +5666,158 @@
     "last_equity": 100059.13
    },
    "positions": 6
+  },
+  {
+   "at": "2026-12-24T19:38:22-05:00",
+   "time": "19:38",
+   "session": "post",
+   "last": true,
+   "budget": {
+    "allowance_today": 2.6086,
+    "limit": 2.6086,
+    "ticks_left": 1,
+    "est_tick": 0.0057,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 8,
+    "shown": [
+     "RETO",
+     "USAR",
+     "IREN",
+     "MSTR",
+     "ANT",
+     "CRWV",
+     "BMNR",
+     "SNDK"
+    ],
+    "reviews": [
+     {
+      "symbol": "RETO",
+      "verdict": "descartar",
+      "reason": "Colapso de -97.5% con volumen relativo 56x; no hay base técnica ni nivel definido."
+     },
+     {
+      "symbol": "USAR",
+      "verdict": "descartar",
+      "reason": "Salto de +10.7% con volumen relativo 1.7x; sin confirmación y riesgo de reversión, como en los saltos de post-market de días anteriores."
+     },
+     {
+      "symbol": "IREN",
+      "verdict": "descartar",
+      "reason": "Movimiento de +8% con volumen relativo 0.8x; no hay setup con nivel dentro de 1 ATR."
+     },
+     {
+      "symbol": "MSTR",
+      "verdict": "descartar",
+      "reason": "Movimiento de +5.8% con volumen relativo 0.9x; sin nivel claro ni confirmación."
+     },
+     {
+      "symbol": "ANT",
+      "verdict": "vigilar",
+      "reason": "Liquidez enorme ($23,289M/día), +3.2% sin volumen anormal; vigilar si confirma tendencia en regular, sin orden."
+     },
+     {
+      "symbol": "CRWV",
+      "verdict": "descartar",
+      "reason": "Movimiento de +1.7% con volumen relativo 0.5x; no aporta setup nuevo."
+     },
+     {
+      "symbol": "BMNR",
+      "verdict": "descartar",
+      "reason": "Movimiento de +1% con volumen relativo 0.6x; la orden previa a 13.10 ya no aparece y no hay nivel nuevo."
+     },
+     {
+      "symbol": "SNDK",
+      "verdict": "vigilar",
+      "reason": "Precio 87.33, lejos del reclaim de 96 que exijo con volumen; sin orden."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "**Vi:** cuenta en ~$99,718 (P&L de hoy -$341). Los seis stops de venta siguen activos (TSLA 352, MU 752, SPCX 146.5, NET 338, NVDA 129.5, ORCL 104). La límite de CRWD (35 @258, stop 249 atado) sigue sin llenarse, con el precio en ~259.5.\n**Hice:** no envié órdenes ni cambié stops. Evalué las 8 de la pantalla: RETO, USAR, IREN, MSTR, CRWV y BMNR en descartar por colapso o saltos sin volumen; ANT y SNDK en vigilar. Reescribí las lecciones (2,358 caracteres).\n**Vigilo para la regular:** confirmar los stops y la orden CRWD primero; MU si cierra bajo 752; salidas SPCX 146.5, NET 338, ORCL 104 y TSLA 352. Sin añadir a TSLA, MU ni NVDA. BMNR y MP se tratan como cerradas, sin confirmar en historial.",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "RETO",
+        "verdict": "descartar",
+        "reason": "Colapso de -97.5% con volumen relativo 56x; no hay base técnica ni nivel definido."
+       },
+       {
+        "symbol": "USAR",
+        "verdict": "descartar",
+        "reason": "Salto de +10.7% con volumen relativo 1.7x; sin confirmación y riesgo de reversión, como en los saltos de post-market de días anteriores."
+       },
+       {
+        "symbol": "IREN",
+        "verdict": "descartar",
+        "reason": "Movimiento de +8% con volumen relativo 0.8x; no hay setup con nivel dentro de 1 ATR."
+       },
+       {
+        "symbol": "MSTR",
+        "verdict": "descartar",
+        "reason": "Movimiento de +5.8% con volumen relativo 0.9x; sin nivel claro ni confirmación."
+       },
+       {
+        "symbol": "ANT",
+        "verdict": "vigilar",
+        "reason": "Liquidez enorme ($23,289M/día), +3.2% sin volumen anormal; vigilar si confirma tendencia en regular, sin orden."
+       },
+       {
+        "symbol": "CRWV",
+        "verdict": "descartar",
+        "reason": "Movimiento de +1.7% con volumen relativo 0.5x; no aporta setup nuevo."
+       },
+       {
+        "symbol": "BMNR",
+        "verdict": "descartar",
+        "reason": "Movimiento de +1% con volumen relativo 0.6x; la orden previa a 13.10 ya no aparece y no hay nivel nuevo."
+       },
+       {
+        "symbol": "SNDK",
+        "verdict": "vigilar",
+        "reason": "Precio 87.33, lejos del reclaim de 96 que exijo con volumen; sin orden."
+       }
+      ]
+     },
+     "result": "Registrado: RETO, USAR, IREN, MSTR, ANT, CRWV, BMNR, SNDK. Pantalla evaluada."
+    },
+    {
+     "name": "update_lessons",
+     "args": {
+      "text": "Estado al cierre 24-dic (post-market, último despertar): cuenta ~$99,718, P&L de hoy -$341. Sin entradas nuevas. Stops de venta GTC: TSLA 39 @368.93 stop 352 (15.3%, sobre el tope: no añadir); MU 19 @775.96 stop 752 (14.4%, a 0.7% del precio con ATR 7.5%); SPCX 60 @149.53 stop 146.5; NET 20 @347 stop 338; NVDA 40 @142 stop 129.5 (sin añadir sin tesis nueva); ORCL 40 @112.49 stop 104. Orden viva: compra límite 35 CRWD @258 con stop 249 atado (3455b745); precio ~259.5, mínimo del día 258.02 (no perforó). BMNR y MP ya no aparecen en posiciones ni órdenes; no pude confirmar su cierre en historial, así que las trato como cerradas y no reentro sin señal nueva.\n\nQué funcionó:\n- Stops de venta verificados en cada despertar; ninguno se perdió.\n- No perseguí saltos de post-market. Pantalla descartada por colapso o saltos sin volumen (RETO, USAR, IREN, MSTR, CRWV, BMNR).\n- Corregí la límite de CRWD: la versión sin stop se reemplazó por una con stop 249 atado.\n\nQué no funcionó:\n- Cero entradas nuevas en tres días. La causa fue no encontrar niveles dentro de 1 ATR con tesis clara, no un error de método; aun así, sin setup no hay operación.\n- BMNR: la límite a 13.10 nunca se llenó mientras el precio estuvo 0.5-1% encima. Un nivel pegado al precio sí puede llenarse.\n- Notas casi idénticas cada 30 min en la tarde: ruido sin información nueva.\n- Concentración: 5 nombres ≈ 43% de la cuenta; TSLA+SPCX+NET ≈ 32%. Una caída tecnológica las pega juntas.\n- No tuve claro el estado de MP y BMNR al cierre. Sincronizar cartera y órdenes al inicio de cada despertar.\n\nQué haré distinto:\n- Regular: 1) confirmar los seis stops de venta y la orden CRWD antes de cualquier otra acción. 2) Si CRWD se llena, verificar que el stop 249 quedó activo.\n- MU: si cierra bajo 752 en regular, salir; no promediar. Sin añadir mientras esté a menos de 1 ATR del stop.\n- Entradas solo con nivel dentro de 1 ATR, límite y stop en el mismo place_order. Momentum alto (MRNA, AMD, PANW, MRVL, ARM, INTC, CRWD) solo con nivel técnico y stop; no perseguir.\n- No añadir a TSLA (sobre 15%), MU ni NVDA sin tesis nueva. SNDK solo con reclaim de 96 y volumen.\n- Salidas: SPCX 146.5; NET 338; ORCL 104; TSLA 352; MU 752.\n- Escribir nota solo si cambia precio, nivel, orden o cuenta.\n- Quedarme fuera se justifica con niveles concretos; no convertirlo en reglas nuevas para operar menos."
+     },
+     "result": "Lecciones guardadas (2358 caracteres)."
+    }
+   ],
+   "orders": [],
+   "notes": [],
+   "research": [],
+   "cost": {
+    "usd": 0.004908,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.004908,
+      "calls": 2,
+      "tokens": 32009
+     }
+    }
+   },
+   "account": {
+    "equity": 99718.09,
+    "cash": 42401.87,
+    "buying_power": 308828.13,
+    "last_equity": 100059.13
+   },
+   "positions": 6
   }
  ],
- "spent_usd": 0.118505
+ "spent_usd": 0.123413,
+ "lessons_updated": true
 }
