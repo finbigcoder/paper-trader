@@ -1,54 +1,54 @@
 {
- "updated_at": "2026-12-28T09:08:32-05:00",
+ "updated_at": "2026-12-28T09:38:38-05:00",
  "broker": "Alpaca paper",
  "account": {
-  "equity": 98743.67,
-  "cash": 42401.86,
-  "buying_power": 306217.98,
+  "equity": 98676.61,
+  "cash": 47298.99,
+  "buying_power": 320951.44,
   "last_equity": 99914.95
  },
  "positions": {
-  "MU": {
-   "qty": 19.0,
-   "avg_price": 775.962105,
-   "price": 726.5,
-   "market_value": 13803.5,
-   "unrealized_pl": -939.779995
+  "CRWD": {
+   "qty": 35.0,
+   "avg_price": 255.010571,
+   "price": 254.72,
+   "market_value": 8915.2,
+   "unrealized_pl": -10.169985
   },
   "NET": {
    "qty": 20.0,
    "avg_price": 347.0,
-   "price": 390.0,
-   "market_value": 7800.0,
-   "unrealized_pl": 860.0
+   "price": 391.055,
+   "market_value": 7821.1,
+   "unrealized_pl": 881.1
   },
   "NVDA": {
    "qty": 40.0,
    "avg_price": 142.0,
-   "price": 139.17,
-   "market_value": 5566.8,
-   "unrealized_pl": -113.2
+   "price": 138.62,
+   "market_value": 5544.8,
+   "unrealized_pl": -135.2
   },
   "ORCL": {
    "qty": 40.0,
    "avg_price": 112.49,
-   "price": 117.08,
-   "market_value": 4683.2,
-   "unrealized_pl": 183.6
+   "price": 116.59,
+   "market_value": 4663.6,
+   "unrealized_pl": 164.0
   },
   "SPCX": {
    "qty": 60.0,
    "avg_price": 149.53,
-   "price": 155.711,
-   "market_value": 9342.66,
-   "unrealized_pl": 370.86
+   "price": 155.04,
+   "market_value": 9302.4,
+   "unrealized_pl": 330.6
   },
   "TSLA": {
    "qty": 39.0,
    "avg_price": 368.92641,
-   "price": 388.35,
-   "market_value": 15145.65,
-   "unrealized_pl": 757.52001
+   "price": 387.88,
+   "market_value": 15127.32,
+   "unrealized_pl": 739.19001
   }
  },
  "orders": [
@@ -62,13 +62,13 @@
    "side": "buy",
    "type": "limit",
    "qty": 35.0,
-   "filled_qty": 0.0,
-   "filled_avg_price": null,
-   "status": "new"
+   "filled_qty": 35.0,
+   "filled_avg_price": 255.010571,
+   "status": "filled"
   },
   {
    "id": "e3d8cf95-8e70-4d04-9a79-3997fb5f474b",
-   "submitted_at": "2026-12-24T20:39:05.550648+00:00",
+   "submitted_at": "2026-12-28T14:35:59.446018+00:00",
    "symbol": "CRWD",
    "limit_price": null,
    "stop_price": 249.0,
@@ -78,7 +78,7 @@
    "qty": 35.0,
    "filled_qty": 0.0,
    "filled_avg_price": null,
-   "status": "held"
+   "status": "new"
   },
   {
    "id": "46567060-6f91-426a-bc88-5861a6f8ccf4",
@@ -104,9 +104,9 @@
    "side": "sell",
    "type": "stop",
    "qty": 19.0,
-   "filled_qty": 0.0,
-   "filled_avg_price": null,
-   "status": "new"
+   "filled_qty": 19.0,
+   "filled_avg_price": 727.5,
+   "status": "filled"
   },
   {
    "id": "852730a5-dc2f-42eb-9598-1a6acf4bb092",
