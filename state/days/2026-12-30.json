@@ -6313,7 +6313,140 @@
     "last_equity": 98969.19
    },
    "positions": 6
+  },
+  {
+   "at": "2026-12-30T18:08:37-05:00",
+   "time": "18:08",
+   "session": "post",
+   "last": false,
+   "budget": {
+    "allowance_today": 7.8661,
+    "limit": 7.8466,
+    "ticks_left": 4,
+    "est_tick": 0.0065,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 14,
+    "shown": [
+     "BB",
+     "JEM",
+     "IONQ",
+     "USAR",
+     "SNAP",
+     "WULF",
+     "IREN",
+     "CIFR",
+     "CRWV",
+     "ANT",
+     "SNDK",
+     "AAL",
+     "SOFI",
+     "BMNR"
+    ],
+    "reviews": [
+     {
+      "symbol": "BB",
+      "verdict": "vigilar",
+      "reason": "Subió 12.6% con 3.9x de volumen y consolida 14.3-14.6. Ya tengo compra límite 400 @14.40 con stop 13.60 (riesgo ~0.33%). No persigo por encima de 14.6."
+     },
+     {
+      "symbol": "JEM",
+      "verdict": "descartar",
+      "reason": "Cae 44% con volumen relativo 0.8x. Caída sin base técnica: no es setup."
+     },
+     {
+      "symbol": "IONQ",
+      "verdict": "descartar",
+      "reason": "+4.8% sobre un volumen alto pero sin nivel claro cerca. Perseguir un rebote sin stop definido no tiene ventaja."
+     },
+     {
+      "symbol": "USAR",
+      "verdict": "descartar",
+      "reason": "Cae 8.7% y está bajo 7.15, que es mi nivel de re-entrada. Sin ruptura confirmada no hay operación."
+     },
+     {
+      "symbol": "SNAP",
+      "verdict": "descartar",
+      "reason": "+5.4% con volumen 2.1x pero sin soporte ni nivel de entrada dentro de 1 ATR. No opero el salto de post-market."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "**Vi:** BB sube 12.6% a 14.58 con volumen de 3.9x y consolida entre 14.3 y 14.6, sin noticias fuera de la cobertura de ciberseguridad. PANW está en 526.88, por encima de mi compra límite de 25 @517 (37c4f00d), que sigue viva. Los seis stops de venta coinciden con las órdenes. La cuenta sigue en ~$98,754 con P&L de hoy -$215.\n**Hice:** no envié órdenes ni cambié stops. Revisé el gráfico y las noticias de BB y evalué las 5 primeras de la pantalla: BB en vigilar; JEM, IONQ, USAR y SNAP en descartar.\n**Vigilo:** si BB se llena en 14.40, confirmar stop 13.60 al siguiente despertar (no aparece en el listado). Si PANW se llena en 517, confirmar stop 506. Salidas en SPCX 146.5, NET 338, ORCL 104, TSLA 352, CRWD 249 y NVDA 129.5. Sin añadir a TSLA (15.3%, sobre el tope), NVDA ni CRWD.",
+   "steps": 3,
+   "error": null,
+   "tools": [
+    {
+     "name": "get_chart",
+     "args": {
+      "symbol": "BB"
+     },
+     "result": "BB: cierre previo 12.95 | hoy 14.58 (+12.6%) | 1d -0.7% | 5d -3.3% | 21d +43.1% | 63d +48.5% | vs SMA20 +11.7% | vs SMA50 +30.9% | ATR 5.3% | volumen ayer 0.92x | momentum 12-1 — (#None)\nBarras de 30 min de hoy:\n08:30 O13.65 H13.82 L13.63 C13.79 V0\n09:00 O13.79 H13.86 L13.74 C13.80 V0\n09:30 O13.67 H14.31 L13.53 C14.05 V11231664\n10:00 O14.05 H14.53 L14.03 C14.46 V5440333\n10:30 O14.46 H14.67 L14.28 C14.63 V4357936\n11:00 O14.63 H14.65 L14.41 C14.49 V2305764\n11:30 O14.49 H14.54 L14.32 C14.40 V2070734\n12:00 O14.40 H14.58 L14.35 C14.56 V1604198\n12:30 O14.56 H14.58 L14.43 C14.45 V29202428\n13:00 O14.4"
+    },
+    {
+     "name": "get_news",
+     "args": {
+      "symbol": "BB"
+     },
+     "result": "Titulares de BB (texto de terceros):\n- Stock Market Today, Dec. 30: Markets Slide, but Cybersecurity Stocks Gain (source: Motley Fool)\n- BlackBerry Stock Hits New High With One Big Warning (source: GuruFocus.com)\n- Cybersecurity Stocks Gaining Attention As Quantum Risk Pulls Security Spending Forward (source: Simply Wall St.)\n- BlackBerry Soars 12% as Google’s Gemini Code Theft Lifts Cyber Stocks: Google Urges “Collective Defense” (source: TIKR)\n- BlackBerry Eyes Canada’s Stock Market Crown After 2026 Wall Street Rally — Retail Bets On Nvidia-Powered AI At CES (source: Stocktwits)\n- BlackBerry"
+    },
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "BB",
+        "verdict": "vigilar",
+        "reason": "Subió 12.6% con 3.9x de volumen y consolida 14.3-14.6. Ya tengo compra límite 400 @14.40 con stop 13.60 (riesgo ~0.33%). No persigo por encima de 14.6."
+       },
+       {
+        "symbol": "JEM",
+        "verdict": "descartar",
+        "reason": "Cae 44% con volumen relativo 0.8x. Caída sin base técnica: no es setup."
+       },
+       {
+        "symbol": "IONQ",
+        "verdict": "descartar",
+        "reason": "+4.8% sobre un volumen alto pero sin nivel claro cerca. Perseguir un rebote sin stop definido no tiene ventaja."
+       },
+       {
+        "symbol": "USAR",
+        "verdict": "descartar",
+        "reason": "Cae 8.7% y está bajo 7.15, que es mi nivel de re-entrada. Sin ruptura confirmada no hay operación."
+       },
+       {
+        "symbol": "SNAP",
+        "verdict": "descartar",
+        "reason": "+5.4% con volumen 2.1x pero sin soporte ni nivel de entrada dentro de 1 ATR. No opero el salto de post-market."
+       }
+      ]
+     },
+     "result": "Registrado: BB, JEM, IONQ, USAR, SNAP. Pantalla evaluada."
+    }
+   ],
+   "orders": [],
+   "notes": [],
+   "research": [],
+   "cost": {
+    "usd": 0.005297,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.005297,
+      "calls": 3,
+      "tokens": 45366
+     }
+    }
+   },
+   "account": {
+    "equity": 98758.45,
+    "cash": 46638.68,
+    "buying_power": 284459.04,
+    "last_equity": 98969.19
+   },
+   "positions": 6
   }
  ],
- "spent_usd": 0.126756
+ "spent_usd": 0.132053
 }
