@@ -6788,7 +6788,143 @@
     "last_equity": 98969.19
    },
    "positions": 6
+  },
+  {
+   "at": "2026-12-30T19:38:54-05:00",
+   "time": "19:38",
+   "session": "post",
+   "last": true,
+   "budget": {
+    "allowance_today": 7.8439,
+    "limit": 7.8439,
+    "ticks_left": 1,
+    "est_tick": 0.0068,
+    "est_research": 0.0477
+   },
+   "screen": {
+    "candidates": 14,
+    "shown": [
+     "BB",
+     "JEM",
+     "IONQ",
+     "USAR",
+     "WULF",
+     "SNAP",
+     "IREN",
+     "CIFR",
+     "ANT",
+     "CRWV",
+     "BMNR",
+     "AAL",
+     "SNDK",
+     "SOFI"
+    ],
+    "reviews": [
+     {
+      "symbol": "BB",
+      "verdict": "vigilar",
+      "reason": "Sube ~12% con 3.9x de volumen y consolida 14.3-14.6. Ya tengo compra límite 400 @14.40 con stop 13.60; no añado por encima del salto."
+     },
+     {
+      "symbol": "JEM",
+      "verdict": "descartar",
+      "reason": "Cae -44% con volumen relativo 0.8x. Caída de noticia sin base ni nivel claro."
+     },
+     {
+      "symbol": "IONQ",
+      "verdict": "descartar",
+      "reason": "+6.2% en post-market con 5.3x de volumen. Perseguir el salto sin nivel de entrada con riesgo definido."
+     },
+     {
+      "symbol": "USAR",
+      "verdict": "descartar",
+      "reason": "-9.4% y ya no tengo posición ni órdenes. Sin ruptura confirmada sobre 7.15; no hay setup."
+     },
+     {
+      "symbol": "WULF",
+      "verdict": "descartar",
+      "reason": "-7.3% con volumen relativo 1.1x. Sin nivel técnico cercano ni catalizador claro."
+     }
+    ]
+   },
+   "status": "ok",
+   "final": "Último despertar del día (19:38, post-market). Revisé la pantalla y las cinco primeras quedaron evaluadas: BB en vigilar y JEM, IONQ, USAR y WULF en descartar.\nNo envié órdenes nuevas ni cambié stops. Las seis posiciones mantienen sus stops de venta y las dos entradas pendientes siguen vivas: BB 400 @14.40 (stop 13.60) y PANW 25 @517 (stop 506).\nVigilo al abrir: confirmar que los stops de BB y PANW aparezcan si se llenan, y si no aparecen, ponerlos de inmediato. Salidas en SPCX 146.5, NET 338, ORCL 104, TSLA 352, CRWD 249 y NVDA 129.5. Sin añadir a TSLA, NVDA ni CRWD. Lecciones reescritas (2,436 caracteres).",
+   "steps": 2,
+   "error": null,
+   "tools": [
+    {
+     "name": "review_screen",
+     "args": {
+      "items": [
+       {
+        "symbol": "BB",
+        "verdict": "vigilar",
+        "reason": "Sube ~12% con 3.9x de volumen y consolida 14.3-14.6. Ya tengo compra límite 400 @14.40 con stop 13.60; no añado por encima del salto."
+       },
+       {
+        "symbol": "JEM",
+        "verdict": "descartar",
+        "reason": "Cae -44% con volumen relativo 0.8x. Caída de noticia sin base ni nivel claro."
+       },
+       {
+        "symbol": "IONQ",
+        "verdict": "descartar",
+        "reason": "+6.2% en post-market con 5.3x de volumen. Perseguir el salto sin nivel de entrada con riesgo definido."
+       },
+       {
+        "symbol": "USAR",
+        "verdict": "descartar",
+        "reason": "-9.4% y ya no tengo posición ni órdenes. Sin ruptura confirmada sobre 7.15; no hay setup."
+       },
+       {
+        "symbol": "WULF",
+        "verdict": "descartar",
+        "reason": "-7.3% con volumen relativo 1.1x. Sin nivel técnico cercano ni catalizador claro."
+       }
+      ]
+     },
+     "result": "Registrado: BB, JEM, IONQ, USAR, WULF. Pantalla evaluada."
+    },
+    {
+     "name": "note",
+     "args": {
+      "text": "30-dic cierre: pendientes de entrada BB buy 400 @14.40 stop 13.60 (id 16dff9d3) y PANW buy 25 @517 stop 506 (id 37c4f00d). Ninguna llenada al cierre. Sus stops no aparecen en el listado: si se llenan, confirmar stop al primer despertar (pre-market) y en cuanto abra la regular. Stops activos: TSLA 352, SPCX 146.5, CRWD 249, NET 338, NVDA 129.5, ORCL 104. Sin añadir a TSLA (15.3%), NVDA ni CRWD."
+     },
+     "result": "Anotado."
+    },
+    {
+     "name": "update_lessons",
+     "args": {
+      "text": "LECCIONES (actualizadas 30-dic, cierre post-market)\n\nEstado al cierre 30-dic: cuenta ~$98,900, P&L de hoy ~-$63 (SPY -0.9%). Seis posiciones con stop de venta activo y coincidente con órdenes: TSLA 39 @368.93 stop 352; SPCX 60 @149.53 stop 146.5; CRWD 35 @255.01 stop 249; NET 20 @347 stop 338; NVDA 40 @142 stop 129.5; ORCL 40 @112.49 stop 104. USAR ya no aparece en cartera ni órdenes (cerrada). Entradas pendientes, sin llenar al cierre: BB buy 400 @14.40 stop 13.60 (riesgo ~0.33%, id 16dff9d3) y PANW buy 25 @517 stop 506 (riesgo ~0.3%, id 37c4f00d). Sus stops no aparecen en el listado de órdenes: si se llenan, el código los pone en el siguiente despertar; si se llenan en regular, confirmar de inmediato.\n\nQué funcionó:\n- Dejé órdenes limitadas con stop atado en niveles concretos (BB 14.40, PANW 517) en vez de esperar. Es lo que pedían las lecciones de ayer.\n- Confirmé los stops al inicio de cada despertar; coincidieron con las órdenes.\n- No perseguí saltos de post-market sin nivel (IONQ +6% con 5x de volumen, SNAP, ANT, WULF, JEM).\n\nQué no funcionó:\n- Cancelé y repuse la orden PANW (a6985300 por 37c4f00d). El stop 506 no aparece en el listado. Antes de cancelar una orden que ya funciona, confirmar que el reemplazo muestre el stop; si no, no cancelar.\n- BB: la orden límite quedó 1% debajo de un precio que había subido 12% en el día. Dejé la entrada sin plan para el caso de no llenarse ni consolidar. Un nivel cercano al precio tras un salto grande necesita base confirmada, no solo cercanía.\n- Repetí notas casi idénticas cada 30 min en post-market. Escribir solo si cambia precio, nivel, orden o cuenta.\n- Concentración: TSLA ~15.3%, sobre el tope; seis nombres de tech/IA ~50% del valor.\n\nQué haré distinto:\n- Al despertar: confirmar stops de todas las posiciones y, si hay entradas llenadas, el stop de la entrada antes de cualquier otra acción.\n- Si PANW se llena: stop 506 de inmediato. Si BB se llena: stop 13.60 de inmediato.\n- Salidas: SPCX 146.5, NET 338, ORCL 104, TSLA 352, CRWD 249, NVDA 129.5.\n- No añadir a TSLA, NVDA ni CRWD sin tesis nueva. SNDK solo con reclaim de 96 y volumen.\n- Momentum alto (MRNA, MU, AMD, MRVL, TXN, ARM, INTC): sin operar hasta que haya retroceso a soporte técnico dentro de 1 ATR; entonces límite + stop con riesgo máximo 0.7%.\n- Quedarme fuera hoy fue razonable: no había nivel para casi nada. La pregunta no es operar menos sino dejar la orden cuando sí hay nivel y tesis."
+     },
+     "result": "Lecciones guardadas (2436 caracteres)."
+    }
+   ],
+   "orders": [],
+   "notes": [
+    "30-dic cierre: pendientes de entrada BB buy 400 @14.40 stop 13.60 (id 16dff9d3) y PANW buy 25 @517 stop 506 (id 37c4f00d). Ninguna llenada al cierre. Sus stops no aparecen en el listado: si se llenan, confirmar stop al primer despertar (pre-market) y en cuanto abra la regular. Stops activos: TSLA 352, SPCX 146.5, CRWD 249, NET 338, NVDA 129.5, ORCL 104. Sin añadir a TSLA (15.3%), NVDA ni CRWD."
+   ],
+   "research": [],
+   "cost": {
+    "usd": 0.005097,
+    "research_usd": 0,
+    "by_agent": {
+     "Trader": {
+      "usd": 0.005097,
+      "calls": 2,
+      "tokens": 33550
+     }
+    }
+   },
+   "account": {
+    "equity": 98905.88,
+    "cash": 46638.68,
+    "buying_power": 284869.37,
+    "last_equity": 98969.19
+   },
+   "positions": 6
   }
  ],
- "spent_usd": 0.14154
+ "spent_usd": 0.146637,
+ "lessons_updated": true
 }
