@@ -1,60 +1,60 @@
 {
- "updated_at": "2026-12-30T19:38:54-05:00",
+ "updated_at": "2026-12-31T01:17:44+00:00",
  "broker": "Alpaca paper",
  "account": {
-  "equity": 98905.88,
+  "equity": 98888.06,
   "cash": 46638.68,
-  "buying_power": 284869.37,
+  "buying_power": 320785.46,
   "last_equity": 98969.19
  },
  "positions": {
   "CRWD": {
    "qty": 35.0,
    "avg_price": 255.010571,
-   "price": 276.56,
-   "market_value": 9679.6,
-   "unrealized_pl": 754.230015
+   "price": 275.5,
+   "market_value": 9642.5,
+   "unrealized_pl": 717.130015
   },
   "NET": {
    "qty": 20.0,
    "avg_price": 347.0,
-   "price": 424.1,
-   "market_value": 8482.0,
-   "unrealized_pl": 1542.0
+   "price": 423.3832,
+   "market_value": 8467.664,
+   "unrealized_pl": 1527.664
   },
   "NVDA": {
    "qty": 40.0,
    "avg_price": 142.0,
-   "price": 136.17,
-   "market_value": 5446.8,
-   "unrealized_pl": -233.2
+   "price": 136.31,
+   "market_value": 5452.4,
+   "unrealized_pl": -227.6
   },
   "ORCL": {
    "qty": 40.0,
    "avg_price": 112.49,
-   "price": 113.45,
-   "market_value": 4538.0,
-   "unrealized_pl": 38.4
+   "price": 113.23,
+   "market_value": 4529.2,
+   "unrealized_pl": 29.6
   },
   "SPCX": {
    "qty": 60.0,
    "avg_price": 149.53,
-   "price": 150.5869,
-   "market_value": 9035.214,
-   "unrealized_pl": 63.414
+   "price": 151.22,
+   "market_value": 9073.2,
+   "unrealized_pl": 101.4
   },
   "TSLA": {
    "qty": 39.0,
    "avg_price": 368.92641,
-   "price": 386.81,
-   "market_value": 15085.59,
-   "unrealized_pl": 697.46001
+   "price": 386.78,
+   "market_value": 15084.42,
+   "unrealized_pl": 696.29001
   }
  },
  "orders": [
   {
    "id": "16dff9d3-f07e-4caa-a58c-772c0a2af65d",
-   "submitted_at": "2026-12-30T22:08:47.697294+00:00",
+   "submitted_at": "2026-12-30T22:08:47.697295+00:00",
    "symbol": "BB",
    "limit_price": 14.4,
    "stop_price": null,
@@ -64,7 +64,7 @@
    "qty": 400.0,
    "filled_qty": 0.0,
    "filled_avg_price": null,
-   "status": "new"
+   "status": "expired"
   },
   {
    "id": "37c4f00d-d411-4d7c-aecf-1eb588477d3b",
@@ -78,7 +78,7 @@
    "qty": 25.0,
    "filled_qty": 0.0,
    "filled_avg_price": null,
-   "status": "new"
+   "status": "expired"
   },
   {
    "id": "a6985300-a47b-4bbe-9165-44837d839560",
