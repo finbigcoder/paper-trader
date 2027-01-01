@@ -1,67 +1,67 @@
 {
- "updated_at": "2027-01-01T01:17:35+00:00",
+ "updated_at": "2027-01-01T08:17:21+00:00",
  "broker": "Alpaca paper",
  "account": {
-  "equity": 98319.45,
+  "equity": 98398.79,
   "cash": 33715.78,
-  "buying_power": 303597.88,
+  "buying_power": 303807.86,
   "last_equity": 98679.89
  },
  "positions": {
   "CRWD": {
    "qty": 35.0,
    "avg_price": 255.010571,
-   "price": 268.5,
-   "market_value": 9397.5,
-   "unrealized_pl": 472.130015
+   "price": 269.57,
+   "market_value": 9434.95,
+   "unrealized_pl": 509.580015
   },
   "NET": {
    "qty": 20.0,
    "avg_price": 347.0,
-   "price": 410.0661,
-   "market_value": 8201.322,
-   "unrealized_pl": 1261.322
+   "price": 410.41,
+   "market_value": 8208.2,
+   "unrealized_pl": 1268.2
   },
   "NVDA": {
    "qty": 40.0,
    "avg_price": 142.0,
-   "price": 134.45,
-   "market_value": 5378.0,
-   "unrealized_pl": -302.0
+   "price": 134.85,
+   "market_value": 5394.0,
+   "unrealized_pl": -286.0
   },
   "ORCL": {
    "qty": 40.0,
    "avg_price": 112.49,
-   "price": 110.3,
-   "market_value": 4412.0,
-   "unrealized_pl": -87.6
+   "price": 111.04,
+   "market_value": 4441.6,
+   "unrealized_pl": -58.0
   },
   "PANW": {
    "qty": 25.0,
    "avg_price": 516.91,
-   "price": 513.81,
-   "market_value": 12845.25,
-   "unrealized_pl": -77.5
+   "price": 514.17,
+   "market_value": 12854.25,
+   "unrealized_pl": -68.5
   },
   "SPCX": {
    "qty": 60.0,
    "avg_price": 149.53,
-   "price": 152.92,
-   "market_value": 9175.2,
-   "unrealized_pl": 203.4
+   "price": 152.34,
+   "market_value": 9140.4,
+   "unrealized_pl": 168.6
   },
   "TSLA": {
    "qty": 39.0,
    "avg_price": 368.92641,
-   "price": 389.6,
-   "market_value": 15194.4,
-   "unrealized_pl": 806.27001
+   "price": 389.99,
+   "market_value": 15209.61,
+   "unrealized_pl": 821.48001
   }
  },
  "orders": [
   {
    "id": "e40c2eff-ed3d-4205-9e33-8d31ee0f8091",
-   "submitted_at": "2026-12-31T16:08:51.180830+00:00",
+   "submitted_at": "2026-12-31T16:08:51.180831+00:00",
    "symbol": "PANW",
    "limit_price": null,
    "stop_price": 506.0,
